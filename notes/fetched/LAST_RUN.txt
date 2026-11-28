@@ -1,12 +1,12 @@
-2026-11-28 15:19 UTC
+2026-11-28 21:50 UTC
 NBNL: 1 items, 0 texts saved
 NBBLOG: nothing new
-CTC: 6 items, 0 texts saved
+CTC: 8 items, 2 texts saved
 HAUS: nothing new
 TW: 1 items, 0 texts saved
 MR: 3 items, 0 texts saved
-2PM: 2 items, 1 texts saved
+2PM: 2 items, 0 texts saved
 GRAPHITE: nothing new
-DTCNL: 4 items, 0 texts saved
+DTCNL: 3 items, 0 texts saved
 HWSS: 1 items, 0 texts saved
 RUNNETH: unchanged apparel (same since 2026-11-26), sports-fitness (same since 2026-11-26), retail (same since 2026-11-26), accessories (same since 2026-11-26)

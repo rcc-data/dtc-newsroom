@@ -1,8 +1,54 @@
 [
  {
+  "id": "an-black-friday-results",
+  "date": "2026-11-29",
+  "kicker": "Newsroom analysis \u00b7 BFCM Live",
+  "title": "Black Friday grew the market, not the median brand",
+  "dek": "Adobe has US online spend on Black Friday at $13.1bn, up 11.1% and above its own forecast, and Shopify merchants sold $7.6bn. But Northbeam's median brand spent 1.35% more on Thanksgiving for 0.29% less revenue, and Haus says only 18% of brands behind pace after Black Friday last year turned it around.",
+  "body": [
+   "The top line beat the forecasts. Adobe put US online spend on Black Friday at $13.1bn, up 11.1% on last year and ahead of its $12.9bn (+9.2%) forecast, with electronics, toys and gaming standing out and discounting on apparel and appliances. Shopify's merchants sold $7.6bn on the day, peaking at $6.8m a minute; Shopify did not give a year-on-year change.",
+   "The median brand did not keep up. Across all Northbeam accounts, Thanksgiving Day spend was up 1.35% on last year while revenue was down 0.29%, so MER fell 0.95% and new-customer CAC rose 0.93%. New-customer MER fell 2.19%, a swing Northbeam says it doesn't love; an MER even with last year beat about 75% of the market.",
+   "The split runs by vertical and by size. Apparel and fashion spent 11.1% more for 8.7% more revenue, with MER down 10.9% and new-customer CAC up 13.8%. Footwear and accessories was one of the few verticals to get more efficient: spend +8.6%, revenue -1.3%, but MER +3.8% and new-customer CAC -5.0%. Supplements cut spend 30.5%. By revenue band, $100m+ brands spent 9.4% more and lifted MER 10.7%, while $10m to $20m brands spent 13.7% more and saw MER fall 12.5%. Northbeam says the data is still settling.",
+   "This matches what Haus saw going in: about two in three brands were growing slower than their pre-November trend, against one in two last year. Its 2025 data says Black Friday is the inflection point. Of brands behind pace on 7 November, 36% turned it around by the end of Cyber 5; of those still behind after Black Friday, only 18% did, and those turnarounds came with significant budget increases.",
+   "What to do with it: judge the weekend on MER and new-customer CAC against last year's same days, not on the market total. If you are behind pace after Black Friday, the Haus data says a late recovery is rare and needs real budget behind it, so decide now whether Cyber Monday gets that money or whether you protect margin instead."
+  ],
+  "sources": [
+   [
+    "Adobe via Reuters, 28 Nov 2026",
+    "https://whbl.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/"
+   ],
+   [
+    "Tobi Lutke (Shopify) on X, 28 Nov 2026",
+    "https://x.com/tobi/status/2126679131991789975"
+   ],
+   [
+    "Northbeam on X, Thanksgiving Day vs 2025, 27 Nov 2026",
+    "https://x.com/northbeam/status/2126454921138524295"
+   ],
+   [
+    "Northbeam on X, Thanksgiving Day by vertical, 28 Nov 2026",
+    "https://x.com/northbeam/status/2126612735437791500"
+   ],
+   [
+    "Northbeam on X, Thanksgiving Day by revenue band, 28 Nov 2026",
+    "https://x.com/northbeam/status/2126622499697815994"
+   ],
+   [
+    "Haus (Olivia Kory) on X, 27 Nov 2026",
+    "https://x.com/oliviaakory/status/2126319199207539096"
+   ],
+   [
+    "Haus (Olivia Kory) on X, 25 Nov 2026",
+    "https://x.com/oliviaakory/status/2125697556525281349"
+   ]
+  ],
+  "to": "#bfcm",
+  "toLabel": "BFCM Live"
+ },
+ {
   "id": "an-meta-cpm-bfcm",
   "date": "2026-11-26",
-  "kicker": "Newsroom analysis · Meta costs",
+  "kicker": "Newsroom analysis \u00b7 Meta costs",
   "title": "Meta's Black Friday price spike will start from a higher floor",
   "dek": "Ten sources point the same way: Meta was already dearer than last year before Q4, the midterms added about 10% on top, and the pre-Black Friday rise has now started, with Northbeam's Meta CPM up 8.7% in the week to 22 November. The brands that came out ahead in 2025 judged the peak on cost per purchase, not CPM.",
   "body": [
@@ -60,7 +106,7 @@
  {
   "id": "an-meta-cvr-bfcm",
   "date": "2026-11-06",
-  "kicker": "Newsroom analysis · Meta performance",
+  "kicker": "Newsroom analysis \u00b7 Meta performance",
   "title": "Meta's problem going into Black Friday is conversion, not cost",
   "dek": "Meta CPMs have gone flat week to week, but Northbeam's weekly index shows Meta conversion rate falling three weeks running while click-through climbs. Its own analyst says conversion rates are at record lows. ROAS is holding, and Google is quietly taking share.",
   "body": [
@@ -102,7 +148,7 @@
  {
   "id": "an-meta-pre-bfcm",
   "date": "2026-11-04",
-  "kicker": "Newsroom analysis · Meta platform",
+  "kicker": "Newsroom analysis \u00b7 Meta platform",
   "title": "Meta is changing how it measures, builds and reports ads in the three weeks before Black Friday",
   "dek": "Five Meta changes land between 28 October and 12 November. One deadline has gone away. The rest mean more conversions reported, more AI-made creative and finer reporting, just as budgets peak.",
   "body": [
@@ -144,30 +190,5 @@
   ],
   "to": "#bfcm",
   "toLabel": "BFCM desk"
- },
- {
-  "id": "an-bfcm26",
-  "date": "2026-11-03",
-  "kicker": "Newsroom analysis · BFCM 2026",
-  "title": "BFCM 2026: a bigger season, a tighter shopper, an earlier start",
-  "dek": "Forecasters expect a record season ($275.1B online, Adobe), but most of the growth is price. Shoppers are starting earlier, discounts are anchored at 20 to 40%, and Canadian budgets are shrinking even as Black Friday stays the day that matters.",
-  "body": [
-   "Adobe forecasts US online holiday spend of $275.1B (+6.7%), with Cyber Week at $47.5B and Black Friday the fastest-growing day at $12.9B (+9.2%). Bain expects the BFCM weekend to grow almost twice as fast as the season.",
-   "Underneath, unit demand is flat. In 2025 Salesforce saw US Cyber Week orders grow just 1% while prices rose, and this October's consumer sentiment reading was 48.0. Value framing (bundles, gifts with purchase, tiered offers) will do more than deeper discounts: the average Black Friday discount held at 28% last year and 45% of shoppers say 20 to 40% off is enough.",
-   "Timing has moved earlier. 71% of shoppers plan to buy before Black Friday and 28% expect their budget to be spent by the end of October. Owned channels carry the peak days (email and SMS were 43% of Klaviyo merchants' revenue), and AI referrals, though small, are growing fastest of any source.",
-   "In Canada, budgets are down 6.5% (RCC/Leger) to 14% (Deloitte), but 88% of shoppers rank Black Friday in their top three days and 58% of those affected by trade tensions are avoiding US brands."
-  ],
-  "sources": [
-   [
-    "Adobe holiday forecast 2026",
-    "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
-   ],
-   [
-    "The full briefing, sourced line by line",
-    "#bfcm"
-   ]
-  ],
-  "to": "#bfcm",
-  "toLabel": "BFCM 2026 briefing"
  }
 ]

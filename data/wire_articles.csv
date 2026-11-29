@@ -1,8 +1,16 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-11-28,Shopify,Shopify merchants sold $7.6bn on Black Friday; peak $6.8m a minute,https://x.com/tobi/status/2126679131991789975,X,BFCM / Q4
+2026-11-28,Northbeam,"Thanksgiving Day by vertical: spend up in five of seven, MER down in four; supplements cut spend 30%",https://x.com/northbeam/status/2126612735437791500,X,BFCM / Q4
+2026-11-28,Northbeam,Thanksgiving Day by revenue band: $100m+ brands spend +9.4% with MER +10.7%; $10m-$20m MER -12.5%,https://x.com/northbeam/status/2126622499697815994,X,BFCM / Q4;Tariffs / policy
 2026-11-28,Modern Retail,"Holiday shopping trends: TikTok Shop, AI search and glitzy celebrity ads",https://www.modernretail.co/podcasts/holiday-shopping-trends-tiktok-shop-ai-search-and-glitzy-celebrity-ads/,Podcast,TikTok;AI;BFCM / Q4
+2026-11-28,CTC,The IAB's AI-Era Attribution Blueprint Is Out. Your Branded Search ROAS Is Probably Inflated.,https://commonthreadco.com/blogs/coachs-corner/the-iabs-ai-era-attribution-blueprint-is-out-your-branded-search-roas-is-probably-inflated,Blog,AI;Measurement;Benchmarks
+2026-11-28,CTC,Google Shopping Now Supports Promotion Mode: What Every Ecommerce Brand Running Standard Shopping Must Do Now,https://commonthreadco.com/blogs/coachs-corner/google-shopping-now-supports-promotion-mode-what-every-ecommerce-brand-running-standard-shopping-must-do-now,Blog,Google
+2026-11-28,Adobe,"Adobe: US Black Friday online spend $13.1bn, up 11.1%, above its $12.9bn forecast",https://whbl.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/,News,BFCM / Q4
+2026-11-27,Northbeam,"Thanksgiving Day 2026 vs 2025: median spend +1.35%, revenue -0.29%, new-customer MER -2.19%",https://x.com/northbeam/status/2126454921138524295,X,BFCM / Q4;Benchmarks
 2026-11-27,Modern Retail,How Ring Concierge is using the loose diamond social media trend to funnel buyers to its own channels,https://www.modernretail.co/marketing/how-ring-concierge-is-using-the-loose-diamond-social-media-trend-to-funnel-buyers-to-its-own-channels/,News,
 2026-11-27,Modern Retail,Brands and retailers are taking a full-funnel approach to Reddit holiday advertising this BFCM,https://www.modernretail.co/marketing/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/,News,BFCM / Q4;Retail
+2026-11-27,Haus,"Haus: of brands behind pace after Black Friday last year, only 18% turned it around",https://x.com/oliviaakory/status/2126319199207539096,X,BFCM / Q4
 2026-11-27,Direct to Consumer,Comfrt Brand Breakdown: Five Ecommerce CRO Tests,https://www.directtoconsumer.co/newsletter/comfrt-brand-breakdown-holiday-cro-tests,Newsletter,
 2026-11-27,Curtis Howland,"Scaling to 10,000 ads a month: Howland's campaign structure for creator ads",https://www.linkedin.com/feed/update/urn:li:activity:7532088417304625152/,LinkedIn,Meta;Creative
 2026-11-27,Curtis Howland,Cutting Budgets Tuesday Morning Is Too Late,https://newsletter.curtishowland.com/p/black-friday-weekend-day-by-day,Newsletter,

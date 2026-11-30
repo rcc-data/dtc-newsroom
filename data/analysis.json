@@ -3,18 +3,22 @@
   "id": "an-black-friday-results",
   "date": "2026-11-29",
   "kicker": "Newsroom analysis \u00b7 BFCM Live",
-  "title": "Black Friday grew the market, not the median brand",
-  "dek": "Adobe has US online spend on Black Friday at $13.1bn, up 11.1% and above its own forecast, and Shopify merchants sold $7.6bn. But Northbeam's median brand spent 1.35% more on Thanksgiving for 0.29% less revenue, and Haus says only 18% of brands behind pace after Black Friday last year turned it around.",
+  "title": "Black Friday grew the market, but brands paid more for every sale",
+  "dek": "Adobe has US online spend up 10.4% on Thanksgiving and 11.1% on Black Friday, both above forecast. Northbeam's Black Friday medians show what it cost: spend up in six of seven verticals, MER down in five and new-customer CAC up in six.",
   "body": [
-   "The top line beat the forecasts. Adobe put US online spend on Black Friday at $13.1bn, up 11.1% on last year and ahead of its $12.9bn (+9.2%) forecast, with electronics, toys and gaming standing out and discounting on apparel and appliances. Shopify's merchants sold $7.6bn on the day, peaking at $6.8m a minute; Shopify did not give a year-on-year change.",
-   "The median brand did not keep up. Across all Northbeam accounts, Thanksgiving Day spend was up 1.35% on last year while revenue was down 0.29%, so MER fell 0.95% and new-customer CAC rose 0.93%. New-customer MER fell 2.19%, a swing Northbeam says it doesn't love; an MER even with last year beat about 75% of the market.",
-   "The split runs by vertical and by size. Apparel and fashion spent 11.1% more for 8.7% more revenue, with MER down 10.9% and new-customer CAC up 13.8%. Footwear and accessories was one of the few verticals to get more efficient: spend +8.6%, revenue -1.3%, but MER +3.8% and new-customer CAC -5.0%. Supplements cut spend 30.5%. By revenue band, $100m+ brands spent 9.4% more and lifted MER 10.7%, while $10m to $20m brands spent 13.7% more and saw MER fall 12.5%. Northbeam says the data is still settling.",
-   "This matches what Haus saw going in: about two in three brands were growing slower than their pre-November trend, against one in two last year. Its 2025 data says Black Friday is the inflection point. Of brands behind pace on 7 November, 36% turned it around by the end of Cyber 5; of those still behind after Black Friday, only 18% did, and those turnarounds came with significant budget increases.",
-   "What to do with it: judge the weekend on MER and new-customer CAC against last year's same days, not on the market total. If you are behind pace after Black Friday, the Haus data says a late recovery is rare and needs real budget behind it, so decide now whether Cyber Monday gets that money or whether you protect margin instead."
+   "The top line beat the forecasts two days running. Adobe put US online spend at $7.1bn on Thanksgiving, up 10.4% against a $6.9bn forecast, and $13.1bn on Black Friday, up 11.1% against $12.9bn. Shopify's merchants sold $7.6bn on Black Friday, peaking at $6.8m a minute; Shopify did not give a year-on-year change.",
+   "Brands bought that growth with more spend than it returned. Northbeam's Black Friday medians (the Friday only, against last year's Friday) have spend up in six of seven verticals, MER down in five and new-customer CAC up in six. Apparel & Fashion spent 30.1% more for 12.4% more revenue, with new-customer CAC up 18.6%. Beauty spent 25.9% more for 0.6% less revenue and new-customer CAC rose 20.5%. Pets spent 28.5% more for flat revenue and MER fell 20.4%. Northbeam's own read: spend rose almost across the board while CAC moved nearly inverse to it.",
+   "Two groups got more efficient by spending less or spending carefully. Home Goods was the only vertical where MER rose (+1.1%) and new-customer CAC fell (-2.9%), on spend up just 3.1%. Supplements & Nutrition cut spend 27.5%, lost 19.5% of revenue and lifted MER 29.9%. By revenue band, $5m to $10m brands cut spend 10.7% and lifted MER 15.4%, while $10m to $20m brands spent 23.8% more for 0.3% more revenue and MER fell 18.1%. New-customer CAC rose in five of six bands. Northbeam says the data excludes Amazon and is still settling.",
+   "Thanksgiving had already pointed this way: the median brand spent 1.35% more for 0.29% less revenue, with new-customer MER down 2.19%. Haus found about two in three brands growing slower than their pre-November trend going in, and its 2025 data says only 18% of brands still behind pace after Black Friday turned it around by the end of Cyber 5, with significant budget increases.",
+   "What to do with it: before Cyber Monday, set your Friday MER and new-customer CAC against your vertical's and your band's median, not against Adobe's market total. If extra Black Friday money didn't beat those medians, a bigger Cyber Monday budget is unlikely to fix it; the brands that came out more efficient were the ones that held or cut spend."
   ],
   "sources": [
    [
-    "Adobe via Reuters, 28 Nov 2026",
+    "Adobe via Digital Commerce 360, Thanksgiving Day, 27 Nov 2026",
+    "https://www.digitalcommerce360.com/article/thanksgiving-ecommerce-sales/"
+   ],
+   [
+    "Adobe via Reuters, Black Friday, 28 Nov 2026",
     "https://whbl.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/"
    ],
    [
@@ -22,16 +26,16 @@
     "https://x.com/tobi/status/2126679131991789975"
    ],
    [
+    "Northbeam on X, Black Friday by vertical, 29 Nov 2026",
+    "https://x.com/northbeam/status/2127150711670817147"
+   ],
+   [
+    "Northbeam on X, Black Friday by revenue band, 29 Nov 2026",
+    "https://x.com/northbeam/status/2127155732541796556"
+   ],
+   [
     "Northbeam on X, Thanksgiving Day vs 2025, 27 Nov 2026",
     "https://x.com/northbeam/status/2126454921138524295"
-   ],
-   [
-    "Northbeam on X, Thanksgiving Day by vertical, 28 Nov 2026",
-    "https://x.com/northbeam/status/2126612735437791500"
-   ],
-   [
-    "Northbeam on X, Thanksgiving Day by revenue band, 28 Nov 2026",
-    "https://x.com/northbeam/status/2126622499697815994"
    ],
    [
     "Haus (Olivia Kory) on X, 27 Nov 2026",

@@ -4809,3 +4809,985 @@ snapshot,list,rank,brand,aspect,active_days
 2026-11-23,footwear,7,HIKE Footwear,4:5,7
 2026-11-23,footwear,8,HIKE Footwear,4:5,7
 2026-11-23,footwear,9,Patricia Green Collection,9:16,
+2026-11-30,all,1,DryWater,4:5,22
+2026-11-30,all,2,IM8 Health,9:16,5
+2026-11-30,all,3,Estrid,9:16,
+2026-11-30,all,4,Instant Hydration,4:5,18
+2026-11-30,all,5,Seed,9:16,
+2026-11-30,all,6,hims,4:5,
+2026-11-30,all,7,Happy Mammoth,4:5,
+2026-11-30,all,8,Arrae,4:5,8
+2026-11-30,all,9,Ritual,4:5,
+2026-11-30,all,10,Wonderskin,9:16,11
+2026-11-30,all,11,Comfrt,9:16,14
+2026-11-30,all,12,Happy Mammoth,9:16,
+2026-11-30,all,13,Instant Hydration,9:16,
+2026-11-30,all,14,RYZE Superfoods,9:16,9
+2026-11-30,all,15,Dore & Rose,9:16,
+2026-11-30,all,16,Huel,9:16,
+2026-11-30,all,17,Alo Yoga,9:16,
+2026-11-30,all,18,True Classic,4:5,
+2026-11-30,all,19,Burrow,9:16,
+2026-11-30,all,20,IL MAKIAGE,9:16,
+2026-11-30,all,21,Thorne,9:16,
+2026-11-30,all,22,Rheal,9:16,
+2026-11-30,all,23,Alo Yoga,9:16,
+2026-11-30,all,24,Boody,4:5,3
+2026-11-30,all,25,Create Wellness,9:16,
+2026-11-30,all,26,Hommey,9:16,
+2026-11-30,all,27,Ritual,9:16,7
+2026-11-30,all,28,The Oodie,9:16,12
+2026-11-30,all,29,Jones Road Beauty,9:16,
+2026-11-30,all,30,DryWater,9:16,
+2026-11-30,technology,1,Asana,9:16,22
+2026-11-30,technology,2,Canva,1:1,
+2026-11-30,technology,3,Vodafone UK,1:1,11
+2026-11-30,technology,4,monday.com,9:16,8
+2026-11-30,technology,5,monday.com,4:5,1
+2026-11-30,technology,6,monday.com,9:16,5
+2026-11-30,technology,7,monday.com,9:16,11
+2026-11-30,technology,8,Shopify,9:16,
+2026-11-30,technology,9,Runway,9:16,23
+2026-11-30,technology,10,HubSpot,1:1,32
+2026-11-30,technology,11,monday.com,4:5,17
+2026-11-30,technology,12,Dopamine Frame,1:1,
+2026-11-30,technology,13,Dopamine Frame,1:1,
+2026-11-30,technology,14,Dopamine Frame,1:1,
+2026-11-30,technology,15,Captions: For Talking Videos,1:1,
+2026-11-30,technology,16,Captions: For Talking Videos,1:1,
+2026-11-30,technology,17,Captions: For Talking Videos,1:1,
+2026-11-30,technology,18,Supermetrics,9:16,
+2026-11-30,technology,19,Supermetrics,9:16,
+2026-11-30,technology,20,monday.com,9:16,1
+2026-11-30,technology,21,monday.com,9:16,5
+2026-11-30,technology,22,Optimum,4:5,
+2026-11-30,technology,23,Adobe Creative Cloud,4:5,2
+2026-11-30,technology,24,Microsoft Copilot,9:16,3
+2026-11-30,technology,25,Runway,9:16,
+2026-11-30,technology,26,Runway,9:16,8
+2026-11-30,technology,27,TruthFinder People Search,9:16,9
+2026-11-30,technology,28,Captions: For Talking Videos,9:16,3
+2026-11-30,technology,29,Captions: For Talking Videos,9:16,
+2026-11-30,technology,30,Captions: For Talking Videos,9:16,
+2026-11-30,health-wellness,1,DryWater,4:5,22
+2026-11-30,health-wellness,2,IM8 Health,9:16,5
+2026-11-30,health-wellness,3,Instant Hydration,4:5,18
+2026-11-30,health-wellness,4,Seed,9:16,
+2026-11-30,health-wellness,5,hims,4:5,
+2026-11-30,health-wellness,6,Happy Mammoth,4:5,
+2026-11-30,health-wellness,7,Happy Mammoth,9:16,
+2026-11-30,health-wellness,8,Instant Hydration,9:16,
+2026-11-30,health-wellness,9,RYZE Superfoods,9:16,9
+2026-11-30,health-wellness,10,DryWater,9:16,
+2026-11-30,health-wellness,11,Instant Hydration,9:16,
+2026-11-30,health-wellness,12,O Positiv,9:16,
+2026-11-30,health-wellness,13,hims,9:16,
+2026-11-30,health-wellness,14,By Winona,9:16,11
+2026-11-30,health-wellness,15,Hume Health,9:16,7
+2026-11-30,health-wellness,16,IM8 Health,9:16,
+2026-11-30,health-wellness,17,Happy Mammoth,9:16,
+2026-11-30,health-wellness,18,Instant Hydration,9:16,9
+2026-11-30,health-wellness,19,Sans,9:16,
+2026-11-30,health-wellness,20,Happy Mammoth,9:16,20
+2026-11-30,health-wellness,21,Seed,9:16,
+2026-11-30,health-wellness,22,Happy Mammoth,9:16,63
+2026-11-30,health-wellness,23,Function Health,9:16,
+2026-11-30,health-wellness,24,ŌURA,9:16,7
+2026-11-30,health-wellness,25,Seed,9:16,
+2026-11-30,health-wellness,26,Seed,9:16,
+2026-11-30,health-wellness,27,IM8 Health,9:16,
+2026-11-30,health-wellness,28,Seed,1:1,
+2026-11-30,health-wellness,29,Buoy,4:5,15
+2026-11-30,health-wellness,30,iHerb,4:5,15
+2026-11-30,supplements,1,Arrae,4:5,8
+2026-11-30,supplements,2,Ritual,4:5,
+2026-11-30,supplements,3,Thorne,9:16,
+2026-11-30,supplements,4,Rheal,9:16,
+2026-11-30,supplements,5,Create Wellness,9:16,
+2026-11-30,supplements,6,Ritual,9:16,7
+2026-11-30,supplements,7,Create Wellness,9:16,
+2026-11-30,supplements,8,Arrae,9:16,10
+2026-11-30,supplements,9,AgeMate,3:4,
+2026-11-30,supplements,10,Spacegoods,9:16,34
+2026-11-30,supplements,11,Ritual,9:16,
+2026-11-30,supplements,12,Timeline Longevity,9:16,1
+2026-11-30,supplements,13,AG1 by Athletic Greens,9:16,
+2026-11-30,supplements,14,Create Wellness,4:5,
+2026-11-30,supplements,15,Ritual,9:16,
+2026-11-30,supplements,16,Ritual,4:5,
+2026-11-30,supplements,17,Lemme,9:16,
+2026-11-30,supplements,18,AG1 by Athletic Greens,9:16,150
+2026-11-30,supplements,19,AG1 by Athletic Greens,9:16,
+2026-11-30,supplements,20,Ritual,9:16,
+2026-11-30,supplements,21,AG1 by Athletic Greens,9:16,
+2026-11-30,supplements,22,AG1 by Athletic Greens,9:16,
+2026-11-30,supplements,23,Arrae,9:16,12
+2026-11-30,supplements,24,AG1 by Athletic Greens,9:16,
+2026-11-30,supplements,25,Create Wellness,4:5,
+2026-11-30,supplements,26,AG1 by Athletic Greens,9:16,
+2026-11-30,supplements,27,AG1 by Athletic Greens,9:16,8
+2026-11-30,supplements,28,Arrae,9:16,1
+2026-11-30,supplements,29,Ritual,9:16,
+2026-11-30,supplements,30,Timeline Longevity,9:16,1
+2026-11-30,skincare,1,Herbivore Botanicals,9:16,
+2026-11-30,skincare,2,OSEA,9:16,
+2026-11-30,skincare,3,Frøya Organics,9:16,12
+2026-11-30,skincare,4,La Mer,9:16,
+2026-11-30,skincare,5,Paula's Choice,9:16,2
+2026-11-30,skincare,6,Naturium,9:16,
+2026-11-30,skincare,7,OSEA,4:5,
+2026-11-30,skincare,8,OSEA,4:5,
+2026-11-30,skincare,9,Paula's Choice,9:16,
+2026-11-30,skincare,10,Dermatica,9:16,2
+2026-11-30,skincare,11,Herbivore Botanicals,9:16,
+2026-11-30,skincare,12,Paula's Choice,4:5,18
+2026-11-30,skincare,13,Solawave,9:16,33
+2026-11-30,skincare,14,Skin + Me,9:16,1
+2026-11-30,skincare,15,OSEA,4:5,
+2026-11-30,skincare,16,The Ordinary,9:16,
+2026-11-30,skincare,17,LANEIGE USA,9:16,4
+2026-11-30,skincare,18,SkinCeuticals,9:16,9
+2026-11-30,skincare,19,DRMTLGY,9:16,11
+2026-11-30,skincare,20,DRMTLGY,9:16,11
+2026-11-30,skincare,21,Norse Organics,9:16,6
+2026-11-30,skincare,22,Norse Organics,9:16,6
+2026-11-30,skincare,23,Frøya Organics,9:16,1
+2026-11-30,skincare,24,Augustinus Bader,9:16,4
+2026-11-30,skincare,25,Skin + Me,9:16,11
+2026-11-30,skincare,26,True Botanicals,9:16,16
+2026-11-30,skincare,27,True Botanicals,9:16,16
+2026-11-30,skincare,28,Naturium,9:16,15
+2026-11-30,skincare,29,Naturium,4:5,
+2026-11-30,skincare,30,DRMTLGY,9:16,1
+2026-11-30,retail,1,Target,9:16,1
+2026-11-30,retail,2,StockX,9:16,1
+2026-11-30,retail,3,StockX,9:16,2
+2026-11-30,retail,4,Sephora,9:16,
+2026-11-30,retail,5,Sephora,9:16,
+2026-11-30,retail,6,Target,9:16,13
+2026-11-30,retail,7,Target,9:16,9
+2026-11-30,retail,8,Fanatics,1:1,
+2026-11-30,retail,9,Sephora,9:16,
+2026-11-30,retail,10,Sephora,1:1,28
+2026-11-30,retail,11,Sephora,1:1,7
+2026-11-30,retail,12,Poshmark,9:16,
+2026-11-30,retail,13,Staples,4:5,3
+2026-11-30,retail,14,EZContacts,9:16,10
+2026-11-30,retail,15,EZContacts,9:16,10
+2026-11-30,retail,16,EZContacts,9:16,10
+2026-11-30,retail,17,EZContacts,9:16,10
+2026-11-30,retail,18,EZContacts,9:16,10
+2026-11-30,retail,19,La Redoute,9:16,
+2026-11-30,retail,20,StockX,9:16,1
+2026-11-30,retail,21,Eyeglass World,9:16,
+2026-11-30,retail,22,La Redoute,9:16,14
+2026-11-30,retail,23,Sephora,9:16,
+2026-11-30,retail,24,Sephora,9:16,21
+2026-11-30,retail,25,Sephora,1:1,12
+2026-11-30,retail,26,EZContacts,9:16,1
+2026-11-30,retail,27,Anthropologie,9:16,
+2026-11-30,retail,28,Target,9:16,8
+2026-11-30,retail,29,Marks and Spencer,4:5,
+2026-11-30,retail,30,Sephora,9:16,
+2026-11-30,apparel,1,Comfrt,9:16,14
+2026-11-30,apparel,2,Dore & Rose,9:16,
+2026-11-30,apparel,3,Alo Yoga,9:16,
+2026-11-30,apparel,4,True Classic,4:5,
+2026-11-30,apparel,5,Alo Yoga,9:16,
+2026-11-30,apparel,6,Boody,4:5,3
+2026-11-30,apparel,7,The Oodie,9:16,12
+2026-11-30,apparel,8,Jenni Kayne,9:16,
+2026-11-30,apparel,9,Mars Men,4:5,
+2026-11-30,apparel,10,The Oodie,9:16,
+2026-11-30,apparel,11,Alo Yoga,9:16,
+2026-11-30,apparel,12,True Classic,4:5,
+2026-11-30,apparel,13,True Classic,9:16,
+2026-11-30,apparel,14,True Classic,9:16,7
+2026-11-30,apparel,15,Mars Men,4:5,
+2026-11-30,apparel,16,Heaven Mayhem,9:16,1
+2026-11-30,apparel,17,Mars Men,9:16,
+2026-11-30,apparel,18,Everlane,9:16,
+2026-11-30,apparel,19,True Classic,9:16,7
+2026-11-30,apparel,20,The North Face,1:1,7
+2026-11-30,apparel,21,Nude Project,4:5,
+2026-11-30,apparel,22,Heaven Mayhem,4:5,6
+2026-11-30,apparel,23,Madewell,1:1,
+2026-11-30,apparel,24,Veronica Beard,9:16,
+2026-11-30,apparel,25,Mars Men,9:16,
+2026-11-30,apparel,26,True Classic,9:16,
+2026-11-30,apparel,27,SPELL,9:16,
+2026-11-30,apparel,28,Mars Men,9:16,
+2026-11-30,apparel,29,Comfrt,9:16,7
+2026-11-30,apparel,30,Heaven Mayhem,9:16,29
+2026-11-30,professional-services,1,Billo,1:1,
+2026-11-30,professional-services,2,Fiverr,9:16,
+2026-11-30,professional-services,3,Laura Higgins,9:16,17
+2026-11-30,professional-services,4,Custom Ink,9:16,
+2026-11-30,professional-services,5,Superside,9:16,
+2026-11-30,professional-services,6,Laura Higgins,9:16,
+2026-11-30,professional-services,7,Laura Higgins,4:5,
+2026-11-30,professional-services,8,Framery,9:16,4
+2026-11-30,professional-services,9,Taskrabbit,1:1,1
+2026-11-30,professional-services,10,King Kong Co.,1:1,
+2026-11-30,professional-services,11,Tradify,9:16,6
+2026-11-30,professional-services,12,TopDog Law,9:16,
+2026-11-30,professional-services,13,Alaina Wood,9:16,15
+2026-11-30,professional-services,14,Custom Ink,1:1,
+2026-11-30,professional-services,15,Gusto,4:5,12
+2026-11-30,professional-services,16,Fiverr,9:16,
+2026-11-30,professional-services,17,Candidate Flow,9:16,
+2026-11-30,professional-services,18,Candidate Flow,9:16,
+2026-11-30,professional-services,19,Candidate Flow,4:5,
+2026-11-30,professional-services,20,Darkroom,4:5,
+2026-11-30,professional-services,21,DEKRA Danmark,9:16,11
+2026-11-30,professional-services,22,Humantra,9:16,
+2026-11-30,professional-services,23,King Kong Co.,4:5,
+2026-11-30,professional-services,24,Checkatrade,1:1,
+2026-11-30,professional-services,25,Klaas Design & Build,16:9,1
+2026-11-30,professional-services,26,Klaas Design & Build,4:5,1
+2026-11-30,professional-services,27,Klaas Design & Build,9:16,12
+2026-11-30,professional-services,28,Sina Rez Law,9:16,
+2026-11-30,professional-services,29,Monoic,4:5,
+2026-11-30,professional-services,30,Humantra,9:16,
+2026-11-30,transportation,1,Uber,1:1,
+2026-11-30,transportation,2,DHL Express,9:16,1
+2026-11-30,transportation,3,DHL Express,1:1,20
+2026-11-30,transportation,4,Fulli,1:1,8
+2026-11-30,transportation,5,Uber,1:1,
+2026-11-30,transportation,6,DHL Express,4:5,
+2026-11-30,transportation,7,BLADE,9:16,55
+2026-11-30,transportation,8,Bip&Go - Télépéage,1:1,
+2026-11-30,accessories,1,Bellroy,9:16,48
+2026-11-30,accessories,2,Blenders,9:16,
+2026-11-30,accessories,3,Ölend,9:16,
+2026-11-30,accessories,4,Loop,9:16,7
+2026-11-30,accessories,5,Coach,9:16,11
+2026-11-30,accessories,6,The Ridge,4:5,6
+2026-11-30,accessories,7,Loop,4:5,
+2026-11-30,accessories,8,Loop,9:16,9
+2026-11-30,accessories,9,Dagne Dover,9:16,
+2026-11-30,accessories,10,Freja New York,9:16,8
+2026-11-30,accessories,11,Coach,4:5,
+2026-11-30,accessories,12,Casetify,1:1,
+2026-11-30,accessories,13,kate spade new york,4:5,
+2026-11-30,accessories,14,The Great Christmas Feast,9:16,
+2026-11-30,accessories,15,Verafied x NYC,9:16,5
+2026-11-30,accessories,16,Brixley Bags,9:16,
+2026-11-30,accessories,17,Freja New York,9:16,
+2026-11-30,accessories,18,The Ridge,4:5,
+2026-11-30,accessories,19,Loop,4:5,
+2026-11-30,accessories,20,Loop,9:16,6
+2026-11-30,accessories,21,Loop,9:16,
+2026-11-30,accessories,22,The Ridge,9:16,
+2026-11-30,accessories,23,Loop,1:1,
+2026-11-30,accessories,24,The Ridge,9:16,
+2026-11-30,accessories,25,Mansur Gavriel,9:16,
+2026-11-30,accessories,26,Perdica,9:16,5
+2026-11-30,accessories,27,Loop,9:16,6
+2026-11-30,accessories,28,Songmont,2:3,7
+2026-11-30,accessories,29,Elevated Faith,3:4,7
+2026-11-30,accessories,30,Daniel Wellington,1:1,3
+2026-11-30,home-goods,1,Burrow,9:16,
+2026-11-30,home-goods,2,Hommey,9:16,
+2026-11-30,home-goods,3,Caraway,4:5,
+2026-11-30,home-goods,4,Caraway,4:5,
+2026-11-30,home-goods,5,Our Place,4:5,1
+2026-11-30,home-goods,6,Blueland,9:16,
+2026-11-30,home-goods,7,Caraway,4:5,
+2026-11-30,home-goods,8,Our Place,4:5,21
+2026-11-30,home-goods,9,Boll & Branch,9:16,
+2026-11-30,home-goods,10,Flamingo Estate,9:16,
+2026-11-30,home-goods,11,Hommey,9:16,
+2026-11-30,home-goods,12,Hommey,9:16,
+2026-11-30,home-goods,13,Hommey,9:16,
+2026-11-30,home-goods,14,Blueland,4:5,
+2026-11-30,home-goods,15,Caraway,4:5,19
+2026-11-30,home-goods,16,Purple,9:16,21
+2026-11-30,home-goods,17,Caraway,9:16,
+2026-11-30,home-goods,18,Caraway,9:16,9
+2026-11-30,home-goods,19,Rise & Fall,9:16,8
+2026-11-30,home-goods,20,AquaTru,4:5,
+2026-11-30,home-goods,21,Koala,4:5,
+2026-11-30,home-goods,22,Caraway,4:5,
+2026-11-30,home-goods,23,Caraway,4:5,
+2026-11-30,home-goods,24,Caraway,4:5,
+2026-11-30,home-goods,25,Hommey,9:16,
+2026-11-30,home-goods,26,Hommey,4:5,
+2026-11-30,home-goods,27,Caraway,4:5,
+2026-11-30,home-goods,28,Bearaby,9:16,16
+2026-11-30,home-goods,29,Caraway,9:16,
+2026-11-30,home-goods,30,Caraway,9:16,
+2026-11-30,fintech,1,Brex,4:5,
+2026-11-30,fintech,2,Point.com,9:16,1
+2026-11-30,fintech,3,Cash App,9:16,
+2026-11-30,fintech,4,Flatpay,9:16,
+2026-11-30,fintech,5,Stripe,9:16,17
+2026-11-30,fintech,6,Flatpay,9:16,
+2026-11-30,fintech,7,Acorns,9:16,31
+2026-11-30,fintech,8,Qonto,9:16,
+2026-11-30,fintech,9,The Dave App,9:16,
+2026-11-30,fintech,10,The Dave App,9:16,
+2026-11-30,fintech,11,Flatpay,9:16,
+2026-11-30,food-beverage,1,Huel,9:16,
+2026-11-30,food-beverage,2,Surreal,4:5,31
+2026-11-30,food-beverage,3,Trade,9:16,
+2026-11-30,food-beverage,4,Surreal,4:5,
+2026-11-30,food-beverage,5,Huel,9:16,
+2026-11-30,food-beverage,6,Huel,9:16,
+2026-11-30,food-beverage,7,Starbucks,9:16,3
+2026-11-30,food-beverage,8,Huel,1:1,
+2026-11-30,food-beverage,9,Huel,9:16,
+2026-11-30,food-beverage,10,MUD\WTR,9:16,10
+2026-11-30,food-beverage,11,Javvy,9:16,
+2026-11-30,food-beverage,12,TRIP,9:16,
+2026-11-30,food-beverage,13,Atlas Coffee Club,9:16,
+2026-11-30,food-beverage,14,Huel,9:16,4
+2026-11-30,food-beverage,15,Huel,9:16,11
+2026-11-30,food-beverage,16,Huel,1:1,
+2026-11-30,food-beverage,17,Factor_,9:16,
+2026-11-30,food-beverage,18,TRIP,4:5,
+2026-11-30,food-beverage,19,Huel,9:16,
+2026-11-30,food-beverage,20,Huel,9:16,
+2026-11-30,food-beverage,21,Chomps,9:16,
+2026-11-30,food-beverage,22,Poppi,9:16,61
+2026-11-30,food-beverage,23,Graza,9:16,71
+2026-11-30,food-beverage,24,Oats Overnight,9:16,4
+2026-11-30,food-beverage,25,MUD\WTR,9:16,10
+2026-11-30,food-beverage,26,MUD\WTR,9:16,10
+2026-11-30,food-beverage,27,Chomps,1:1,
+2026-11-30,food-beverage,28,CookUnity,9:16,10
+2026-11-30,food-beverage,29,TRIP,9:16,
+2026-11-30,food-beverage,30,Chomps,9:16,12
+2026-11-30,kitchen-dining,1,HexClad,9:16,
+2026-11-30,kitchen-dining,2,Made In Cookware,4:5,11
+2026-11-30,kitchen-dining,3,Made In Cookware,9:16,9
+2026-11-30,kitchen-dining,4,Made In Cookware,9:16,11
+2026-11-30,kitchen-dining,5,Made In Cookware,9:16,11
+2026-11-30,kitchen-dining,6,Made In Cookware,9:16,10
+2026-11-30,kitchen-dining,7,Made In Cookware,9:16,11
+2026-11-30,kitchen-dining,8,HexClad,9:16,7
+2026-11-30,kitchen-dining,9,HexClad,4:5,
+2026-11-30,kitchen-dining,10,HexClad,9:16,
+2026-11-30,kitchen-dining,11,HexClad,9:16,
+2026-11-30,kitchen-dining,12,HexClad,9:16,
+2026-11-30,kitchen-dining,13,HexClad,9:16,
+2026-11-30,kitchen-dining,14,HexClad,9:16,
+2026-11-30,kitchen-dining,15,KitchenAid,9:16,8
+2026-11-30,kitchen-dining,16,Made In Cookware,9:16,18
+2026-11-30,kitchen-dining,17,HexClad,1:1,6
+2026-11-30,kitchen-dining,18,HexClad,1:1,1
+2026-11-30,kitchen-dining,19,HexClad,9:16,7
+2026-11-30,kitchen-dining,20,HexClad,1:1,6
+2026-11-30,kitchen-dining,21,HexClad,9:16,
+2026-11-30,kitchen-dining,22,Made In Cookware,9:16,
+2026-11-30,kitchen-dining,23,Djuce Studio,4:5,
+2026-11-30,kitchen-dining,24,Djuce Studio,4:5,
+2026-11-30,kitchen-dining,25,Djuce Studio,4:5,
+2026-11-30,kitchen-dining,26,Djuce Studio,4:5,
+2026-11-30,kitchen-dining,27,HexClad,9:16,
+2026-11-30,kitchen-dining,28,Matsato,9:16,
+2026-11-30,kitchen-dining,29,KitchenAid,9:16,
+2026-11-30,kitchen-dining,30,KitchenAid,1:1,
+2026-11-30,personal-care,1,Estrid,9:16,
+2026-11-30,personal-care,2,Who Gives A Crap,9:16,16
+2026-11-30,personal-care,3,Harry's,9:16,2
+2026-11-30,personal-care,4,Native,9:16,9
+2026-11-30,personal-care,5,Fussy,9:16,5
+2026-11-30,personal-care,6,Carpe,9:16,
+2026-11-30,personal-care,7,Harry's,9:16,
+2026-11-30,personal-care,8,Who Gives A Crap,9:16,14
+2026-11-30,personal-care,9,Harry's,9:16,12
+2026-11-30,personal-care,10,Fussy,9:16,1
+2026-11-30,personal-care,11,Harry's,4:5,37
+2026-11-30,personal-care,12,Saltair,9:16,1
+2026-11-30,personal-care,13,Lume Deodorant,4:5,
+2026-11-30,personal-care,14,Lume Deodorant,4:5,
+2026-11-30,personal-care,15,Nécessaire,9:16,
+2026-11-30,personal-care,16,Dr. Bronner's,1:1,14
+2026-11-30,personal-care,17,SURI / discoversuri,9:16,
+2026-11-30,personal-care,18,SALT & STONE,9:16,
+2026-11-30,personal-care,19,Saltair,9:16,7
+2026-11-30,personal-care,20,Cyklar,9:16,13
+2026-11-30,personal-care,21,Fussy,9:16,1
+2026-11-30,personal-care,22,Carpe,9:16,
+2026-11-30,personal-care,23,Harry's,9:16,14
+2026-11-30,personal-care,24,Dollar Shave Club,4:5,11
+2026-11-30,personal-care,25,SURI / discoversuri,9:16,
+2026-11-30,personal-care,26,SURI / discoversuri,9:16,
+2026-11-30,personal-care,27,Carpe,9:16,
+2026-11-30,personal-care,28,Fussy,9:16,6
+2026-11-30,personal-care,29,SURI / discoversuri,9:16,
+2026-11-30,personal-care,30,Dr. Squatch,9:16,24
+2026-11-30,baby-kids,1,Nestig,9:16,
+2026-11-30,baby-kids,2,Rylee + Cru,9:16,1
+2026-11-30,baby-kids,3,Babyletto,4:5,
+2026-11-30,baby-kids,4,Lalo,9:16,
+2026-11-30,baby-kids,5,bobbie,9:16,
+2026-11-30,baby-kids,6,Hanna Andersson,9:16,
+2026-11-30,baby-kids,7,Momcozy,9:16,5
+2026-11-30,baby-kids,8,Momcozy,1:1,5
+2026-11-30,baby-kids,9,Nestig,9:16,11
+2026-11-30,baby-kids,10,Lovevery,4:5,1
+2026-11-30,baby-kids,11,Bugaboo UK,9:16,1
+2026-11-30,baby-kids,12,Nestig,9:16,11
+2026-11-30,baby-kids,13,Pipette Baby,4:5,10
+2026-11-30,baby-kids,14,Pipette Baby,9:16,9
+2026-11-30,baby-kids,15,The Honest Company,1:1,
+2026-11-30,baby-kids,16,Colugo Strollers,9:16,12
+2026-11-30,baby-kids,17,Tubby Todd Bath Co.,9:16,14
+2026-11-30,baby-kids,18,Little Joys,4:5,
+2026-11-30,baby-kids,19,Artipoppe,9:16,
+2026-11-30,baby-kids,20,Artipoppe,9:16,
+2026-11-30,baby-kids,21,Yoto,9:16,
+2026-11-30,baby-kids,22,babybub,9:16,16
+2026-11-30,baby-kids,23,yella_chik,9:16,15
+2026-11-30,baby-kids,24,Katey,9:16,15
+2026-11-30,baby-kids,25,EatCerebelly,1:1,15
+2026-11-30,baby-kids,26,Coterie Baby,1:1,13
+2026-11-30,baby-kids,27,Momcozy,9:16,
+2026-11-30,baby-kids,28,Lovevery,9:16,
+2026-11-30,baby-kids,29,Posh Peanut,4:5,
+2026-11-30,baby-kids,30,Burt's Bees Baby,9:16,
+2026-11-30,jewelry,1,Mejuri,9:16,9
+2026-11-30,jewelry,2,Pilgrim Jewellery,9:16,
+2026-11-30,jewelry,3,Astrid & Miyu,9:16,19
+2026-11-30,jewelry,4,D. Louise,9:16,
+2026-11-30,jewelry,5,At Present,9:16,17
+2026-11-30,jewelry,6,Missoma,9:16,
+2026-11-30,jewelry,7,Monica Vinader,9:16,
+2026-11-30,jewelry,8,Missoma,1:1,
+2026-11-30,jewelry,9,Camile And Stone,9:16,7
+2026-11-30,jewelry,10,catbird,9:16,
+2026-11-30,jewelry,11,gorjana,4:5,1
+2026-11-30,jewelry,12,gorjana,9:16,
+2026-11-30,jewelry,13,Hey Harper,9:16,8
+2026-11-30,jewelry,14,Astrid & Miyu,9:16,17
+2026-11-30,jewelry,15,Kendra Scott,9:16,
+2026-11-30,jewelry,16,Hey Harper,9:16,
+2026-11-30,jewelry,17,PDPAOLA,9:16,
+2026-11-30,jewelry,18,Jenny Bird,9:16,
+2026-11-30,jewelry,19,Monica Vinader,9:16,
+2026-11-30,jewelry,20,Monica Vinader,9:16,
+2026-11-30,jewelry,21,Monica Vinader,9:16,
+2026-11-30,jewelry,22,Monica Vinader,9:16,
+2026-11-30,jewelry,23,Monica Vinader,9:16,
+2026-11-30,jewelry,24,Monica Vinader,9:16,7
+2026-11-30,jewelry,25,Monica Vinader,1:1,1
+2026-11-30,jewelry,26,SWAROVSKI,9:16,6
+2026-11-30,jewelry,27,Astrid & Miyu,9:16,7
+2026-11-30,jewelry,28,Astrid & Miyu,9:16,
+2026-11-30,jewelry,29,Astrid & Miyu,9:16,
+2026-11-30,jewelry,30,Brilliant Earth,9:16,9
+2026-11-30,entertainment,1,DROOL,9:16,
+2026-11-30,entertainment,2,Book of the Month,9:16,
+2026-11-30,entertainment,3,Center Theatre Group,4:5,21
+2026-11-30,entertainment,4,Center Theatre Group,9:16,
+2026-11-30,entertainment,5,Ladbrokes,9:16,
+2026-11-30,entertainment,6,Manchester City,9:16,8
+2026-11-30,entertainment,7,ktqlowes,9:16,
+2026-11-30,entertainment,8,Manchester City,9:16,
+2026-11-30,entertainment,9,hannahkromahx,9:16,
+2026-11-30,entertainment,10,sanderbruijnzeels,9:16,
+2026-11-30,entertainment,11,Topgolf,9:16,5
+2026-11-30,entertainment,12,DROOL,9:16,
+2026-11-30,entertainment,13,DROOL,9:16,
+2026-11-30,entertainment,14,DROOL,9:16,
+2026-11-30,entertainment,15,DROOL,9:16,
+2026-11-30,entertainment,16,DROOL,9:16,
+2026-11-30,entertainment,17,DROOL,1:1,
+2026-11-30,entertainment,18,Manchester City,1:1,
+2026-11-30,entertainment,19,Topgolf,4:5,
+2026-11-30,entertainment,20,"Sportium, Apuestas Deportivas",9:16,
+2026-11-30,entertainment,21,Center Theatre Group,1:1,
+2026-11-30,entertainment,22,Broadway.com,9:16,27
+2026-11-30,entertainment,23,Secret Cinema,9:16,
+2026-11-30,entertainment,24,Berkeley Repertory Theatre,9:16,35
+2026-11-30,entertainment,25,Golden State Warriors,9:16,
+2026-11-30,entertainment,26,Ensemble Theatre Cincinnati,4:5,
+2026-11-30,entertainment,27,Ensemble Theatre Cincinnati,4:5,
+2026-11-30,entertainment,28,Pasadena Playhouse,4:5,
+2026-11-30,entertainment,29,Pittsburgh Symphony Orchestra,4:5,
+2026-11-30,entertainment,30,Museum of Illusions - Scottsdale,9:16,
+2026-11-30,hair-care,1,ActandAcre,9:16,
+2026-11-30,hair-care,2,Prose,9:16,6
+2026-11-30,hair-care,3,Prose,4:5,
+2026-11-30,hair-care,4,Living Proof,9:16,
+2026-11-30,hair-care,5,Living Proof,9:16,
+2026-11-30,hair-care,6,Living Proof,9:16,
+2026-11-30,hair-care,7,Redken,9:16,
+2026-11-30,hair-care,8,Arey,9:16,
+2026-11-30,hair-care,9,OUAI,9:16,6
+2026-11-30,hair-care,10,OUAI,9:16,6
+2026-11-30,hair-care,11,Living Proof,1:1,
+2026-11-30,hair-care,12,Color Wow,9:16,9
+2026-11-30,hair-care,13,Tyga Cat Food,9:16,5
+2026-11-30,hair-care,14,Tyga Cat Food,9:16,5
+2026-11-30,hair-care,15,Tyga Cat Food,9:16,5
+2026-11-30,hair-care,16,Tyga Cat Food,9:16,5
+2026-11-30,hair-care,17,Tyga Cat Food,9:16,5
+2026-11-30,hair-care,18,Tyga Cat Food,9:16,5
+2026-11-30,hair-care,19,Tyga Cat Food,9:16,5
+2026-11-30,hair-care,20,Tyga Cat Food,4:5,5
+2026-11-30,hair-care,21,Tyga Cat Food,4:5,5
+2026-11-30,hair-care,22,Tyga Cat Food,4:5,5
+2026-11-30,hair-care,23,Prose,9:16,7
+2026-11-30,hair-care,24,Prose,9:16,
+2026-11-30,hair-care,25,Hairburst,4:5,10
+2026-11-30,hair-care,26,Hairburst,1:1,10
+2026-11-30,hair-care,27,Hairburst,9:16,
+2026-11-30,hair-care,28,Hairburst,1:1,
+2026-11-30,hair-care,29,Olaplex,1:1,
+2026-11-30,hair-care,30,Olaplex,9:16,
+2026-11-30,lifestyle,1,Papier,9:16,
+2026-11-30,lifestyle,2,Papier,9:16,
+2026-11-30,lifestyle,3,Quince,9:16,
+2026-11-30,lifestyle,4,Sunnylife,9:16,
+2026-11-30,lifestyle,5,FabFitFun,9:16,
+2026-11-30,lifestyle,6,FabFitFun,9:16,
+2026-11-30,lifestyle,7,Sunnylife,9:16,
+2026-11-30,lifestyle,8,Papier,9:16,
+2026-11-30,lifestyle,9,Quince,9:16,9
+2026-11-30,lifestyle,10,Papier,9:16,
+2026-11-30,lifestyle,11,Papier,9:16,
+2026-11-30,lifestyle,12,Sculpd,9:16,
+2026-11-30,lifestyle,13,Shinola,9:16,9
+2026-11-30,lifestyle,14,Shinola,9:16,9
+2026-11-30,lifestyle,15,Rifle Paper Co.,9:16,
+2026-11-30,lifestyle,16,Rifle Paper Co.,1:1,
+2026-11-30,lifestyle,17,Rifle Paper Co.,1:1,
+2026-11-30,lifestyle,18,Minted,9:16,
+2026-11-30,lifestyle,19,The Bouqs Company,9:16,9
+2026-11-30,lifestyle,20,Quince,9:16,
+2026-11-30,lifestyle,21,Quince,9:16,
+2026-11-30,lifestyle,22,Quince,9:16,
+2026-11-30,lifestyle,23,Quince,9:16,
+2026-11-30,lifestyle,24,Quince,9:16,
+2026-11-30,lifestyle,25,Quince,9:16,
+2026-11-30,lifestyle,26,Quince,9:16,
+2026-11-30,lifestyle,27,Quince,9:16,
+2026-11-30,lifestyle,28,My Subscription Addiction,1:1,1
+2026-11-30,lifestyle,29,The Knot,9:16,1
+2026-11-30,lifestyle,30,Sculpd,9:16,
+2026-11-30,outdoors,1,Peak Design,9:16,2
+2026-11-30,outdoors,2,KUIU,9:16,1
+2026-11-30,outdoors,3,Peak Design,9:16,3
+2026-11-30,outdoors,4,Peak Design,9:16,6
+2026-11-30,outdoors,5,Poncho,9:16,
+2026-11-30,outdoors,6,REI,9:16,
+2026-11-30,outdoors,7,BaubleBar,9:16,
+2026-11-30,outdoors,8,REI,4:5,15
+2026-11-30,outdoors,9,Cotopaxi,9:16,5
+2026-11-30,outdoors,10,Peak Design,9:16,6
+2026-11-30,outdoors,11,Peak Design,9:16,5
+2026-11-30,outdoors,12,Peak Design,9:16,7
+2026-11-30,outdoors,13,Peak Design,9:16,5
+2026-11-30,outdoors,14,Snow Peak,4:5,
+2026-11-30,outdoors,15,KUIU,4:5,12
+2026-11-30,outdoors,16,KUIU,9:16,1
+2026-11-30,outdoors,17,REI,4:5,
+2026-11-30,outdoors,18,REI,4:5,
+2026-11-30,outdoors,19,Backcountry,1:1,
+2026-11-30,outdoors,20,Backcountry,1:1,
+2026-11-30,outdoors,21,Backcountry,9:16,
+2026-11-30,outdoors,22,Backcountry,9:16,
+2026-11-30,outdoors,23,Sea to Summit,9:16,
+2026-11-30,outdoors,24,Sea to Summit,3:4,
+2026-11-30,outdoors,25,Black Diamond,1:1,
+2026-11-30,outdoors,26,Peak Design,9:16,2
+2026-11-30,outdoors,27,Peak Design,9:16,1
+2026-11-30,outdoors,28,Anetik Performance,9:16,
+2026-11-30,outdoors,29,Anetik Performance,9:16,13
+2026-11-30,outdoors,30,REI,4:5,
+2026-11-30,travel,1,Beis,9:16,
+2026-11-30,travel,2,Airalo Global eSIM Store,9:16,6
+2026-11-30,travel,3,Airalo Global eSIM Store,9:16,
+2026-11-30,travel,4,Contiki,9:16,
+2026-11-30,travel,5,Aman Resorts,9:16,1
+2026-11-30,travel,6,Ekster,9:16,
+2026-11-30,travel,7,Kindred,9:16,
+2026-11-30,travel,8,Beis,9:16,
+2026-11-30,travel,9,Holafly - English,9:16,
+2026-11-30,travel,10,Beis,9:16,
+2026-11-30,travel,11,Contiki,9:16,19
+2026-11-30,travel,12,Beis,9:16,
+2026-11-30,travel,13,Trtl,9:16,4
+2026-11-30,travel,14,Trtl,9:16,
+2026-11-30,travel,15,Magellan Jets,9:16,8
+2026-11-30,travel,16,Magellan Jets,9:16,8
+2026-11-30,travel,17,Magellan Jets,1:1,
+2026-11-30,travel,18,Away,4:5,11
+2026-11-30,travel,19,Away,9:16,3
+2026-11-30,travel,20,Away,1:1,
+2026-11-30,travel,21,Away,9:16,1
+2026-11-30,travel,22,Ekster,9:16,
+2026-11-30,travel,23,Ekster,9:16,
+2026-11-30,travel,24,Ekster,9:16,
+2026-11-30,travel,25,Ekster,9:16,
+2026-11-30,travel,26,CALPAK,1:1,1
+2026-11-30,travel,27,CALPAK,9:16,
+2026-11-30,travel,28,CALPAK,4:5,
+2026-11-30,travel,29,CALPAK,4:5,
+2026-11-30,travel,30,Db,9:16,
+2026-11-30,beauty,1,Wonderskin,9:16,11
+2026-11-30,beauty,2,IL MAKIAGE,9:16,
+2026-11-30,beauty,3,Jones Road Beauty,9:16,
+2026-11-30,beauty,4,Jones Road Beauty,9:16,
+2026-11-30,beauty,5,Glossier,9:16,20
+2026-11-30,beauty,6,Static Nails,4:5,26
+2026-11-30,beauty,7,Jones Road Beauty,9:16,
+2026-11-30,beauty,8,Rosabella,1:1,
+2026-11-30,beauty,9,Jolie,4:5,
+2026-11-30,beauty,10,Jones Road Beauty,9:16,
+2026-11-30,beauty,11,Typology,9:16,11
+2026-11-30,beauty,12,ILIA Beauty,4:5,
+2026-11-30,beauty,13,Jones Road Beauty,9:16,
+2026-11-30,beauty,14,Tower 28 Beauty,9:16,45
+2026-11-30,beauty,15,Jones Road Beauty,9:16,
+2026-11-30,beauty,16,Jones Road Beauty,9:16,
+2026-11-30,beauty,17,rms beauty,1:1,7
+2026-11-30,beauty,18,Saie Beauty,1:1,
+2026-11-30,beauty,19,Summer Fridays,9:16,14
+2026-11-30,beauty,20,PATTERN,9:16,
+2026-11-30,beauty,21,MERIT,9:16,
+2026-11-30,beauty,22,Thrive Causemetics,9:16,
+2026-11-30,beauty,23,Jones Road Beauty,9:16,
+2026-11-30,beauty,24,Jones Road Beauty,9:16,
+2026-11-30,beauty,25,Jolie,9:16,
+2026-11-30,beauty,26,Glossier,9:16,28
+2026-11-30,beauty,27,Medicube,1:1,39
+2026-11-30,beauty,28,Kitsch,9:16,21
+2026-11-30,beauty,29,Kitsch,9:16,23
+2026-11-30,beauty,30,Smooche,9:16,1
+2026-11-30,sports-fitness,1,Use Cadence,9:16,
+2026-11-30,sports-fitness,2,Use Cadence,9:16,
+2026-11-30,sports-fitness,3,Nuun Hydration,4:5,
+2026-11-30,sports-fitness,4,Montecwear,4:5,
+2026-11-30,sports-fitness,5,runna,9:16,
+2026-11-30,sports-fitness,6,Hyperice,9:16,17
+2026-11-30,sports-fitness,7,Nike Strength,9:16,
+2026-11-30,sports-fitness,8,Use Cadence,9:16,
+2026-11-30,sports-fitness,9,Vivobarefoot,9:16,
+2026-11-30,sports-fitness,10,AFTCO,1:1,
+2026-11-30,sports-fitness,11,runna,9:16,
+2026-11-30,sports-fitness,12,Prime Prometics,1:1,8
+2026-11-30,sports-fitness,13,Prime Prometics,9:16,8
+2026-11-30,sports-fitness,14,Skratch Labs,9:16,
+2026-11-30,sports-fitness,15,Use Cadence,9:16,5
+2026-11-30,sports-fitness,16,Use Cadence,9:16,5
+2026-11-30,sports-fitness,17,Alphalete,9:16,
+2026-11-30,sports-fitness,18,Alphalete,9:16,
+2026-11-30,sports-fitness,19,Waterboy,9:16,
+2026-11-30,sports-fitness,20,True Linkswear,9:16,
+2026-11-30,sports-fitness,21,True Linkswear,9:16,
+2026-11-30,sports-fitness,22,LIQUIDZ,4:5,2
+2026-11-30,sports-fitness,23,Nuun Hydration,9:16,
+2026-11-30,sports-fitness,24,Malbon Golf,9:16,
+2026-11-30,sports-fitness,25,Free People,9:16,11
+2026-11-30,sports-fitness,26,Use Cadence,9:16,9
+2026-11-30,sports-fitness,27,Maurten,4:5,
+2026-11-30,sports-fitness,28,Skratch Labs,9:16,
+2026-11-30,sports-fitness,29,Hyperice,4:5,
+2026-11-30,sports-fitness,30,DICK'S Sporting Goods,1:1,
+2026-11-30,finance,1,SoFi,9:16,
+2026-11-30,finance,2,NerdWallet,4:5,
+2026-11-30,finance,3,Figure,1:1,1
+2026-11-30,finance,4,Progressive,4:5,1
+2026-11-30,finance,5,SoFi,4:5,24
+2026-11-30,finance,6,Rocket,9:16,6
+2026-11-30,finance,7,Upstart,9:16,8
+2026-11-30,finance,8,Upstart,9:16,16
+2026-11-30,finance,9,Ethos,9:16,
+2026-11-30,finance,10,Wise,9:16,20
+2026-11-30,finance,11,Venmo,9:16,11
+2026-11-30,finance,12,Wealthsimple,4:5,1
+2026-11-30,finance,13,Elavate,9:16,9
+2026-11-30,finance,14,Progressive,9:16,17
+2026-11-30,finance,15,SoFi,9:16,8
+2026-11-30,finance,16,Intuit QuickBooks,9:16,8
+2026-11-30,finance,17,Wealthsimple,4:5,
+2026-11-30,finance,18,Pocket AI,9:16,
+2026-11-30,finance,19,Figure,1:1,10
+2026-11-30,finance,20,Copilot Money,9:16,11
+2026-11-30,finance,21,Yomoni,9:16,
+2026-11-30,finance,22,Betterment,4:5,7
+2026-11-30,finance,23,OTTO Insurance,9:16,
+2026-11-30,finance,24,OTTO Insurance,9:16,
+2026-11-30,finance,25,SoFi,9:16,14
+2026-11-30,finance,26,SoFi,4:5,12
+2026-11-30,finance,27,State Farm,9:16,
+2026-11-30,finance,28,State Farm,9:16,14
+2026-11-30,finance,29,State Farm,9:16,14
+2026-11-30,finance,30,State Farm,9:16,14
+2026-11-30,education,1,Preply,9:16,1
+2026-11-30,education,2,Jumpspeak,9:16,14
+2026-11-30,education,3,Jun Yuh,9:16,
+2026-11-30,education,4,MakesYouFluent,1:1,
+2026-11-30,education,5,Preply,9:16,22
+2026-11-30,education,6,Jumpspeak,1:1,20
+2026-11-30,education,7,Iman Gadzhi,1:1,10
+2026-11-30,education,8,Preply,1:1,
+2026-11-30,education,9,Babbel,9:16,
+2026-11-30,education,10,Babbel,9:16,
+2026-11-30,education,11,Preply,1:1,
+2026-11-30,education,12,Foundr,4:5,
+2026-11-30,education,13,Foundr,4:5,
+2026-11-30,education,14,Preply,9:16,1
+2026-11-30,education,15,Blinkist,9:16,
+2026-11-30,education,16,MasterClass,9:16,
+2026-11-30,education,17,Foundr,9:16,4
+2026-11-30,education,18,Primrose Schools,9:16,1
+2026-11-30,education,19,Iman Gadzhi,9:16,
+2026-11-30,education,20,Iman Gadzhi,9:16,
+2026-11-30,education,21,Mindvalley,4:5,5
+2026-11-30,education,22,Shelby Sapp,9:16,1
+2026-11-30,education,23,Coursera,9:16,12
+2026-11-30,education,24,Cole Gordon,4:5,
+2026-11-30,education,25,Cole Gordon,4:5,
+2026-11-30,education,26,Shelby Sapp,9:16,8
+2026-11-30,education,27,Shelby Sapp,1:1,9
+2026-11-30,education,28,Shelby Sapp,16:9,8
+2026-11-30,education,29,Blinkist,4:5,11
+2026-11-30,education,30,MasterClass,1:1,
+2026-11-30,pets,1,Spot and Tango,9:16,10
+2026-11-30,pets,2,Spot and Tango,1:1,14
+2026-11-30,pets,3,The Farmer's Dog,3:4,18
+2026-11-30,pets,4,Wuffes,9:16,17
+2026-11-30,pets,5,Spot and Tango,9:16,25
+2026-11-30,pets,6,Wuffes,9:16,23
+2026-11-30,pets,7,Wuffes,9:16,43
+2026-11-30,pets,8,Wuffes,9:16,5
+2026-11-30,pets,9,Spot and Tango,9:16,1
+2026-11-30,pets,10,Wuffes,9:16,2
+2026-11-30,pets,11,The Farmer's Dog,9:16,15
+2026-11-30,pets,12,Native Pet,1:1,
+2026-11-30,pets,13,Native Pet,1:1,12
+2026-11-30,pets,14,Spot and Tango,9:16,14
+2026-11-30,pets,15,PetLab Co.,9:16,13
+2026-11-30,pets,16,PetLab Co.,9:16,13
+2026-11-30,pets,17,We Feed Raw,1:1,
+2026-11-30,pets,18,Lyka Pet Food,4:5,
+2026-11-30,pets,19,Ollie,9:16,1
+2026-11-30,pets,20,Wuffes,9:16,17
+2026-11-30,pets,21,Ollie,9:16,22
+2026-11-30,pets,22,Ollie,9:16,23
+2026-11-30,pets,23,We Feed Raw,9:16,
+2026-11-30,pets,24,Wuffes,9:16,23
+2026-11-30,pets,25,Native Pet,9:16,
+2026-11-30,pets,26,Native Pet,1:1,
+2026-11-30,pets,27,Native Pet,9:16,
+2026-11-30,pets,28,Different Dog,4:5,4
+2026-11-30,pets,29,Different Dog,9:16,4
+2026-11-30,pets,30,Butternut Box,9:16,
+2026-11-30,intimates,1,Adore Me,1:1,12
+2026-11-30,intimates,2,Radiancy,1:1,
+2026-11-30,intimates,3,Huha,9:16,
+2026-11-30,intimates,4,Huha,9:16,
+2026-11-30,intimates,5,Negative Underwear,4:5,
+2026-11-30,intimates,6,Knix,4:5,
+2026-11-30,intimates,7,Honeylove,9:16,
+2026-11-30,intimates,8,bound,9:16,
+2026-11-30,intimates,9,bound,9:16,9
+2026-11-30,intimates,10,bound,9:16,
+2026-11-30,intimates,11,bound,9:16,
+2026-11-30,intimates,12,Thirdlove,9:16,1
+2026-11-30,intimates,13,Savage X Fenty,9:16,8
+2026-11-30,intimates,14,Savage X Fenty,9:16,8
+2026-11-30,intimates,15,Adore Me,1:1,
+2026-11-30,intimates,16,Commando,9:16,8
+2026-11-30,intimates,17,Shapermint,4:5,1
+2026-11-30,intimates,18,marlies dekkers,1:1,11
+2026-11-30,intimates,19,Huha,9:16,
+2026-11-30,intimates,20,Triumph,9:16,
+2026-11-30,intimates,21,Thirdlove,4:5,
+2026-11-30,intimates,22,bound,3:4,
+2026-11-30,intimates,23,bound,9:16,
+2026-11-30,intimates,24,Pepper,9:16,17
+2026-11-30,intimates,25,Lounge Underwear,9:16,
+2026-11-30,intimates,26,Shapermint,9:16,
+2026-11-30,intimates,27,Shapermint,9:16,10
+2026-11-30,intimates,28,Eberjey,9:16,16
+2026-11-30,intimates,29,Thirdlove,1:1,
+2026-11-30,intimates,30,Honeylove,9:16,
+2026-11-30,real-estate,1,Opendoor,9:16,6
+2026-11-30,real-estate,2,Taylor Morrison,1:1,1
+2026-11-30,real-estate,3,D.R. Horton Homes,9:16,1
+2026-11-30,real-estate,4,Zillow,4:5,28
+2026-11-30,real-estate,5,D.R. Horton Homes,9:16,18
+2026-11-30,real-estate,6,D.R. Horton Homes,9:16,
+2026-11-30,real-estate,7,Taylor Morrison,4:5,
+2026-11-30,real-estate,8,Offerpad,1:1,
+2026-11-30,real-estate,9,Taylor Morrison,1:1,
+2026-11-30,real-estate,10,Ryan Homes,1:1,
+2026-11-30,real-estate,11,Taylor Morrison,4:5,
+2026-11-30,real-estate,12,Zillow,1:1,
+2026-11-30,real-estate,13,Zillow,9:16,
+2026-11-30,real-estate,14,Zillow,9:16,
+2026-11-30,real-estate,15,Pulte Homes,9:16,
+2026-11-30,real-estate,16,D.R. Horton Homes,16:9,
+2026-11-30,real-estate,17,Zillow,9:16,
+2026-11-30,real-estate,18,Zillow,9:16,
+2026-11-30,productivity,1,ClickUp,9:16,9
+2026-11-30,productivity,2,Grammarly,1:1,
+2026-11-30,productivity,3,Brainrot Screen Time Control,4:5,
+2026-11-30,productivity,4,Notion,9:16,
+2026-11-30,productivity,5,Brainrot Screen Time Control,9:16,
+2026-11-30,productivity,6,Brainrot Screen Time Control,9:16,
+2026-11-30,productivity,7,Wispr Flow,9:16,
+2026-11-30,productivity,8,Wispr Flow,9:16,
+2026-11-30,productivity,9,Wispr Flow,9:16,
+2026-11-30,productivity,10,Wispr Flow,9:16,
+2026-11-30,productivity,11,Intelligent Change,9:16,
+2026-11-30,productivity,12,Intelligent Change,4:5,
+2026-11-30,productivity,13,Intelligent Change,4:5,
+2026-11-30,productivity,14,Notion,9:16,
+2026-11-30,productivity,15,Intelligent Change,9:16,
+2026-11-30,productivity,16,Adobe Acrobat,9:16,
+2026-11-30,productivity,17,Adobe Acrobat,4:5,
+2026-11-30,productivity,18,ClickUp,4:5,7
+2026-11-30,productivity,19,ClickUp,9:16,10
+2026-11-30,productivity,20,Granola - AI notepad,9:16,6
+2026-11-30,productivity,21,Graymatter,9:16,8
+2026-11-30,productivity,22,Grammarly,9:16,
+2026-11-30,productivity,23,Grammarly,1:1,
+2026-11-30,productivity,24,Granola - AI notepad,9:16,12
+2026-11-30,productivity,25,Opal・#1 Screen Time App,9:16,
+2026-11-30,productivity,26,Opal・#1 Screen Time App,9:16,
+2026-11-30,productivity,27,Notion,4:5,17
+2026-11-30,productivity,28,ClickUp,4:5,
+2026-11-30,productivity,29,ClickUp,9:16,
+2026-11-30,productivity,30,ClickUp,9:16,
+2026-11-30,gaming,1,DraftKings,9:16,
+2026-11-30,gaming,2,DraftKings Sports,9:16,4
+2026-11-30,gaming,3,PlayStation,9:16,7
+2026-11-30,gaming,4,bet365,4:5,
+2026-11-30,gaming,5,William Hill,9:16,
+2026-11-30,gaming,6,PrizePicks,9:16,
+2026-11-30,gaming,7,PrizePicks,9:16,
+2026-11-30,gaming,8,Game Master Worlds,1:1,
+2026-11-30,gaming,9,Game Master Worlds,9:16,
+2026-11-30,gaming,10,Game Master Worlds,1:1,
+2026-11-30,gaming,11,Game Master Worlds,1:1,
+2026-11-30,gaming,12,RpgAdventures,9:16,
+2026-11-30,gaming,13,RpgAdventures,9:16,
+2026-11-30,gaming,14,Exalted Funeral,4:5,
+2026-11-30,gaming,15,Free League Publishing,1:1,
+2026-11-30,footwear,1,HIKE Footwear,4:5,
+2026-11-30,footwear,2,HIKE Footwear,9:16,
+2026-11-30,footwear,3,HIKE Footwear,4:5,
+2026-11-30,footwear,4,HIKE Footwear,4:5,
+2026-11-30,footwear,5,HIKE Footwear,9:16,
+2026-11-30,footwear,6,Patricia Green Collection,9:16,
+2026-11-30,medical,1,Thérapie Clinic,9:16,
+2026-11-30,medical,2,A Race Against Blindness,9:16,2
+2026-11-30,medical,3,A Race Against Blindness,9:16,1
+2026-11-30,medical,4,A Race Against Blindness,9:16,1
+2026-11-30,medical,5,A Race Against Blindness,9:16,1
+2026-11-30,medical,6,A Race Against Blindness,9:16,1
+2026-11-30,medical,7,A Race Against Blindness,9:16,1
+2026-11-30,medical,8,A Race Against Blindness,9:16,1
+2026-11-30,medical,9,A Race Against Blindness,9:16,1
+2026-11-30,medical,10,A Race Against Blindness,9:16,1
+2026-11-30,medical,11,A Race Against Blindness,9:16,2
+2026-11-30,medical,12,A Race Against Blindness,9:16,1
+2026-11-30,medical,13,A Race Against Blindness,9:16,1
+2026-11-30,medical,14,A Race Against Blindness,9:16,2
+2026-11-30,medical,15,A Race Against Blindness,9:16,2
+2026-11-30,medical,16,A Race Against Blindness,9:16,1
+2026-11-30,medical,17,A Race Against Blindness,9:16,1
+2026-11-30,medical,18,A Race Against Blindness,9:16,2
+2026-11-30,medical,19,A Race Against Blindness,9:16,1
+2026-11-30,medical,20,A Race Against Blindness,9:16,1
+2026-11-30,medical,21,A Race Against Blindness,9:16,1
+2026-11-30,medical,22,A Race Against Blindness,9:16,2
+2026-11-30,medical,23,A Race Against Blindness,9:16,2
+2026-11-30,medical,24,A Race Against Blindness,9:16,1
+2026-11-30,medical,25,A Race Against Blindness,9:16,1
+2026-11-30,medical,26,A Race Against Blindness,9:16,2
+2026-11-30,medical,27,A Race Against Blindness,9:16,2
+2026-11-30,medical,28,A Race Against Blindness,9:16,1
+2026-11-30,medical,29,A Race Against Blindness,9:16,2
+2026-11-30,medical,30,A Race Against Blindness,9:16,2
+2026-11-30,luxury,1,CHANEL,1:1,
+2026-11-30,luxury,2,CHANEL,1:1,6
+2026-11-30,luxury,3,CHANEL,1:1,6
+2026-11-30,luxury,4,CHANEL,1:1,8
+2026-11-30,luxury,5,CHANEL,1:1,
+2026-11-30,luxury,6,CHANEL,1:1,
+2026-11-30,luxury,7,CHANEL,9:16,
+2026-11-30,luxury,8,CHANEL,1:1,8
+2026-11-30,luxury,9,CHANEL,1:1,8
+2026-11-30,luxury,10,CHANEL,1:1,8
+2026-11-30,luxury,11,CHANEL,1:1,8
+2026-11-30,luxury,12,CHANEL,1:1,8
+2026-11-30,luxury,13,CHANEL,1:1,8
+2026-11-30,luxury,14,CHANEL,1:1,8
+2026-11-30,luxury,15,CHANEL,9:16,
+2026-11-30,luxury,16,CHANEL,9:16,8
+2026-11-30,luxury,17,CHANEL,4:5,8
+2026-11-30,luxury,18,CHANEL,9:16,8
+2026-11-30,luxury,19,CHANEL,4:5,8
+2026-11-30,luxury,20,CHANEL,1:1,8
+2026-11-30,luxury,21,CHANEL,1:1,
+2026-11-30,luxury,22,CHANEL,1:1,
+2026-11-30,luxury,23,CHANEL,1:1,
+2026-11-30,luxury,24,CHANEL,9:16,
+2026-11-30,luxury,25,CHANEL,1:1,
+2026-11-30,luxury,26,CHANEL,9:16,
+2026-11-30,luxury,27,CHANEL,1:1,
+2026-11-30,luxury,28,CHANEL,1:1,
+2026-11-30,luxury,29,CHANEL,9:16,
+2026-11-30,luxury,30,CHANEL,1:1,
+2026-11-30,automotive,1,CarMax,4:5,26
+2026-11-30,automotive,2,Chemical Guys,9:16,
+2026-11-30,automotive,3,Quick Quack Car Wash,1:1,7
+2026-11-30,automotive,4,Rivian,9:16,1
+2026-11-30,automotive,5,Rivian,9:16,1
+2026-11-30,automotive,6,Rivian,9:16,1
+2026-11-30,automotive,7,El Car Wash,1:1,7
+2026-11-30,automotive,8,Rivian,9:16,11
+2026-11-30,automotive,9,Rivian,9:16,1
+2026-11-30,automotive,10,Carvana,1:1,
+2026-11-30,automotive,11,El Car Wash,9:16,1
+2026-11-30,automotive,12,Kawasaki USA,9:16,20
+2026-11-30,automotive,13,Porsche,1:1,20
+2026-11-30,automotive,14,Mister Car Wash,1:1,
+2026-11-30,automotive,15,living_withlindsay,9:16,
+2026-11-30,automotive,16,Carvana,4:5,
+2026-11-30,automotive,17,Carvana,4:5,
+2026-11-30,automotive,18,Carvana,4:5,
+2026-11-30,automotive,19,El Car Wash,9:16,1
+2026-11-30,automotive,20,Club Car Wash,300:157,
+2026-11-30,automotive,21,Club Car Wash,4:5,
+2026-11-30,automotive,22,Club Car Wash,9:16,
+2026-11-30,automotive,23,Tire Rack,300:157,
+2026-11-30,automotive,24,Tommy's Express Car Wash,1:1,23
+2026-11-30,automotive,25,Tommy's Express Car Wash,1:1,23
+2026-11-30,automotive,26,Rivian,4:5,1
+2026-11-30,automotive,27,Safelite,9:16,15
+2026-11-30,automotive,28,Carmarket,1:1,
+2026-11-30,automotive,29,Norweld,1:1,36
+2026-11-30,automotive,30,Sea-Doo,1:1,
+2026-11-30,marketplace,1,DoorDash,1:1,5
+2026-11-30,toys-games,1,Camp Snap Camera,9:16,10
+2026-11-30,toys-games,2,The Max Letters,9:16,
+2026-11-30,toys-games,3,The Max Letters,9:16,
+2026-11-30,toys-games,4,The Woobles,9:16,
+2026-11-30,toys-games,5,The Max Letters,9:16,109
+2026-11-30,toys-games,6,The Woobles,9:16,
+2026-11-30,toys-games,7,cuddle + kind,9:16,
+2026-11-30,toys-games,8,cuddle + kind,9:16,
+2026-11-30,toys-games,9,The Woobles,9:16,
+2026-11-30,toys-games,10,The Woobles,9:16,
+2026-11-30,toys-games,11,Exploding Kittens,1:1,
+2026-11-30,toys-games,12,cuddle + kind,9:16,
+2026-11-30,toys-games,13,tonies,4:5,
+2026-11-30,toys-games,14,The Woobles,9:16,
+2026-11-30,toys-games,15,The Woobles,9:16,
+2026-11-30,toys-games,16,The Woobles,9:16,
+2026-11-30,toys-games,17,Unstable Games,4:5,
+2026-11-30,toys-games,18,Big Potato,1:1,
+2026-11-30,toys-games,19,Big Potato,9:16,
+2026-11-30,toys-games,20,Big Potato,1:1,
+2026-11-30,toys-games,21,Big Potato,4:5,
+2026-11-30,toys-games,22,Big Potato,4:5,
+2026-11-30,toys-games,23,cuddle + kind,9:16,

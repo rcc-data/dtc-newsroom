@@ -1,0 +1,113 @@
+Cyber Monday Spending, Holiday Gifting Ads & Ecommerce Popup Optimization
+https://www.directtoconsumer.co/newsletter/cyber-monday-spending-holiday-gifting-creative-popup-optimization
+2026-11-30
+
+Good morning.
+Happy Cyber Monday to all those observing the Great Lock-In of 2026 (aka, anyone in ecom this past week 😝).
+We're wishing you all a big final day of BFCM!
+And if things have been going really well for you this weekend, come brag about it in our inbox by replying to this email! We love hearing what you guys are up to, and our team will be reading all your replies.
+Here's what's in the stack today:
+The latest BFCM spending figures
+How to give your winning ads a little holiday makeover
+Getting to know your December gift buyers
+And more!
+Let's get into it. 👇
+---
+🛍️ Thanksgiving spending came in ahead of expectations
+We're heading into Cyber Monday with some encouraging numbers.
+U.S. shoppers spent
+$7.1 billion online on Thanksgiving Day
+, up 10.4% YoY and ahead of Adobe's $6.9 billion forecast.
+Adobe is also
+forecasting $15.1 billion in online spending today
+, up 6.2% YoY.
+When you're comparing your own BFCM performance to last year, dig into how much of your revenue growth came from more orders versus bigger baskets, and how much margin you're keeping after discounts and ad spend.
+🔑 Running ChatGPT Ads? Check your inbox
+OpenAI is making a change to its ChatGPT Ads account settings on December 9.
+According to an advertiser email
+shared by Search Engine Land
+, accounts will allow connections to approved third-party apps by default.
+You'll still need to authorize an app before it can access or manage your advertising data, and its permissions are limited to what the person connecting it can already access.
+If you want to keep partner connections disabled, you'll need to reply to OpenAI's email by December 8.
+You can review your settings under External Access → Organization defaults → ChatGPT Ads.
+🌎 More tariff changes could be coming in 2027
+If you're starting to work through next year's inventory orders, here's something to factor into your planning.
+The U.S. Trade Representative has
+proposed tariffs affecting 14 trading partners
+, including China, Vietnam, India, and the EU.
+Proposed rates reach up to 20% for certain Chinese goods and up to 35% for Vietnamese goods, with exemptions and adjustments for existing duties.
+There's still room for these rates to change. Before committing to your next big purchase order, talk to your customs broker about how the proposals could affect your landed costs.
+🛒 Amazon might let Muse back in
+Remember when Amazon blocked Meta's AI shopping agent, Muse, from accessing its store?
+Well,
+Fortune reports
+that the two companies are now discussing a potential deal, and advertising and product search are among the sticking points.
+For Amazon sellers, one particularly interesting detail will be what happens to sponsored product placements when shoppers browse through a third-party AI assistant.
+There's no confirmed deal yet.
+---
+🎁 Are your ads ready for gifting season?
+Once Cyber Monday wraps up, we've still got a few good weeks of holiday shopping ahead of us.
+And there's a good reason to get some gifting creative into your mix. For one
+Pilothouse
+client, gifting ads delivered approximately
+40% higher ROAS than evergreen ads while receiving more than twice the spend
+.
+Here's what the Pilothouse Meta team recommends preparing for December.
+1️⃣ Give your winning creative a little holiday makeover
+Before you book another creative shoot, have a look through the assets you've already got.
+Could you add a gift guide headline to an existing product shot? Turn a few of your bestsellers into a “Gifts under $50” carousel? Show what your product looks like when it's wrapped and ready to go under the tree?
+We like the skincare example above because it narrows down who the products are for. And if you're selling gift sets, showing shoppers exactly what comes in the box can help them make a decision.
+Keep your profitable evergreen ads running and test a few gifting variations alongside them throughout December.
+2️⃣ Write your copy for the person doing the shopping
+Someone buying your coffee for themselves might want to know about the beans, roast, and flavor profile. Their partner might just need a little help picking something they'll love.
+Think about how you could adapt your existing ad hooks for someone buying your product as a gift.
+A few to get you started:
+The gift they'll reach for every morning
+For the friend who takes their coffee VERY seriously
+For the person who's already planning their next vacation
+Still stuck on what to get them?
+A little something for the host
+If you offer gift packaging or extended holiday returns, try working those details into your copy, too. They might help someone who's still on the fence about ordering.
+3️⃣ Get your shipping deadline ads ready now
+You probably already know the last day someone can order from you to get their package before Christmas.
+Get that date into a few creative templates now so you're ready to go when the deadline gets closer.
+Make sure the dates in your ads match what's on your site, especially if shipping times vary by location or shipping method. And remember to schedule those ads to turn off once the cutoff passes.
+If you sell digital gift cards, get a few ads ready for the last-minute crowd, too. There's always someone still shopping on Christmas Eve.
+---
+🤔 Who's buying your product in December?
+You've probably spent a good chunk of the year getting to know your customers. But how much do you know about the people buying gifts for them?
+Think about a skincare brand. Its regular customers might know exactly which ingredients they're looking for. Someone buying skincare for their partner might have absolutely no idea where to start.
+Aves from Pilothouse recommends doing a little digging into last year's holiday shoppers.
+Start with your reviews from December and January.
+Look for phrases like “bought this for my wife” or “my sister loved it.” See who people were shopping for, which products they picked, and how the recipient reacted.
+You could also reach out to a handful of customers who bought gift sets or placed larger orders last December. Offer them a small incentive to answer a few questions:
+Who were you shopping for?
+How did you decide what to buy?
+Was there anything that made choosing a gift difficult?
+How did the recipient like it?
+You might find that people are buying your products for someone you hadn't considered targeting before. Or that your gift buyers keep getting hung up on the same thing when deciding what to order.
+Both could give you some fresh ideas for your December ad hooks, creator briefs, and landing pages.
+---
+📧 Five ways to get more value out of your website popup
+Your website popup is one of the first interactions shoppers have with your brand. Yet many ecommerce teams set it up once and leave it untouched for months.
+In this DTC Podcast episode, Eric sat down with Sam Gardenswartz, SVP of Ecommerce and LTV at Grüns, and Shaan Arora, co-founder and CEO of Alia, to discuss popup optimization.
+Grüns discovered that its original mini-quiz popup was experiencing fatigue, much like paid ad creatives do. Through continuous testing, the brand was able to improve email opt-in rates without hurting conversion.
+Here are five popup optimizations worth testing:
+Experiment with interactive formats.
+Grüns found that a pick-a-card format performed best, with four cards outperforming nine.
+Capture email before SMS.
+Grüns found this sequence performed better, despite SMS being a more valuable channel for the brand.
+Test smaller discounts.
+Alia has seen 10% welcome offers deliver similar results to 15% offers.
+Introduce mystery offers.
+Build curiosity by revealing the welcome incentive only after shoppers submit their contact information.
+Remove the “No Thanks” button.
+Alia has seen this increase opt-ins without typically increasing bounce rates, but keep the close button visible.
+❗ Don't switch off your popups just because BFCM is over.
+With holiday shopping still underway, there's a valuable opportunity to grow your subscriber lists heading into 2027. Just make sure your popup reflects your current promotion.
+▶️
+Watch here
+|
+🎧
+Listen on Spotify
+*This bonus episode is sponsored by Alia.

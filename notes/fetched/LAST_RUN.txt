@@ -1,34 +1,12 @@
-2026-11-30 15:21 UTC
-NBNL: 1 items, 0 texts saved
-NBBLOG: nothing new
-CTC: 4 items, 0 texts saved
+2026-12-01 04:50 UTC
+NBNL: nothing new
+NBBLOG: 1 items, 1 texts saved
+CTC: 5 items, 1 texts saved
 HAUS: nothing new
 TW: 1 items, 0 texts saved
-MR: 4 items, 0 texts saved
+MR: 2 items, 0 texts saved
 2PM: 3 items, 1 texts saved
 GRAPHITE: nothing new
-DTCNL: 3 items, 0 texts saved
-HWSS: 1 items, 0 texts saved
-TWAPI: food_and_beverage 50m-99m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=food_and_beverage&gmvBand=50m-99m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: food_and_beverage 100m+ failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=food_and_beverage&gmvBand=100m%2B&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: health_and_beauty lt1m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=health_and_beauty&gmvBand=lt1m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: health_and_beauty 1m-10m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=health_and_beauty&gmvBand=1m-10m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: health_and_beauty 10m-50m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=health_and_beauty&gmvBand=10m-50m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: health_and_beauty 50m-99m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=health_and_beauty&gmvBand=50m-99m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: health_and_beauty 100m+ failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=health_and_beauty&gmvBand=100m%2B&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: health_and_wellness lt1m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=health_and_wellness&gmvBand=lt1m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: health_and_wellness 1m-10m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=health_and_wellness&gmvBand=1m-10m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: health_and_wellness 10m-50m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=health_and_wellness&gmvBand=10m-50m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: health_and_wellness 50m-99m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=health_and_wellness&gmvBand=50m-99m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: health_and_wellness 100m+ failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=health_and_wellness&gmvBand=100m%2B&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: home_and_garden lt1m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=home_and_garden&gmvBand=lt1m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: home_and_garden 1m-10m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=home_and_garden&gmvBand=1m-10m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: home_and_garden 10m-50m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=home_and_garden&gmvBand=10m-50m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: home_and_garden 50m-99m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=home_and_garden&gmvBand=50m-99m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: home_and_garden 100m+ failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=home_and_garden&gmvBand=100m%2B&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: lifestyle_and_boutique lt1m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=lifestyle_and_boutique&gmvBand=lt1m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: lifestyle_and_boutique 1m-10m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=lifestyle_and_boutique&gmvBand=1m-10m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: lifestyle_and_boutique 10m-50m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=lifestyle_and_boutique&gmvBand=10m-50m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: lifestyle_and_boutique 50m-99m failed: HTTP 429 for https://benchmark.triplewhalelabs.com/api/cohort?industry=lifestyle_and_boutique&gmvBand=50m-99m&aovBand=any&dateStart=2026-10-31&dateEnd=2026-11-29
-TWAPI: 39 cohorts saved for 2026-10-31 to 2026-11-29, 21 failed
+DTCNL: 4 items, 0 texts saved
+HWSS: nothing new
 RUNNETH: unchanged apparel (same since 2026-11-26), sports-fitness (same since 2026-11-26), retail (same since 2026-11-26), accessories (same since 2026-11-26)

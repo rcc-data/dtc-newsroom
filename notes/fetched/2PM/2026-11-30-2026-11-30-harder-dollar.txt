@@ -1,0 +1,101 @@
+Memo: The Harder Dollar
+https://2pml.com/2026/11/30/harder-dollar/
+2026-11-30
+
+The number grew, but this year felt different.
+The number grew again. Shopify’s merchants
+sold $7.6 billion
+on Black Friday, 21 percent more than a year ago. Adobe
+counted $13.1 billion
+in online sales across the country that day, and it expects today to be the first to pass $15 billion. I have published 2PM for nine years, and by the measures we normally use, this was a good weekend.
+It did not feel like one. The posts I saved over the weekend were not victory laps. One media buyer called it a nightmare, with ad prices up by half and order sizes down by nearly as much. By Saturday afternoon another was asking why sales had dropped since Friday, and the replies were people saying the same thing had happened to them.
+Growth held up this year, and everything about getting it seemed harder.
+The people who are best at this got more careful. The Taylor Holidays of the world, the operators who treat ad buying as a science, were more meticulous this year about what they would pay for a sale and when they would stop paying. You can see it in the numbers from
+Iris
+, which tracks a group of brands doing about $130 million between them. Their Black Friday revenue grew 11 percent, down from 25 percent last year, and their EBITDA grew 23 percent in both years. They gave up growth to protect profit.
+Most brands cannot do that. A small brand, or one in the middle of the market, does not have a forecasting team and cannot afford to sit out the biggest weekend of the year, so it spends.
+Northbeam’s
+data shows what that looked like on Friday.
+Vertical
+Ad spend
+Revenue
+New-customer CAC
+Apparel and fashion
++30.1%
++12.4%
++18.6%
+Pets
++28.5%
++0.1%
++2.5%
+Beauty and personal care
++25.9%
+-0.6%
++20.5%
+Electronics and auto
++14.8%
++6.2%
++15.3%
+Footwear and accessories
++8.9%
++5.8%
++5.5%
+Home goods
++3.1%
++6.7%
+-2.9%
+Supplements and nutrition
+-27.5%
+-19.5%
++4.7%
+Northbeam, median year-over-year change by vertical, Black Friday 2026 against 2025. Each column is its own median, and Northbeam notes the data is still settling.
+The typical apparel brand spent 30 percent more on ads and sold 12 percent more. Beauty brands spent a quarter more and sold what they sold last year, and so did pet brands. Oisin O’Connor of
+Recharge
+said the average merchant on his platform grew 3 percent this Black Friday, against 23 percent the year before. Small and mid-market brands may well have earned more this weekend than they did a year ago. They spent more and stressed more to do it.
+I want to say something about Shopify, because their number is viewed as law. Shopify’s sales people have an incredibly difficult job. Every quarter depends on every little win to grow the company’s share of commerce, its payments volume, and the narrative that goes with them. On its
+last earnings call
+the company said that about half of its growth came from merchants it did not have a year earlier. Somebody has to go and find those merchants every quarter, and move them.
+They are not helped by where the opportunities are. Counted by the number of migrations and not by their size, the largest pool of merchants ready to move is in the vice categories, the ones that are
+not allowed to use Shopify Payments
+. I had 37 conversations in a single one of those categories this year, and every one of those merchants was on BigCommerce or Magento. Each would count for Shopify on volume and for nothing on payments, and payments are where most of its revenue is made.
+What makes Shopify invulnerable is its people. Its top sales people are incredible. Its C-suite is a handful of individuals with strong personal brands and warm relationships with the executives who run large retailers, and when one of those retailers migrates, the quarter’s volume jumps. Downstream are the three or four agencies that those direct relationships have turned into mid to high eight-figure businesses. I say this with admiration. It is a hard way to grow, and they have to do it again every ninety days.
+What stays with me is the mood. It feels like we are lacking the spirit that normally overtakes us at this time of year. We are spending on essentials. We are spending on preparation and flexibility. We are clawing ourselves into more debt just to do the same things we did last year.
+The data agrees.
+Adobe
+expected shoppers
+to use Black Friday discounts to stock up on toiletries and cleaning supplies, and they did. Costco
+sold out of most of its generators
+online in mid-November, after a run of technology outages grounded flights and took down online banking. Credit card balances are
+at a record
+, and Americans borrowed against their homes last quarter at the fastest pace since 2005. Prices are rising faster than pay. Gas was above four dollars for much of the year, and in May the University of Michigan’s consumer survey
+fell to the lowest reading in its history
+. A record $21.3 billion of this season’s online shopping is expected to go on installment plans, and January is when those payments and the card statements arrive together.
+On Black Friday itself, regulators
+closed United Fidelity Bank
+in Indiana, a $5.9 billion lender that had bet almost everything on apartment loans. It was the largest bank failure in the country in more than two years. It happened the same day as the record.
+Even the thing that was supposed to make this easier did not. This was meant to be the first holiday when software did some of our shopping for us, and by
+Bain’s estimate
+agents complete about one online purchase in 250.
+When I put all of it side by side, the same thing shows up at every level: households spent more and borrowed to do it, brands sold more and paid more for each sale, the best operators protected their profit by giving up growth, and Shopify grew by a fifth and had to go out and find half of that growth. Nobody in that chain had an easy year, including the ones who won.
+Something feels off this year, and it is bigger than our industry.
+America is more aware of its pressing issues than it was a year ago. People know what gas and groceries cost and what they owe on their cards. The
+national numbers
+say layoffs are down from last year, and they also say that a fifth of the layoffs announced this year named artificial intelligence as the reason. The country has been
+adding fewer than fifty thousand jobs a month
+, and more than a quarter of the people out of work have been looking for six months or longer.
+The growth we are celebrating came from the very top. Enterprise brands have accounted for an outsized chunk of Shopify’s volume growth. Well-heeled and well-funded brands are using some of the best advertisers in the business, at great cost, to achieve top-line growth. Everyone else spent more to stay where they were.
+Meanwhile, CEOs continue to tout the big moment for AI and what it will mean for jobs. Compute may write the code, design the pages, compile the sales lists, curate the products and even place the order. Agents are not buying any of it for themselves.
+A person with a paycheck is still the last mile of every sale, and compute may technically purchase diapers. But those goods will never be for compute’s children.
+I am concerned. If we don’t make it easier for North Americans to thrive, the audience for commerce will rely more and more on the right side of an economically bifurcated electorate. This is a take that isn’t written out of ambition towards being right but rather empathy and hope that this feeling is wrong.
+Research and Writing by Web Smith
+Note: the header image features a product image from CMFRT. Based on the
+SignalStack database
+, it’s one of the two fastest growing brands in eCommerce.
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like this:
+Like
+Loading…

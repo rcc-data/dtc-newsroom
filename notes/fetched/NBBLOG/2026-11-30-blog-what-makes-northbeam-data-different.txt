@@ -1,0 +1,171 @@
+November 30, 2026 Blog What Makes Northbeam Data Different? Every click, every verified view, every order counted once. Zach Sherrod
+https://www.northbeam.io/blog/what-makes-northbeam-data-different
+2026-11-30
+
+Watch Now
+Navigating E-Commerce through Uncertainty
+Northbeam + Shipbob + Logical Position 2025 Outlook on Tariffs, TikTok, & Consumer Trends
+Book a demo
+Login
+x
+Blog
+What Makes Northbeam Data Different?
+Every click, every verified view, every order counted once.
+Zach Sherrod
+November 30, 2026
+8
+min read
+table of contents
+TL;DR
+Northbeam starts from the order, not the ad platform.
+First-party clicks from the Northbeam pixel and your real order feed are the backbone; platform-reported conversions never are.
+Views are verified, not modeled.
+Clicks + Deterministic Views receives impression data directly from 16 ad platforms and matches each view to an order by exact identifiers such as order ID, hashed email or phone.
+Every order is worth 100% of itself.
+Credit is split across the full journey and deduplicated across channels, so the sum of your channels equals your actual revenue.
+Accrual accounting credits the day the ad did its work
+, not just the day the money came in, so upper-funnel channels are judged on what they produced.
+Attribution is never locked.
+Northbeam recalculates as late data arrives, keeps new, returning and subscription customers separate, and runs MTA, MMM and incrementality on the same data.
+Open Meta Ads Manager, Google Ads and TikTok on the same day and add up the revenue each one reports. The total will be bigger than what Shopify says you sold. That is not a bug in any one platform. Each one attributes conversions inside its own walls, on its own window, with no view of what the other platforms did. When a shopper sees a TikTok, clicks a Meta ad and converts from branded search, three systems claim the same order.
+Northbeam exists to replace that stack of competing claims with one set of numbers your CMO, CFO and media buyers can all use. This post covers what is actually different about how Northbeam builds its data: where the data comes from, how views and clicks are counted, how credit is split, and why the result reconciles to your bank account.
+It starts with first-party clicks and real orders
+Northbeam's foundation is a first-party pixel on your site and your real order feed.
+The pixel records every tracked visit, on every channel, from paid social and search to email, SMS, affiliate and organic. Your store sends the orders. Northbeam stitches those two streams into one customer journey per shopper, across devices and sessions.
+That sounds basic, but it is the opposite of how most reporting works. Platform dashboards, and many "attribution" tools built on top of them, start from what the ad platform says it converted and adjust from there. Northbeam never uses a platform-reported conversion as a source of truth. Every credited click is one the pixel observed, tied to an order the store confirmed.
+Because the data is first-party, it is also resilient. A platform outage, an attribution-setting change inside an ad manager, or a browser privacy update changes what the platforms report. It does not change what Northbeam observed on your site.
+Verified views from 16 ad platforms
+Clicks alone miss most of what paid social, video and CTV actually do. Nobody clicks a TV ad, and most people who buy after a TikTok or a Reel never clicked it. For years the choice was to ignore views or to accept each platform's own view-through number, which is the platform grading its own homework.
+Clicks + Deterministic Views (C+DV)
+is Northbeam's answer, and it is the first attribution model to connect verified ad views and clicks across platforms to real orders.
+Participating platforms send Northbeam their impression and view data directly. Northbeam then matches each view to an order using exact identifiers, such as order ID, hashed email or phone. If a view cannot be matched deterministically, it earns nothing. Nothing is inferred and nothing is modeled.
+Today 16 ad platforms send verified view data into C+DV: Meta, TikTok, Snapchat, Pinterest, Reddit, X, AppLovin, LiveIntent, Universal Ads, The Trade Desk, Roku, MNTN, Vibe, Paramount, Keynes Digital and Neon Pixel. That list spans social, programmatic, in-app and seven CTV partners, which is why CTV moves from a brand line item to a measurable performance channel inside Northbeam.
+Three details matter in how those views are counted:
+Every verified view in the journey earns credit, pooled by platform.
+A platform cannot win more credit simply by serving more impressions, and the model does not stop at the most recent view.
+Paid clicks and paid views take precedence
+over Direct, Organic, Organic Search, Branded Search, Email and SMS, so the channel that created demand is not outranked by the channel that collected it.
+View data is processed in Northbeam's clean room
+, refreshed three times a day, and covers international traffic.
+For channels that do not yet send a verified feed, Northbeam offers Clicks + Modeled Views, where a machine-learning model infers view credit from impression and engagement data on a one-day view window. The two are kept separate on purpose. You always know whether a number is observed or estimated.
+Every order is counted once
+In Northbeam, an order can only ever be worth 100% of itself.
+Multi-touch attribution splits that order across every click and verified view in the journey. When Meta, TikTok and branded search all touched the same purchase, they share it. They do not each get all of it.
+That is what deduplication means in practice. The revenue you see by channel in Northbeam adds up to the revenue you actually booked, not to some multiple of it. It is the reason Northbeam numbers look lower than platform numbers for any single channel, and it is also the reason finance can trust them.
+Deduplication runs at the event level too. A click and a view from the same ad within 30 seconds of each other are collapsed into one touchpoint, and safeguards keep unverified signals from diluting credit. Every attributed order can be opened in Northbeam, so you can see exactly which touchpoints earned a share of it and why.
+Accrual accounting: credit on the day the ad did its work
+Most ad managers show you revenue by the day the order was placed. That is fine for pacing, and it is how finance closes the books. It is a poor way to judge an ad. An awareness campaign that drives purchases a week later looks like a failure on the day it ran and looks like free revenue on the day the orders land.
+Northbeam reports the same data in two accounting modes.
+Cash Snapshot
+credits revenue to the day of purchase, which is the right view for pacing, budgets and reconciling to Shopify. Accrual Performance credits revenue back to the day each marketing touchpoint happened, which is the right view for deciding what to do with a campaign. The names mirror cash-basis and accrual accounting for a reason: they answer different questions, and Northbeam lets you switch between them.
+Accrual is also where attribution windows live. Northbeam first distributes an order's revenue across the full journey, then lets you choose how long after a touchpoint a conversion can earn that touchpoint credit: 1, 3, 7, 14, 30, 60 or 90 days, or LTV. Every conversion metric carries its window in the name, so ROAS (7d) and ROAS (1d) are never confused for each other.
+Attribution that is never locked
+Many tools assign credit once, when the order comes in, and never revisit it. If an ad platform reports late, if a view feed catches up, or if you integrate a new channel with a year of history, that data either gets dropped or gets bolted on to the side.
+Northbeam continuously recalculates attribution as new data arrives.
+Late-arriving events are folded back into the journeys they belong to. Historical data from a newly connected platform is attributed, not just displayed. And because the underlying journeys are preserved, you can recategorize your marketing at any time, whether that is new naming conventions, custom channel definitions or a completely custom taxonomy, without losing history or reprocessing anything by hand.
+New, returning and subscription customers, kept honest
+A first purchase, a second purchase the next day, and a subscription renewal are three different things, and they should not all count as "a conversion."
+Northbeam separates new and returning visitors, new and returning customers, and subscription orders
+, and lets you report first-time, returning or blended revenue against any channel.
+Northbeam also never inflates revenue. It reports the revenue you actually earned, deduplicated, and grades campaigns against profitability benchmarks that account for your whole channel mix rather than a flat ROAS target. If a channel is cheap because it is harvesting demand another channel created, the benchmarks reflect that.
+Fast enough to act on today
+Accurate data that arrives a week late is still a post-mortem.
+Northbeam's Real-Time Performance dashboard updates click-based attribution within about a minute of each order
+, pulls spend as the platforms report it, compares any hour to the same hour on any past day, and projects where the day will land. Verified view data refreshes three times a day. During a launch or a sale, you are watching attributed performance as it happens, not reconstructing it the next morning.
+One dataset for MTA, MMM and incrementality
+The last thing that makes Northbeam data different is what it is allowed to do.
+Multi-touch attribution, media mix modeling and incrementality testing all run on the same first-party data inside Northbeam.
+Daily decisions come from MTA. Budget planning comes from MMM. Causal proof comes from incrementality tests. Because they share a source, their answers can be compared instead of argued over.
+That data also flows back out.
+Northbeam Apex
+sends Northbeam's deduplicated, multi-touch attributed performance for each ad to partner platforms, refreshing as often as hourly, so Meta and AppLovin optimize delivery on first-party results instead of their own last-click view. In Northbeam A/B tests, Apex has driven up to 25% higher ROAS. Ad platforms send their impression data in, and take Northbeam's attributed results back out. That two-way trust is hard to earn, and Northbeam has no media to sell, so no channel's result is ever good or bad for Northbeam.
+More than 1,000 brands run on this data today. If you want to see how it compares to a specific tool you are using, the
+Northbeam comparison pages
+go line by line.
+Questions to ask any measurement provider
+Whether you are evaluating Northbeam or anyone else, these questions separate observed data from estimated data:
+Do you measure
+views
+as well as clicks, and in the same model?
+Which ad platforms send you
+impression-level view data directly
+, and is each view matched to an order with an exact identifier or modeled?
+Do you credit
+every
+verified impression in the journey, or only the last one?
+Is an order ever worth more than
+100% of itself
+across channels, or does your channel revenue reconcile to my actual revenue?
+Can I see performance by the
+date of the ad touchpoint
+as well as the date of the order, and switch between the two?
+If data arrives late, or I connect a new channel with history, is attribution
+recalculated
+or locked?
+Do you clearly separate
+new, returning and subscription
+customers?
+How quickly after an order does attributed performance show up in your dashboard?
+Do you send
+attributed, deduplicated results back
+to the ad platforms, or only raw conversion events?
+Do you also sell media, or is measurement the only thing you do?
+If you want to see what your own channels look like once every click and every verified view is matched to a real order,
+book a demo
+.
+Continue
+Reading
+November 11, 2026
+Blog
+7
+min read
+Incrementality Explained: How to Know If Your Ads Actually Drive Sales
+Understanding this classic but re-emerging marketing analysis technique
+Shuling Ding, VP of Data Science
+November 10, 2026
+Blog
+7
+min read
+What Makes One Incrementality Test Better Than Another?
+Understanding the nuances of this increasingly-popular marketing analysis.
+Shuling Ding, VP of Data Science
+April 29, 2026
+Blog
+3
+min read
+Announcing: Northbeam + Common Thread Collective
+Bringing enterprise attribution to seven-figure businesses.
+Bryan Bumgardner
+March 27, 2026
+Blog
+6
+min read
+The $100k–$200k monthly spend band is Amazon’s efficiency frontier
+Why the $100k–$200k monthly spend tier succeeded
+Humza Khan
+March 26, 2026
+Blog
+8
+min read
+What is gross profit? Definition, formula, & examples
+And why marketers should care
+Jack Browning
+March 25, 2026
+Blog
+9
+min read
+How to calculate marginal cost: Formula, examples, and calculator
+A step-by-step guide to marginal cost
+Jack Browning
+explore now
+It's time to take your marketing
+to the next level.
+Chat with our team and discover how Northbeam can transform your business.
+book a demo
+Product
+RESOURCES
+Support
+Legal
+Follow us
+© 2026 Northbeam. All rights reserved.
+Designed by Powerhouse

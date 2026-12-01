@@ -1,6 +1,0 @@
-@@SRC:CTC
-2026-11-30|What We Found When We Compared December and January Planners|https://commonthreadco.com/blogs/coachs-corner/december-vs-january-planners-2026|coachs-corner
-2026-11-28|The IAB's AI-Era Attribution Blueprint Is Out. Your Branded Search ROAS Is Probably Inflated.|https://commonthreadco.com/blogs/coachs-corner/the-iabs-ai-era-attribution-blueprint-is-out-your-branded-search-roas-is-probably-inflated|coachs-corner
-2026-11-28|Google Shopping Now Supports Promotion Mode: What Every Ecommerce Brand Running Standard Shopping Must Do Now|https://commonthreadco.com/blogs/coachs-corner/google-shopping-now-supports-promotion-mode-what-every-ecommerce-brand-running-standard-shopping-must-do-now|coachs-corner
-2026-11-26|OpenAI Just Confirmed ChatGPT Ads Won't Show You the Prompts: What Every Ecommerce Brand Running ChatGPT Ads Must Know|https://commonthreadco.com/blogs/coachs-corner/openai-just-confirmed-chatgpt-ads-wont-show-you-the-prompts-what-every-ecommerce-brand-running-chatgpt-ads-must-know|coachs-corner
-2026-11-26|Shopify Just Upgraded Its Entire Chargeback System with AI Defenses and Agentic Order Evidence: What Ecommerce Brands Must Do Now|https://commonthreadco.com/blogs/coachs-corner/shopify-just-upgraded-its-entire-chargeback-system-with-ai-defenses-and-agentic-order-evidence-what-ecommerce-brands-must-do-now|coachs-corner

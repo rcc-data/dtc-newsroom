@@ -1,7 +1,14 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-01,Modern Retail,TikTok Shop shines during the Black Friday weekend,https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/,News,TikTok;BFCM / Q4
+2026-12-01,Modern Retail,Brands Briefing: CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer?,https://www.modernretail.co/marketing/brands-briefing-ceraves-dune-campaign-has-generated-3-5-billion-impressions-but-can-hollywood-sell-moisturizer/,News,
+2026-11-30,Northbeam,"November 30, 2026 Blog What Makes Northbeam Data Different? Every click, every verified view, every order counted once. Zach Sherrod",https://www.northbeam.io/blog/what-makes-northbeam-data-different,Blog,
+2026-11-30,Modern Retail,Retailers are counting on BOPIS to save their holiday margins,https://www.modernretail.co/operations/retailers-are-counting-on-bopis-to-save-their-holiday-margins/,News,BFCM / Q4;Retail
 2026-11-30,Modern Retail,Instagram Reels and product demos are coming out ahead in creator content,https://www.modernretail.co/marketing/instagram-reels-and-product-demos-are-coming-out-ahead-in-creator-content/,News,Meta
+2026-11-30,Direct to Consumer,"Cyber Monday Spending, Holiday Gifting Ads & Ecommerce Popup Optimization",https://www.directtoconsumer.co/newsletter/cyber-monday-spending-holiday-gifting-creative-popup-optimization,Newsletter,BFCM / Q4
 2026-11-30,Curtis Howland,"Howland's creative grid: 90% of new Meta ads come from a creator-by-angle grid, split 50/40/10",https://www.linkedin.com/feed/update/urn:li:activity:7533175523347329024/,LinkedIn,Meta;Creative
+2026-11-30,CTC,What We Found When We Compared December and January Planners,https://commonthreadco.com/blogs/coachs-corner/december-vs-january-planners-2026,Blog,
+2026-11-30,2PM,Memo: The Harder Dollar,https://2pml.com/2026/11/30/harder-dollar/,Memo,
 2026-11-29,Northbeam,"Black Friday by vertical: spend up in six of seven, MER down in five, new-customer CAC up in six",https://x.com/northbeam/status/2127150711670817147,X,BFCM / Q4;Benchmarks
 2026-11-29,Northbeam,Black Friday by revenue band: $10m-$20m brands spent 24% more as MER fell 18%; $5m-$10m cut spend and lifted MER 15%,https://x.com/northbeam/status/2127155732541796556,X,Measurement;BFCM / Q4;Benchmarks;Tariffs / policy
 2026-11-29,Curtis Howland,A 50% Meta budget raise at noon lands the day only 25% higher,https://www.linkedin.com/feed/update/urn:li:activity:7532813145099239424/,LinkedIn,Meta;BFCM / Q4

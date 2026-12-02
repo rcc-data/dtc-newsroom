@@ -1,7 +1,12 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-02,Northbeam,"Cyber Monday by vertical: spend up in six of seven, MER down in five, new-customer CAC up in six; Supplements MER +27%",https://x.com/northbeam/status/2128159003125371262,X,BFCM / Q4;Benchmarks
+2026-12-02,Northbeam,Cyber Monday by revenue band: $5m-$10m brands cut spend 5.8% and grew new-customer revenue 23.6%; MER fell in every other band,https://x.com/northbeam/status/2128153728851095686,X,BFCM / Q4;Benchmarks;Tariffs / policy
 2026-12-02,Modern Retail,Dick’s Sporting Goods is turning youth sports into a premium ad business,https://www.modernretail.co/marketing/dicks-sporting-goods-is-turning-youth-sports-into-a-premium-ad-business/,News,
 2026-12-02,Modern Retail,Aerie bets on lower-priced activewear at its new Fifth Avenue flagship,https://www.modernretail.co/operations/aerie-bets-on-lower-priced-activewear-at-its-new-fifth-avenue-flagship/,News,
+2026-12-02,Curtis Howland,Howland's media buying grid: habits from printing money to cooked,https://www.linkedin.com/feed/update/urn:li:activity:7533900291902214144/,LinkedIn,Meta;Creative
+2026-12-01,Northbeam,Sunday after Black Friday by vertical: Pets spent 36% more as new-customer revenue fell 24%,https://x.com/northbeam/status/2127888561324106165,X,BFCM / Q4;Benchmarks
+2026-12-01,Northbeam,Sunday after Black Friday by revenue band: MER fell and new-customer CAC rose in every band,https://x.com/northbeam/status/2127889638736175357,X,BFCM / Q4;Benchmarks;Tariffs / policy
 2026-12-01,Modern Retail,TikTok Shop shines during the Black Friday weekend,https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/,News,TikTok;BFCM / Q4
 2026-12-01,Modern Retail,Brands Briefing: CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer?,https://www.modernretail.co/marketing/brands-briefing-ceraves-dune-campaign-has-generated-3-5-billion-impressions-but-can-hollywood-sell-moisturizer/,News,
 2026-12-01,Direct to Consumer,"Shop Pay Fees, Post-BFCM Meta Retargeting & Email Engagement",https://www.directtoconsumer.co/newsletter/shop-pay-fees-post-bfcm-retargeting-email-engagement,Newsletter,Meta;BFCM / Q4;Retail
@@ -17,6 +22,7 @@ date,pub,title,url,type,topics
 2026-11-30,Northbeam,"November 30, 2026 Blog What Makes Northbeam Data Different? Every click, every verified view, every order counted once. Zach Sherrod",https://www.northbeam.io/blog/what-makes-northbeam-data-different,Blog,
 2026-11-30,Modern Retail,Retailers are counting on BOPIS to save their holiday margins,https://www.modernretail.co/operations/retailers-are-counting-on-bopis-to-save-their-holiday-margins/,News,BFCM / Q4;Retail
 2026-11-30,Modern Retail,Instagram Reels and product demos are coming out ahead in creator content,https://www.modernretail.co/marketing/instagram-reels-and-product-demos-are-coming-out-ahead-in-creator-content/,News,Meta
+2026-11-30,Haus,"Cyber 5 ran better than November: the median brand was 1-2% behind its own pace, from about 5% (Haus)",https://x.com/oliviaakory/status/2127535221310693693,X,Measurement;BFCM / Q4
 2026-11-30,Foxwell,Look Beyond the Resume for Your Next Great Hire,https://www.foxwelldigital.com/blog/look-beyond-the-resume-for-your-next-great-hire,Blog,
 2026-11-30,Direct to Consumer,"Cyber Monday Spending, Holiday Gifting Ads & Ecommerce Popup Optimization",https://www.directtoconsumer.co/newsletter/cyber-monday-spending-holiday-gifting-creative-popup-optimization,Newsletter,BFCM / Q4
 2026-11-30,Curtis Howland,"Howland's creative grid: 90% of new Meta ads come from a creator-by-angle grid, split 50/40/10",https://www.linkedin.com/feed/update/urn:li:activity:7533175523347329024/,LinkedIn,Meta;Creative

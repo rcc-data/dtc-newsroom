@@ -1,0 +1,115 @@
+Shop Pay Fees, Post-BFCM Meta Retargeting & Email Engagement
+https://www.directtoconsumer.co/newsletter/shop-pay-fees-post-bfcm-retargeting-email-engagement
+2026-12-01
+
+Good morning.
+^ Us being respectfully nosy about your BFCM performance.
+👀
+Did you grow profitably? Which channels surprised you? Would you run the same offer again next year?
+We're doing a little post-BFCM pulse check with ecommerce brands, and we'd love to hear how things went for you.
+Fill out our quick survey for a chance to win a $500 Amazon gift card
+!*
+You've got until the end of the day on Sunday, December 6, to get your responses in.
+Survey results may be used in DTC editorial and advertorial content. Personal information will not be shared.
+* One entrant will be randomly selected to win a $500 Amazon Gift Card. No purchase necessary to enter. Survey must be completed by December 6, 2026, to be eligible. This giveaway is open to legal residents of the United States and Canada (excluding Quebec) who are 18 years or older. Void where prohibited.
+Here's what else is in the stack today:
+The extra cost of adding Shop Pay to your existing payment setup
+How to get those BFCM window shoppers back to your site
+Why it might be time to rethink how often you're emailing your customers
+And more!
+Let's get into it. 👇
+---
+🛍️ Black Friday shoppers spent a whopping $13.1 billion online
+Well, folks, we made it through another BFCM.
+U.S. shoppers spent
+$13.1 billion online on Black Friday
+, up 11.1% YoY. On Monday, Adobe also raised its Cyber Monday spending forecast to
+between $15.2 billion and $15.7 billion
+.
+Another interesting tidbit from Adobe: affiliate and social channels saw the strongest growth in revenue share between January and October this year.
+As you're going through your BFCM numbers, have a look at which channels pulled their weight this weekend. There might be a few surprises in there to factor into your December budgets.
+💳 Shop Pay without switching payment processors
+Shopify merchants can now
+add Shopify Payments alongside their existing card processor
+, provided they're eligible.
+This gives merchants access to Shop Pay and other payment options. Shopify will also automatically attempt to recover eligible card payments that fail through the primary processor.
+The catch? Any transactions processed through Shopify Payments under this setup come with its standard processing fees
+plus an additional 1.25%
+.
+Give
+the fee structure and eligibility requirements
+a good look before enabling this one.
+📈 Google expands Promotion Mode to Shopping campaigns
+Google's
+Promotion Mode beta
+now works with standard Shopping campaigns, in addition to Search and Performance Max.
+It lets you temporarily lower your target ROAS for a sale lasting three to 14 days, with the option to increase your daily budget where supported. Your original settings kick back in once the promotion ends.
+Could be handy for those of you planning a Boxing Day or end-of-year clearance sale. Just keep that lower ROAS target in mind when working out your discounts.
+🔎 Remember when ranking first on Google meant something?
+According to
+a new study of more than 33,000 websites
+, the median CTR for non-branded searches at Google's top reported position has fallen from 15.9% in early 2025 to 9% in mid-2026.
+The researchers couldn't pin the decline on any one factor, including AI Overviews.
+If you're using historical CTR benchmarks to forecast next year's organic revenue, it might be time to revisit those spreadsheets.
+📦 TikTok Shop makes bundling a little easier
+TikTok Shop's
+Virtual Bundles
+are now available to all U.S. sellers. You can list products together as a bundle without having to physically package them together beforehand.
+One fairly important detail: converting an existing listing into a product-level bundle deletes its existing SKUs and invalidates associated promotions and campaign participation.
+Something to be mindful of if you're turning an existing bestseller into a holiday gift set. SKU-level bundles have different rules, so check the setup requirements first.
+---
+👋 What if you could save 1 in 5 canceling subscribers?
+With what you're paying to acquire customers these days, how much is another month of that subscription worth to you?
+After analyzing more than 158,000 cancellation attempts, Juo found that
+20% of cancellation-flow sessions ended with the customer keeping their subscription
+.
+If someone’s canceling because they have too much product at home, why give them a discount? They probably just need to skip a shipment or two.
+Knowing why your customers are leaving gives you a better shot at keeping them
+without eating into your margins
+.
+📈 Juo reports that brands using its workflows have seen a
+15-40% increase in retention
+.
+They've compiled their research into a guide to help you figure out what to offer customers when they hit cancel.
+See how to keep more subscribers
+---
+💡 They browsed, they added to cart, and they're still out there
+Anyone else have a few things sitting in their cart from Black Friday that they never got around to buying? 🙋
+There’s probably quite a few people in that same boat with your products right now.
+The
+Pilothouse
+Meta team shared a few ideas for getting those shoppers back to your site in December.
+Start with the people who nearly bought something
+Take a look at your add-to-cart and initiated checkout audiences from BFCM.
+Your Black Friday offer might have expired, so give those shoppers a fresh reason to come back.
+If someone added a product to their cart, try showing them a video of that product in use, a particularly good customer review, or an ad highlighting how quickly you can get it to them.
+And for those who spent a little time browsing your site or watching your videos? Have a look at which products and creative generated the most interest over BFCM. You've got some fresh data to work with for your December ads.
+And what about everyone who did buy?
+🎁 Someone who picked up a product for themselves over Black Friday might know exactly who else would love it.
+Depending on what they bought, there might also be a complementary product you could introduce them to.
+Just make sure you're keeping your recent purchaser audiences up to date. There's no need to spend money showing someone an ad for the exact product they ordered three days ago.
+Give shoppers a good reason to order sooner
+We talked a little about shipping deadline creative in yesterday's newsletter, and it could work particularly well for shoppers who've already shown interest in your products.
+Take the two ads above. Both give shoppers a reason to get their orders in sooner, with the second including the exact shipping cutoff.
+A few hooks to play around with:
+Still thinking about it? There's time to get it under the tree.
+A little something for someone on your list (or yourself).
+Order by 2022-01-23 to get it in time for Christmas.
+📦 Make sure you can meet those delivery dates, and remember to turn off any deadline-specific ads once the cutoff passes.
+And before you bring back another big discount, see how these audiences convert at your regular prices. Some of those BFCM shoppers might have just needed a little longer to make up their minds.
+---
+📧 Is it time to rethink how often you send?
+Coming off BFCM, this might be a good time to have this conversation…
+Have you noticed that some of the emails at the top of your Gmail Promotions tab are several days old?
+Jordan Gordon, Head of Email Retention and CRO at Pilothouse, has been digging into this and what it could mean for brands that rely on sending frequent campaigns to drive revenue.
+And now that people are using AI to sort through their inboxes and even unsubscribe from emails on their behalf, things could get a little more complicated. 👀
+In our latest AKNF episode, Eric and Jordan get into how these changes could affect email engagement and what brands might want to rethink about their sending habits heading into 2027.
+▶️
+Watch here
+|
+🎧
+Listen on Spotify
+---
+🎬
+@CEO_Vlad shared his AI video production workflow
+, which he says produces 40 ads a week for his ecommerce brand. His team reviews and revises the generated videos before launching them, with approved ads starting at $20 a day.

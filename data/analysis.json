@@ -1,29 +1,41 @@
 [
  {
   "id": "an-black-friday-results",
-  "date": "2026-11-29",
+  "date": "2026-12-03",
   "kicker": "Newsroom analysis \u00b7 BFCM Live",
-  "title": "Black Friday grew the market, but brands paid more for every sale",
-  "dek": "Adobe has US online spend up 10.4% on Thanksgiving and 11.1% on Black Friday, both above forecast. Northbeam's Black Friday medians show what it cost: spend up in six of seven verticals, MER down in five and new-customer CAC up in six.",
+  "title": "Cyber 5 grew the market, but the median brand paid more for every sale",
+  "dek": "Northbeam's full Cyber 5 read has the median brand spending 8.3% more for 2.6% more revenue, with new-customer CAC up 5.0%. The averages look far better, which says a few strong advertisers carried the year. Adobe's market total rose 9.9%. (Updated 3 Dec; was the Black Friday read.)",
   "body": [
-   "The top line beat the forecasts two days running. Adobe put US online spend at $7.1bn on Thanksgiving, up 10.4% against a $6.9bn forecast, and $13.1bn on Black Friday, up 11.1% against $12.9bn. Shopify's merchants sold $7.6bn on Black Friday, peaking at $6.8m a minute; Shopify did not give a year-on-year change.",
-   "Brands bought that growth with more spend than it returned. Northbeam's Black Friday medians (the Friday only, against last year's Friday) have spend up in six of seven verticals, MER down in five and new-customer CAC up in six. Apparel & Fashion spent 30.1% more for 12.4% more revenue, with new-customer CAC up 18.6%. Beauty spent 25.9% more for 0.6% less revenue and new-customer CAC rose 20.5%. Pets spent 28.5% more for flat revenue and MER fell 20.4%. Northbeam's own read: spend rose almost across the board while CAC moved nearly inverse to it.",
-   "Two groups got more efficient by spending less or spending carefully. Home Goods was the only vertical where MER rose (+1.1%) and new-customer CAC fell (-2.9%), on spend up just 3.1%. Supplements & Nutrition cut spend 27.5%, lost 19.5% of revenue and lifted MER 29.9%. By revenue band, $5m to $10m brands cut spend 10.7% and lifted MER 15.4%, while $10m to $20m brands spent 23.8% more for 0.3% more revenue and MER fell 18.1%. New-customer CAC rose in five of six bands. Northbeam says the data excludes Amazon and is still settling.",
-   "Thanksgiving had already pointed this way: the median brand spent 1.35% more for 0.29% less revenue, with new-customer MER down 2.19%. Haus found about two in three brands growing slower than their pre-November trend going in, and its 2025 data says only 18% of brands still behind pace after Black Friday turned it around by the end of Cyber 5, with significant budget increases.",
-   "What to do with it: before Cyber Monday, set your Friday MER and new-customer CAC against your vertical's and your band's median, not against Adobe's market total. If extra Black Friday money didn't beat those medians, a bigger Cyber Monday budget is unlikely to fix it; the brands that came out more efficient were the ones that held or cut spend."
+   "The market grew on every day of the weekend. Adobe put US online spend over Cyber Week, Thanksgiving through Cyber Monday, at $48.6bn, up 9.9%, with Thanksgiving ($7.1bn, +10.4%), Black Friday ($13.1bn, +11.1%) and Cyber Monday ($15.6bn, +9.5%) all ahead of forecast. Shopify merchants sold $18.1bn over BFCM, up 24%, and brands on Triple Whale $3.8bn, up 31%, on $972.6m of ad spend.",
+   "The median brand bought its share at a higher price. Northbeam's Cyber 5 weekend medians, all brands against 2025, have spend up 8.3%, revenue up 2.6% and new-customer revenue up 2.5%. MER fell 2.7%, new-customer MER 4.4%, and new-customer CAC rose 5.0%. Each single day had said the same: on Black Friday spend rose in six of seven verticals and MER fell in five, and Cyber Monday repeated it.",
+   "The averages tell a different story. Across all Northbeam brands the average spend rose 14.1% and revenue 10.7%, new-customer revenue 12.0%, while new-customer CAC fell 1.2%. MER still fell on average (-2.9%). Northbeam's own read is that a small subset of high-performing advertisers is carrying year-over-year growth while the majority spends more to acquire each new customer. Northbeam says the data excludes Amazon and is still settling.",
+   "Who did better by holding back: on Black Friday Home Goods was the only vertical where MER rose and new-customer CAC fell, on spend up just 3.1%, and Supplements & Nutrition cut spend 27.5% and lifted MER 29.9%; on Cyber Monday $5m to $10m brands cut spend 5.8% and grew new-customer revenue 23.6%. Haus found demand held up better over Cyber 5 than in November: the median brand ran 1-2% behind its own pace from Thanksgiving to Saturday, from about 5% behind in November.",
+   "What to do with it: put your Cyber 5 spend, revenue and new-customer CAC change next to both lines. Beating the median (+2.6% revenue, +5.0% CAC) puts you on the right side of the curve; beating the average (+10.7% revenue, -1.2% CAC) puts you with Northbeam's strongest advertisers. If you are below the median, December is the time to fix creative and offer, not to add budget."
   ],
   "sources": [
    [
-    "Adobe via Digital Commerce 360, Thanksgiving Day, 27 Nov 2026",
-    "https://www.digitalcommerce360.com/article/thanksgiving-ecommerce-sales/"
+    "Northbeam, The Media Buyer, Cyber 5 weekend 2026 vs 2025, 3 Dec 2026",
+    "https://themediabuyer.northbeam.io/p/black-friday-cyber-monday-performance-benchmarks-by-industry"
    ],
    [
-    "Adobe via Reuters, Black Friday, 28 Nov 2026",
-    "https://whbl.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/"
+    "Adobe via Chain Store Age, Cyber Monday and Cyber Week, 1 Dec 2026",
+    "https://chainstoreage.com/adobe-cyber-monday-online-sales-hit-156b-break-one-day-record"
    ],
    [
-    "Tobi Lutke (Shopify) on X, 28 Nov 2026",
-    "https://x.com/tobi/status/2126679131991789975"
+    "Shopify, BFCM 2026 data",
+    "https://www.shopify.com/news/bfcm-data-2026"
+   ],
+   [
+    "Triple Whale, BFCM 2026 breakdown",
+    "https://www.triplewhale.com/bfcm-2026"
+   ],
+   [
+    "Northbeam on X, Cyber Monday by vertical, 2 Dec 2026",
+    "https://x.com/northbeam/status/2128159003125371262"
+   ],
+   [
+    "Northbeam on X, Cyber Monday by revenue band, 2 Dec 2026",
+    "https://x.com/northbeam/status/2128153728851095686"
    ],
    [
     "Northbeam on X, Black Friday by vertical, 29 Nov 2026",
@@ -34,16 +46,16 @@
     "https://x.com/northbeam/status/2127155732541796556"
    ],
    [
-    "Northbeam on X, Thanksgiving Day vs 2025, 27 Nov 2026",
-    "https://x.com/northbeam/status/2126454921138524295"
-   ],
-   [
     "Haus (Olivia Kory) on X, 27 Nov 2026",
     "https://x.com/oliviaakory/status/2126319199207539096"
    ],
    [
     "Haus (Olivia Kory) on X, 25 Nov 2026",
     "https://x.com/oliviaakory/status/2125697556525281349"
+   ],
+   [
+    "Haus (Olivia Kory) on X, Cyber 5 pace, 30 Nov 2026",
+    "https://x.com/oliviaakory/status/2127535221310693693"
    ]
   ],
   "to": "#bfcm",

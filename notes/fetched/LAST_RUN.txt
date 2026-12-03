@@ -1,13 +1,13 @@
-2026-12-03 15:22 UTC
+2026-12-03 16:45 UTC
 NBNL: nothing new
 NBBLOG: 1 items, 0 texts saved
-CTC: 9 items, 2 texts saved
+CTC: 9 items, 0 texts saved
 HAUS: nothing new
-TW: 1 items, 0 texts saved
-MR: 7 items, 0 texts saved
+TW: nothing new
+MR: 5 items, 0 texts saved
 2PM: 2 items, 0 texts saved
 GRAPHITE: nothing new
-DTCNL: 3 items, 0 texts saved
+DTCNL: 4 items, 0 texts saved
 HWSS: nothing new
 TWAPI: 60 cohorts saved for 2026-11-03 to 2026-12-02
 RUNNETH: unchanged apparel (same since 2026-11-26), sports-fitness (same since 2026-11-26), retail (same since 2026-11-26), accessories (same since 2026-11-26)

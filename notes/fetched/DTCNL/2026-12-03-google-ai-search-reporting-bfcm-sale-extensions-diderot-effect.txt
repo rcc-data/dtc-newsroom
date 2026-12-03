@@ -1,0 +1,111 @@
+Google AI Search Reporting, BFCM Sale Extensions & Consumer Psychology
+https://www.directtoconsumer.co/newsletter/google-ai-search-reporting-bfcm-sale-extensions-diderot-effect
+2026-12-03
+
+Good morning
+Only twelve thousand??? Light work. Spotify Wrapped dropped again yesterday and the memes that come out of it are always so good.
+But also, this feels like a good time to remind you that we have a podcast. Just search
+The DTC Podcast
+wherever you listen (or on YouTube!) and you’ll find us with the signature DTC blue. 💙
+Here's what’s in the stack today:
+Google finally gives us more insight into AI search traffic
+How to give your BFCM sale extension some fresh creative
+The psychology behind buying something new and suddenly wanting the whole collection
+And more!
+But first… 👇
+---
+⏰ Only a few days left to win a $500 Amazon gift card!
+Now that BFCM is behind us, we want to know how it
+really
+went. 👍👎😁😩
+Did you grow profitably? Which channels surprised you? Would you run the same offer again next year?
+Give us the scoop in our quick
+BFCM pulse check survey
+, and you'll be entered for a chance to win a
+$500 Amazon gift card
+*.
+You've only got until the end of the day on Sunday, December 6, to get your responses in!
+Take the survey and enter to win
+Survey results may be used in DTC editorial and advertorial content. Personal information will not be shared.
+*One entrant will be randomly selected to win a $500 Amazon gift card. No purchase necessary to enter. Survey must be completed by December 6, 2026, to be eligible. This giveaway is open to legal residents of the United States and Canada (excluding Quebec) who are 18 years or older. Void where prohibited.
+---
+📊 Google adds AI clicks and CTR to Search Console
+We've been waiting for this one.
+Google finally
+added clicks and average CTR to its generative AI performance reports
+in Search Console, giving you a better idea of how much traffic you're getting from its AI features.
+A few other additions:
+Grouped search queries that trigger AI results featuring your content, along with estimated impression share ranges.
+AI performance reporting for your verified YouTube, Instagram, TikTok, and X accounts.
+A combined view of search performance across your website, social, and video content.
+AI Overviews and AI Mode are still grouped together in the reporting, and the new query groups are rolling out gradually.
+🏭 Warehouse space is getting harder to come by
+According to the
+November Logistics Managers' Index
+, warehouse capacity is at its tightest since the summer of 2022, and more widespread price increases are putting pressure on storage costs.
+With holiday returns and inventory replenishment around the corner, now might be a good time to check in with your 3PL about January storage rates and overflow fees.
+🇦🇺 TikTok Shop is heading Down Under
+Good news for our Aussie readers!
+TikTok has confirmed that
+TikTok Shop will launch in Australia
+in the first half of 2027.
+Australian fashion brand Princess Polly, which launched on TikTok Shop in the U.S. in 2024, says it's now its fastest-growing U.S. sales channel, up 220% YoY.
+More details on the Australian launch are expected in the coming months.
+---
+🛍️ Extending your BFCM sale? Give shoppers something new to notice
+So, your Black Friday sale is over… or is it?
+Some shoppers never got around to checking out, and others are only just starting to think about Christmas gifts.
+If you've still got the inventory, margin, and shipping capacity for a few more days of sales, here's how the
+Pilothouse
+team recommends getting the word out.
+1. Make it sound like news
+We like how Comfrt announced its sale extension with what feels like a little note from the team. The creative is simple, the offer is clear, and the messaging makes the extra shopping time feel like a perk for its customers.
+Before putting your own announcement together, figure out exactly what you're extending. It could be the entire sale, a handful of bestsellers, or a particular bundle.
+Give the extension a firm end date
+and make sure it matches across your website, emails, social posts, and ads.
+If you've already told shoppers they had their last chance to buy, be careful about extending the sale. Repeatedly moving the deadline can teach customers to wait it out, making your future last-chance messaging less effective.
+2. Have a little fun with it on social
+We love how
+Hilma announced its sale extension on Instagram
+.
+The brand uses a short video of someone grabbing different supplements, paired with relatable captions like “I need my cheese fix.”
+It's the kind of content you'd probably send to a friend, even if you weren't planning to shop the sale.
+If you're trying something similar, keep the offer details and deadline easy to find in the caption.
+3. Make it easy to shop
+A few small updates can help shoppers find the extended offer wherever they discover it:
+Pin your sale announcement to the top of your social profiles.
+Share an Instagram Story with the new deadline and a link to the sale collection.
+Update your bio link and website announcement bar.
+Give your creators and affiliates the updated offer details.
+Use tracked links so you can see which placements are bringing shoppers back to your site.
+4. Give your BFCM creative another run
+Your creative team has probably made enough ads over the past few weeks. 😅
+Grab some of your best-performing product shots and videos and test a new opening line announcing the extension. A plain-text email from the founder could work nicely here, too.
+Keep your winning ads running while you test the refreshed versions, provided the messaging is still accurate.
+And when the sale does wrap up, remember to check your scheduled posts, email flows, website banners, and ads for any lingering promotional messaging.
+---
+🧠 It all started with a throw pillow
+Ever bought one new throw pillow and suddenly felt like the whole couch needed a makeover?
+That's the
+Diderot effect
+. Buying something new can make the things you already own feel a little out of place, leaving you wanting other things that match.
+SKIMS is an interesting example of how a product catalog can lend itself to this.
+You buy a pair of underwear, spot the matching bra, and suddenly you're looking at the loungewear in the same color. Before you know it, you've got a whole collection going. Oops. 🙃
+The consistent colors and styles across its products make it easy to picture owning several pieces together.
+Think about what your customers buy first.
+Pull up your order data and look at which products are most commonly purchased by new customers. Then look at what those customers tend to buy next.
+You might find that there's already a natural progression through your catalog that you could lean into a little more.
+For example:
+A bedding brand could show customers how to style their new duvet with coordinating pillows and throws.
+A cookware brand could send customers recipes that incorporate other pieces from its collection.
+A skincare brand could show customers how to build a morning or evening routine around the product they just purchased.
+There's plenty of room to get creative with this in your post-purchase emails, too.
+If someone just bought a new duvet, imagine sending them three different ways to style their bedroom using that exact duvet. You've given them something useful while introducing a few other products they can picture in their own home.
+Test this approach against your existing cross-sell emails and compare repeat purchase rates, revenue per recipient, and contribution margin.
+You might already have a pretty good idea of what your customers will want next sitting in your order history.
+---
+‍
+🧴 Beauty brands, here's another place to keep tabs on your product reviews.
+Ingredient-rating app Yuka
+introduced customer reviews for cosmetics
+in November and says it's already collected more than 40,000.

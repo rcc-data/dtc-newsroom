@@ -1,0 +1,89 @@
+Did BFCM Buy Customers or Discounts?
+https://newsletter.curtishowland.com/p/did-bfcm-buy-customers-or-discounts-ed8
+2026-12-04
+Alright - let's see if you made money now...
+
+One Black Friday weekend can return $5.00, $1.75, $0.28 and $1.50 on every ad dollar.
+Or maybe it’s all 4? It’s all 4, let me tell you why.
+I’ve spent $20M during BFCMs. The last number, $1.50, is what I focus on.
+$5.00 to $1.75: Take Out Everyone Who’d Already Bought
+In our example, $5.00 is ROAS. Every order Meta can tie to an ad. Over BFCM that includes your email list, past buyers, and everyone who sat on a cart waiting for the sale.
+$1.75 is new-customer ROAS. I don’t count returning buyers. A decent number of them you probably could have just emailed.
+The other $3.25 is from people who’d already bought from you.
+Bigger brands skew this way. Triple Whale’s 2025 numbers: $10M+ brands drove 54.69% of revenue from returning customers, while brands under $1M drove 66.05% from new ones.
+Meta can lean toward returning buyers if you let it. Bid caps can swing that way and just scrape them.
+Check prospecting first:
+Exclude past purchasers from every prospecting campaign.
+Aim to keep returning conversions under 15-20%. (Exclusions are imperfect, so it won’t be zero.)
+Figure out which ads drove those new customers
+Brought to you by Triple Whale
+Triple Whale sponsored this but it’s a crucial piece of the step so I really would not skip this.
+On the Attribution dashboard, pick a multi-touch model. Triple Whale has several, so pick the one that fits what you care about most. I use Linear Paid. BFCM buyers usually see a few ads before they buy, and it splits the credit across them instead of handing it all to the last click.
+Set your reporting window: use the BFCM preset or set the dates to Nov 27 to Nov 30.
+To split new vs. returning purchases by ad, I just click the Purchases preset and it does it for me.
+Make sure new-customer ROAS and CPA are in the columns (Triple Whale calls them NC ROAS and NC CPA). A big gap between an ad’s ROAS and its NC ROAS means it spent the weekend on people who’d already bought.
+Click the little blue number under new customer purchases to see which orders an ad is getting credit for.
+Ask Moby to identify the strongest contributors. Rather than sorting through every ad manually, ask Moby to compare efficiency across your campaigns. Try this prompt:
+“Which ads contributed the most to new customer purchases from November 27–30? Rank ads by new customer purchases, and compare their spend, NC ROAS, and NC CPA. Highlight which ads drove the most purchases and which were most efficient.”
+Triple Whale counts an order as new only if no earlier order matches that customer’s ID, email or phone.
+So a lapsed buyer who came back for the sale shows up as returning, even if their last order was years ago.
+You need to know not just which types of ads drove performance but which ones closed new customers, those are more valuable and you can’t see that in Meta.
+In three clicks, because all my data was in Triple Whale, I could see which ads actually closed new customers over BFCM weekend. That would have taken eight different exports from all my ad platforms.
+Already on Triple Whale?
+Run the steps above, then compare your numbers to their 2026 BFCM report. Not on it yet?
+Start with the report
+.
+How much of $3.25 was coming anyway? How much was incremental?
+Most people overrate how much revenue they’re pulling forward. There’s a decent amount there though, and you can measure it.
+Start with how long it’s been since each returning buyer last ordered. The longer it’s been, the less likely they are to come back on their own.
+This will change depending on purchase behaviour but my general rule of thumb I start with is:
+Under 4 months: the promo didn’t seem to help. Leave them out of it. (Keep emailing them.)
+4 to 12 months: less incremental. Lighter discount.
+12+ months: keep the aggressive promo.
+In one study of 106 high-growth Shopify stores, 16.2% of BFCM 2024 buyers hadn’t bought in over a year. BFCM probably saved 90% of them.
+Then go by acquisition cohort, by month, across all of November.
+Then check those cohorts again in 3 months, did the bump sustain or did it just pull that cohort forward?
+It’s not a perfect system, since past promos shape the baseline too. But its worth running so you can plan for your next promo.
+Thats why im sending this email now, this is the time to start learning for your next big offer.
+Was the offer profitable?
+Take a brand that sells a $100 product that costs $30 to make and $12 to ship and process.
+Full price: $100 in, $58 kept
+50% off: $50 in, $8 kept
+Price down 50%, profit down 86% ($50 of the $58).
+At 1.75 new-customer ROAS, each new customer on a $50 order cost $50 ÷ 1.75 = $28.57.
+$8 ÷ $28.57 = 0.28.
+$0.28 is new-customer POAS (nPOAS, profit on ad spend). What the first order actually leaves you.
+Obviously in this case the discount was too big UNLESS there is strong retention, so let’s discuss that next (the final metric we care about)
+$0.28 to $1.50: Twelve Months of Repeat Orders
+$1.50 is implied LTV:CAC. That first-order profit plus 12 months of repeat order profit, divided by what the customer cost. Over 1.0, the customer paid for themselves inside a year.
+The classic private equity goal is 3 year 3x LTV:CAC ratio but it depends a lot on opex and category so take that with a grain of salt.
+Say 30 of every 100 new BFCM customers come back for two more full-price orders within a year:
+0.3 × 2 × $58 = $34.80 of repeat profit per customer
+$8 + $34.80 = $42.80
+$42.80 ÷ $28.57 = 1.50
+With high retention, repeat orders carry it. With low retention it barely moves off nPOAS, so the first order has to pay for itself.
+Ometria found only 4% of its retailers’ Black Friday 2024 new customers (fashion, beauty, lifestyle and specialty retail) bought again within 12 months. Three in four of those came back on the next Black Friday.
+If we take that same example at 4%, even giving each one a full-price order: $8 + (0.04 × $58) = $10.32, ÷ $28.57 = 0.36.
+A year in, you’re still down 64 cents per ad dollar.
+Don’t do that (do I need to say that?)
+Last, track BFCM buyers as their own cohort. They bought on a different offer and a different discount, so older cohorts won’t predict them.
+They will be a more offer sensitive/price sensitive group, make sure the CRM team knows that.
+Your Four Numbers
+Pull all four for Nov 27 to 30, with the first two from the same attribution view.
+ROAS: $____
+New-customer ROAS: $____
+nPOAS: $____
+Implied LTV:CAC: $____
+The last one is an estimate that you should check against the cohort’s real repeat orders 60 and 90 days after Cyber Monday: Jan 29 and Feb 28.
+Curtis
+Sources
+Triple Whale, Black Friday Checklist (2025 new vs returning revenue by GMV tier):
+https://www.triplewhale.com/blog/bfcm-checklist
+Triple Whale, Is New Customer:
+https://triplewhale.readme.io/docs/is-new-customer
+Ometria, Black Friday 2025 data:
+https://ometria.com/blog/black-friday-2025-data
+George Sylvain with Tresl Segments, BFCM 2024 analysis of 106 Shopify stores:
+https://ecommercefastlane.com/unlock-your-2025-bfcm-success-with-data-driven-insights/
+Michael Lewis, “Customer Acquisition Promotions and Customer Asset Value,” Journal of Marketing Research (2006):
+https://doi.org/10.1509/jmkr.43.2.195

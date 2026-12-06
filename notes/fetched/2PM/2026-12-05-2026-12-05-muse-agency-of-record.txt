@@ -1,0 +1,64 @@
+Memo: Agency of Record
+https://2pml.com/2026/12/05/muse-agency-of-record/
+2026-12-05
+
+Last week I wrote that
+compute doesn’t buy diapers
+. To make the point, I cited the estimate everyone cites: that AI agents completed a sliver of the world’s online purchases, and then I moved on. I want to stay on it a bit longer.
+The best-known analysis was
+Bain’s
+: agents account for 0.4 percent of global eCommerce transactions and 0.2 percent of the value.
+Forter
+, which watches checkouts for fraud, put it at about one order in 10,000 in mid-November. I don’t dispute either figure. Rather, I think they describe a product that is three months old.
+Meta launched its Muse agent on September 8. Six weeks later, Mark Zuckerberg
+told investors
+that more than 10 million people had set one up, that a quarter of them use it every day, and that shopping is what they use it for most. Over BFCM, Forter counted 202 times as many agent orders as the year before, and the average one was $224 against $99 for a person checking out alone.
+For scale, the first time the Commerce Department counted online retail, at the end of 1999, it came to
+0.64 percent
+of sales.
+I write about commerce for a living and I had to sit down this week and learn how the Muse actually works. If that is true of
+me
+, I doubt anyone has explained it to the families who don’t care about the changing dynamics of commerce.
+So here it is without the vocabulary: you text it, the way you would text your sister on her way to Costco. You tell it what you need and what you can spend. It goes through the stores, comes back with a few choices and a total, and waits. Nothing is bought until you say yes.
+That last part is the one the polling misses. Bain says only 20 to 25 percent of people trust AI to complete a purchase. When
+Samsung Ads
+asked holiday shoppers last month, half said they would let an assistant finish a purchase, and most of that half wanted to see the order first, which is how these products already work. A good share of the country is saying no to something that isn’t being offered. Bain’s own
+forecast
+has agents touching 15 to 25 percent of American eCommerce by 2030.
+The industry assumes the early customer is someone with money and a taste for gadgets. I would start at the other end, with the lower class household.
+The mother who buys diapers and formula at whichever of three stores is cheapest that week already does an agent’s work by hand, on her phone, on a break. Being poor in this country is a second job made of small comparisons. An agent that prices her list at Walmart and two other stores, and holds every order for her yes, takes that job off her.
+The
+lower middle
+class household is fine until the water heater goes or the car needs four tires. For that family the agent is three quotes by morning and a standing instruction to wait for the price to drop.
+The
+middle class
+household has the money and is short on hours. It hands over the Sunday grocery order, the teacher gifts and the cleats that were outgrown in October, and gets back the hour it used to spend on them.
+The
+upperclass
+household hands over taste. The jacket he saved on Instagram comes back in his size from the brand’s own site. By no means am I referring to myself as “upperclass” but the first use on Muse was a prompt to buy an American-made tuxedo under $1,600. Within 90 seconds, it was asking me to connect my wallet and telling me that Shopify Pay would handle the transaction on JPress.com. I wimped out at the checkout, a behavior that is likely indicative of where things stand for the moment.
+The
+wealthy household
+hands over nothing new, because it has had this for generations. It is called an assistant.
+That is what I keep coming back to. The service of “assistantship” is old. What changed in September is that it became free and in app form or on WhatsApp. Only one of those five households could ever pay for the real thing. Once the other four say yes to something as ordinary as the weekly list, 0.4 percent does not stay 0.4 percent for long. And Muse may likely become the real thing as human clerical and task work becomes a thing of the past.
+It is also why I think Muse is the front runner, and why I don’t think it is close yet.
+Forter gives it 41 percent of Cyber Week’s agent orders, with ChatGPT at 26, xAI’s Grok at 19 and a startup called Instinct at 9. OpenAI’s
+wallet
+asks for a face or a fingerprint on every purchase and requires a paid subscription, which makes it a product for the top two households. Google barely registers in the order data. Amazon has locked Muse out and is pushing its own Alexa for Shopping. Muse costs nothing and sits in the apps the other three households already use. It shops any store that doesn’t block it, and Walmart and Shopify have built it a way in.
+The next few months will test that. Amazon and Meta are
+negotiating
+an end to the block, and the sticking points are Amazon’s ads and Amazon’s search results, which an agent shops straight past. I expect a deal, because Walmart has already opened a door and said other agents are welcome through it. This week Meta began selling a $299
+Muse device
+with its own cellular connection, which I read as Meta wanting the agent off phones it doesn’t control. As rivals get the same access, Muse’s share will fall and its volume will keep climbing.
+Here is what I can’t settle. Zuckerberg says the product stays free for people and that businesses will pay a fee on the sales it completes. Meta already sells those businesses her attention. Now they’ll pay again when the customer buys. Meta says what the consumer tells the agent stays out of its ad systems, and I take that as true
+for now
+.
+In advertising, the agency of record is the firm a brand hires to speak for it. The mother with the diapers has never had one and advocate. She is about to, and I suspect it won’t take long to reach critical mass.
+Research and Writing by Web Smith
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like this:
+Like
+Loading…

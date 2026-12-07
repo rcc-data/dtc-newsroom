@@ -1,0 +1,150 @@
+Member Brief: The Woudenberg Problem (Unlocked)
+https://2pml.com/2026/12/06/woudenberg/
+2026-12-06
+
+Shopify’s own checkout and payments came through 2026 with a clean public record. The apps and middleware wired around that core form a younger market held to a lower standard, and until that market catches up it is where a Shopify merchant’s payments risk sits.
+Do you feel the line between national security and commerce blurring yet?
+Intersolve is a gift card processor in the Dutch town of Woudenberg that, by its own count, carries more than 80 percent of the country’s gift card transactions across a network of more than 400 partners. On the night of December 2 it detected a security incident and switched its platform off, and its
+status page
+late on Saturday still showed the platform dark, with service ruled out until at least the end of Monday. Bol, HEMA, Albert Heijn and hundreds of other brands lost a way to be paid three days before Sinterklaas, and none of them had been breached.
+That condition deserves a name; let’s call it the
+Woudenberg Problem
+. It describes a company whose ability to take or honor a payment rests on a vendor that its customers never chose and its own team rarely examines, so that the vendor’s worst night arrives as the company’s outage. Payments infrastructure presents itself as a few large and heavily audited institutions, and it operates as a long chain of smaller ones, each holding a credential or a customer file on behalf of everyone upstream.
+The same week supplied the more glamorous version of the fear. The NSA told operators of national security systems on December 2 to speed their move to post-quantum cryptography, and
+Axios reported
+on December 6 what had prompted it. Anthropic, OpenAI and, to a lesser extent, Google had told the agency and the Center for AI Standards and Innovation that their models were progressing faster than expected on the mathematics that protects encryption. The laboratories have broken nothing, though they believe they plausibly could with enough computing power, and the administration asked them to pause the work.
+MTS on X (formerly Twitter): “SITUATION DETECTED: The NSA is considering rules requiring security clearances for AI cryptography work and giving the spy agency a first look at AI code-breaking findings, per Reuters. Google, OpenAI, and Anthropic have now paused all such research at the NSA’s request. / X”
+SITUATION DETECTED: The NSA is considering rules requiring security clearances for AI cryptography work and giving the spy agency a first look at AI code-breaking findings, per Reuters. Google, OpenAI, and Anthropic have now paused all such research at the NSA’s request.
+The Dutch lost a category of payment anyway, to one vendor’s bad night, and no cryptography was involved. The mathematics story turns on the same weak point, since the fear Axios attributes to intelligence officials is that China could steal the research from laboratories that, in its words, “secure and police themselves.”
+For an American operator on Shopify, the public record of 2026 locates that vendor with some precision. The breaches that reached Shopify merchants’ customers this year, at least those on the record, began inside app developers’ own systems, and no account of any of them reports a compromise of Shopify’s own checkout. The platform has reached a standard that the market built on top of it has not, and that market is where a Shopify merchant’s Woudenberg problem lives.
+The Part That Held
+Shopify’s own systems have a strong public record for 2026. The company is
+certified Level 1 PCI DSS compliant
+, the strictest tier of the card industry’s standard, and that certification extends by default to every store on the platform. Over Black Friday and Cyber Monday its merchants
+took $18.1 billion in sales
+from more than 94 million shoppers, at a peak of $6.8 million a minute, with Shop Pay carrying 46 percent of the orders. That weekend fell roughly six weeks after the October attacks described below, and nothing published about either period reports a breach of the checkout that processed it.
+The checkout is also closed to outside code in a way it was not three years ago. Shopify
+retired checkout.liquid
+, the template that once let a merchant’s developers and apps run their own scripts on the payment pages, and replaced it with
+extensions
+that have no access to the checkout page itself and can render only the components Shopify provides. That design explains the shape of October’s attack. The intruders left the checkout alone and intercepted shoppers one click before it, on the storefront, where app code still runs with few limits. By
+Shopifreaks’ account
+, wallet payments such as Shop Pay, PayPal and Google Pay mostly escaped, because those methods never hand a card number to the page.
+The encryption scare is a second test the core is passing. Shopify’s CDN is
+backed by Cloudflare
+and serves storefront requests over “TLS 1.3,” and Cloudflare has
+enabled post-quantum key agreement by default since 2022
+, so a shopper on a current browser already reaches a Shopify storefront over the security upgrade Washington spent the week urging. OpenAI and Anthropic said in a joint statement on Saturday that the weaknesses their researchers found do not affect those newer standards and pose no immediate threat.
+F5 Labs
+credited Shopify in 2025 among the hosted platforms that brought these ciphers to small sites early. The protection is partial, since certificates apparently still rely on classical signatures, Cloudflare’s own date for finishing the job is 2027, and Shopify has published nothing about its internal services. It is still more than a merchant running its own servers can claim this week without a project.
+A caution belongs beside the word sound. Shopify publishes no platform-wide fraud or incident rate, so the judgment rests on audits and on the public record, and a public record is only what has been disclosed.
+The Part That Did Not
+The year’s damage arrived through companies that merchants had installed. Here is one pattern from January to November 2026:
+When (2026)
+Vendor
+What the record shows
+Jan 9 to 10
+Disputifier, a chargeback app
+A vulnerability was used to refund orders on a small number of client stores, by the company’s account. A researcher posted store records that, as reported, included unmasked Shopify access tokens.
+July
+Qikify
+Two of its apps sent some shoppers to a fraudulent page. The company blamed a compromised credential.
+Oct 10 to 14
+HulkApps, Logbase, Swym
+Hulk Product Options, Selleasy and Wishlist Plus each served altered settings that sent shoppers to look-alike checkouts on outside domains. Logbase traced its case to an old internal support tool.
+Sep to Oct 20
+Four further apps
+The security firm Sansec found the same script in four more apps, AVADA Air Reviews and Color Swatch King among them, on 71 stores including test runs. None of the four developers has confirmed it.
+Oct 30 to Nov 20
+Triple Whale, an analytics app
+Unauthorized access to internal systems was contained within a day of detection and confirmed publicly twenty days after it. One merchant’s notice listed shopper names, contact details and total spend.
+Sources:
+Cyber Kendra
+,
+Ethercycle
+,
+Sansec
+,
+ShopVision
+.
+Read down the right-hand column and the points of entry are a refund function, a compromised credential, a settings field, a support tool and a set of internal systems. Every one belongs to the vendor, and none would have surfaced in a review of the merchant’s theme or of Shopify’s code. They are the kind of internal system that a public company running payments has had examined by outside auditors every year, and that a software firm of a dozen people may never have shown to anyone.
+The scale deserves proportion. Sansec counted 71 stores across the four apps it found and says only the vendors know the full number, no developer has published a victim count, and the
+more than 49,000 stores
+running Selleasy are an install base that should not be read as a casualty figure. Shopify cleared the first reported store sixteen minutes after escalating it, by
+Ethercycle’s account
+, and on October 20 it told developers to harden their apps within the week. By
+one tracker’s count
+, 563 apps left the App Store in two weeks, a total that includes removals for unrelated reasons. The weakness is real and it is bounded, and its importance comes from position, because the code in question sits directly in front of the button that takes the money.
+A Market Younger Than Its Platform
+The gap exists because the platform and the market built on it matured on different clocks. Shopify says it
+paid more than $1.3 billion to developers
+in 2025 across an App Store of more than 21,000 apps, and of the three developers it profiled in that announcement, the two with stated headcounts employ 40 and 12 people. A company of that size can serve tens of thousands of merchants, which is the efficiency that built the ecosystem. It can also hold credentials to tens of thousands of stores behind whatever internal controls a small team had time to build.
+The exposure compounds with success.
+Koala’s September snapshot
+of the 300 highest-traffic Shopify stores found a median of 14 apps apiece and as many as 42, counting only those that leave a footprint on the public storefront, which is to say the ones with code on the pages that lead to checkout.
+A serious brand’s path from product page to payment therefore passes through something like fourteen outside companies before it reaches the one that is audited.
+The market has never asked those companies to compete on security. An App Store listing sells features and price, an install takes a click and a permissions screen, and for most apps a credential issued at install has stayed valid for as long as the app remained installed. Nothing in that transaction resembles the review a retailer would give a payment processor, although October showed that an app can stand in the same position.
+Middleware is the quieter half of the problem.
+The custom apps that connect a store to its ERP, its warehouse and its data tools were written by agencies and in-house teams, often years ago, and they carry Admin API credentials as powerful as any public app’s. The chain also runs in the other direction. The Dutch processor at the center of last week is offered to Shopify merchants through
+a Worldline connector in the App Store
+, which is a fair measure of how alike the links in Woudenberg and the links in an American store are.
+What Catching Up Looks Like
+Shopify is closing the gap by rule, and its
+published schedule
+brings the public app market up to the platform’s floor by April 1, 2027.
+Layer
+Who secures it
+Where it stands
+When it catches up
+Checkout and payments
+Shopify
+Level 1 PCI DSS, with app code kept off the checkout page
+Already there
+Edge and transport
+Shopify, on Cloudflare
+TLS 1.3 with post-quantum key agreement for current browsers; certificates still classical
+2027, by Cloudflare’s target
+Public apps’ access to the Admin API
+Developers, under Shopify’s rules
+IP allowlists required since November 20; non-expiring tokens being retired
+Delisting January 1, admin warnings January 15, rejection April 1, 2027
+App code on the storefront
+Developers, under Shopify’s rules
+Network access must be declared, and deploys without it are rejected from December 8
+Delisting January 1; script tags stop loading March 1, 2027
+Custom apps and middleware
+The merchant, its agency or its integrator
+Custom apps created before December 1, 2026 may keep non-expiring tokens
+No date
+Vendors’ internal systems
+Each vendor alone
+Support tools and data stores sit beyond any platform rule
+No date
+The first four rows describe a market being pulled up to its platform’s standard on a calendar, which only a closed ecosystem can impose. The last two are where the catching up has no date. Shopify’s schedule lets a custom app created before December 1 keep the token it already holds, and no platform’s rules reach the support tool or the data warehouse inside a vendor’s own company, which is where Logbase and Triple Whale were entered.
+2PM’s view is that the market will have caught up when security becomes something an app is bought on. The signs will be ordinary ones: disclosures measured in days where Triple Whale’s took twenty, independent attestations displayed on App Store listings, integrators who expire and rotate custom credentials without being told to, and procurement teams that ask for all of it before an install. Little of that exists at scale today, which is why the weakness is a matter of timing more than of design.
+The Meantime
+Between now and April the sensible posture is to treat every app with code on the storefront as part of the payments path, because October showed that it is. Most of the work that follows is inventory, and it can be done without touching the stack before the holidays end.
+What to do
+Why now
+List every app with code on the storefront and remove the ones that no longer earn the position.
+Each one is a company standing in front of checkout, and the largest stores carry about fourteen.
+Ask each remaining vendor where it stands against January 1.
+Shopify flags non-compliant apps under Settings, Apps, and an app that misses April 1 stops working.
+Move custom integrations to expiring tokens and an IP allowlist by choice.
+Shopify’s schedule sets no date for custom apps created before December 1.
+Put the status pages of critical vendors in front of someone every morning.
+Intersolve’s showed its first precaution about four hours before the full shutdown.
+The Dutch could not have inventoried their way out of Woudenberg in a week because the dependency was national and every competitor shared it. A Shopify merchant’s version is smaller, it sits in a list the merchant controls. The platform has already put dates on most of its repair. Payments risks rarely arrive with a schedule for their own correction but in this case, there is a succession of dates.
+Until those dates pass, the the weight of the work rests on the application and middleware developers stationed between a customer and the pay button.
+Research and Writing by Web Smith
+Disclosure: Web Smith is Chief Revenue Officer of
+MTN Haus
+, a Shopify Platinum Partner agency that builds custom integrations of the kind.
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like this:
+Like
+Loading…

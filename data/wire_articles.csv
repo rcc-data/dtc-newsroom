@@ -1,5 +1,9 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-07,Modern Retail,What 2026’s holiday campaigns reveal about the future of creator marketing,https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/,News,BFCM / Q4
+2026-12-07,Modern Retail,Unseasonably warm weather hurt Q3 sales — was it preventable?,https://www.modernretail.co/operations/unseasonably-warm-weather-hurt-q3-sales-was-it-preventable/,News,
+2026-12-07,Modern Retail,New Home Depot CEO Richard McPhail bets big on the $700 billion pro market,https://www.modernretail.co/operations/home-depot/,News,
+2026-12-06,2PM,Member Brief: The Woudenberg Problem (Unlocked),https://2pml.com/2026/12/06/woudenberg/,Memo,
 2026-12-05,CTC,Google's Core Update Cut Blog Traffic 13% While Product Pages Rose 21%. What Should Every Ecommerce Brand Do Now?,https://commonthreadco.com/blogs/coachs-corner/googles-core-update-cut-blog-traffic-13-while-product-pages-rose-21-what-should-every-ecommerce-brand-do-now,Blog,Google
 2026-12-05,CTC,Google Just Updated Its AI SEO Guidance to Require Freshness and Accuracy. What Should Every Ecommerce Brand Do Now?,https://commonthreadco.com/blogs/coachs-corner/google-just-updated-its-ai-seo-guidance-to-require-freshness-and-accuracy-what-should-every-ecommerce-brand-do-now,Blog,Google;AI
 2026-12-05,CTC,Google Just Applied Its AI Slop Filter to Discover. What Should Every Ecommerce Brand with a Blog Do Now?,https://commonthreadco.com/blogs/coachs-corner/google-just-applied-its-ai-slop-filter-to-discover-what-should-every-ecommerce-brand-with-a-blog-do-now,Blog,Google;AI

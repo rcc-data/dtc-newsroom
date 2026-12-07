@@ -11,7 +11,7 @@ def load(fn):
     return note,r[0],r[1:]
 REG=[
  ("mbi","Media Buyer Index — weekly channel deltas","mbi_new.csv","Newsletter + X, weekly, Dec 2025–Oct 2026","Week-over-week % change by platform. Budget share is absolute %. Before the week of 05/03/2026 shares exclude 'All other platforms' and share Δ is a relative % change; from 05/03 share Δ is percentage points."),
- ("meta_cpm","Meta weekly CPM and YoY, Jan 2025 – Sep 2026 (digitised from chart)","meta_cpm_weekly_approx.csv","Newsletter 2026-10-22 / X 2026-10-20",None),
+ ("meta_cpm","Meta weekly CPM and YoY, Jan 2025 – Nov 2026 (digitised from chart)","meta_cpm_weekly_approx.csv","Newsletter 2026-10-22 / X 2026-10-20, X 2026-12-07",None),
  ("dtc_research","Direct to Consumer survey research: Invisible Shelf, Beyond the Discount, Reactive Loop, Inside Q4 2025","dtc_research.csv","directtoconsumer.co report pages and newsletter",None),
  ("dtc_teardowns","Direct to Consumer brand teardowns, 2026","dtc_teardowns.csv","DTC Newsletter (Pilothouse)",None),
  ("dtc_topics","Direct to Consumer newsletter topics by month","dtc_topics.csv","DTC Newsletter, 2026 issues",None),

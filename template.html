@@ -3024,7 +3024,7 @@ SEGBIND('hwCh',b=>{hwCh=b.dataset.v;renderHwMeta()});
 let hwType='all';
 const hwX=r=>(HWX&&HWX[r.date])||{};
 function hwCard(r){const x=hwX(r),TL={chart:'Chart',video:'Video',insight:'Image'};
-  return `<a class="hwcard" href="#hw-post/${hwPostId(r)}"><div class="im">${x.img?`<img src="${x.img}" alt="" loading="lazy" width="${x.w||800}" height="${x.h||600}">`:''}${x.video?'<span class="pl">▶ video</span>':''}</div><div class="bd"><span>${dfmt(r.date,true)} · ${TL[r.type]||r.type}</span><b>${esc(r.headline)}</b>${r.figure?`<i>${esc(r.figure.length>110?r.figure.slice(0,108)+'…':r.figure)}</i>`:''}</div></a>`}
+  return `<a class="hwcard" href="#hw-post/${hwPostId(r)}"><div class="im">${x.img?`<img src="${x.img}" alt="" loading="lazy" width="${x.w||800}" height="${x.h||600}" onerror="this.remove()">`:''}${x.video?'<span class="pl">▶ video</span>':''}</div><div class="bd"><span>${dfmt(r.date,true)} · ${TL[r.type]||r.type}</span><b>${esc(r.headline)}</b>${r.figure?`<i>${esc(r.figure.length>110?r.figure.slice(0,108)+'…':r.figure)}</i>`:''}</div></a>`}
 function renderHowland(){
   renderHwHot();
   const P=rowsOf('li_howland'),S=rowsOf('howland_ss'),B=rowsOf('howland_bf');const bv=m=>(B.find(r=>r.metric===m)||{}).value;
@@ -3080,7 +3080,7 @@ function renderHwPost(){
       ${more.length?`<div class="term"><div class="th"><span class="t">More ${(TL[r.type]||'').toLowerCase()} posts</span></div><div class="hp-more">${more.map(x=>`<a href="#hw-post/${hwPostId(x)}">${dfmt(x.date,true)} · ${esc(x.headline)}</a>`).join('')}</div></div>`:''}
     </div>
     <div class="term" style="padding:10px"><div class="th"><span class="t">The original post</span><span class="m">${r.type==='video'?'video':'image'} · Curtis Howland</span></div>
-      ${X.video?`<video class="hp-media" controls preload="none" playsinline poster="${X.img||''}" src="${X.video}"></video><p class="note" style="margin:0">Video not playing here? <a href="${r.url}" target="_blank" rel="noopener">Watch it on LinkedIn ↗</a></p>`:X.img?`<a href="${X.img}" target="_blank" rel="noopener"><img class="hp-media" src="${X.img}" alt="${esc(r.headline)}, image from Curtis Howland's LinkedIn post" width="${X.w||800}" height="${X.h||600}"></a>`:''}
+      ${X.video?`<video class="hp-media" controls preload="none" playsinline poster="${X.img||''}" src="${X.video}"></video><p class="note" style="margin:0">Video not playing here? <a href="${r.url}" target="_blank" rel="noopener">Watch it on LinkedIn ↗</a></p>`:X.img?`<a href="${X.img}" target="_blank" rel="noopener"><img class="hp-media" src="${X.img}" alt="${esc(r.headline)}, image from Curtis Howland's LinkedIn post" width="${X.w||800}" height="${X.h||600}" onerror="this.parentNode.remove()"></a>`:''}
       <p class="note" style="margin:0">© Curtis Howland. Republished with his permission from <a href="${r.url}" target="_blank" rel="noopener">his LinkedIn post ↗</a>.</p></div></div>
   </div>`;
   charts.forEach(c=>{if(c.type!=='table')mk('hp-'+c.id,hmCfg(c))});

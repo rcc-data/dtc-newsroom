@@ -1,0 +1,127 @@
+BFCM Meta Scaling, TikTok Shop Growth & Holiday Gifting Creative
+https://www.directtoconsumer.co/newsletter/bfcm-meta-scaling-tiktok-shop-sales-holiday-gifting-creative
+2026-12-07
+
+Good morning.
+Here’s what you’ll find in today’s newsletter:
+How one apparel brand nearly tripled spend on Black Friday and still grew ROAS
+The Sidekick prompt that shows who bought from you over BFCM
+Why "the perfect gift" isn't cutting it anymore
+And more!
+Let’s get started. 🚀
+---
+⚠️ Unlabeled AI posts could lose reach on Instagram
+Using realistic AI-generated images, video, or audio in your organic content? Meta is
+tightening disclosure enforcement on Instagram and Facebook
+.
+Posts missing a required AI label can become ineligible for recommendations. In some cases, profiles posting that content can lose recommendation eligibility too. Meta says affected users will receive a notification and can add the disclosure or request a review to restore eligibility.
+Before publishing your next batch of holiday content, check which assets were AI-generated and whether they need disclosure. Give whoever schedules your posts that information upfront. This announcement concerns organic content, so keep it separate from paid-ad disclosure rules.
+🛍️ TikTok Shop's holiday sales jumped 84%
+TikTok Shop says
+U.S. businesses grew sales 84% YoY during its BFCM shopping event
+. Just keep in mind its campaign ran November 11–30, so that number covers a lot more than the holiday weekend.
+Livestream sales jumped more than 255%, and creators earning commission drove over $1 billion in sales. More than 10 million people bought something over the four-day Black Friday Cyber Monday weekend.
+💬 Ask Sidekick who bought from you over BFCM
+How much of your BFCM revenue came from new customers?
+@MenachemAni
+suggests opening Shopify Sidekick and asking it to "Show new versus returning customer sales and orders during BFCM." Just plug in your exact sale dates.
+Then keep going. Which group had a higher average order value? Which products brought in first-time buyers? It's a quick way to see who your sale reached, and you don't have to export a single spreadsheet.
+📺 YouTube Insights could help with your next creative brief
+Need some fresh ideas for January? Google's
+new YouTube Insights
+shows advertisers rising topics, creator conversations, trending products, and what their audiences are watching.
+It's replacing Insights Finder and started rolling out December 3 to eligible advertisers and agencies.
+If you've got access, start with one category or customer interest and look for questions that keep coming up, creators worth knowing, and topics picking up speed. That's a pretty good starting point for your next brief.
+---
+🚀 How one brand nearly tripled spend on its Black Friday sale launch
+One Pilothouse apparel client generating $4M a year nearly tripled its Meta spend on the first day of its Black Friday sale while lifting reported ROAS 20% YoY.
+The discount was the same as last year. Pilothouse changed how the ad account approached the sale, using clearer offer-led creative, a simpler prospecting structure, and more deliberate budget allocation.
+Here’s what the team changed and how the account performed.
+First day of the Black Friday sale versus the first day of last year’s sale:
+Purchases grew faster than spend, bringing cost per purchase down. Here’s the setup behind those results.
+1️⃣ Put the offer front and center
+The team leaned on simple, text-only statics that put the offer front and center. This Wellow ad illustrates the approach.
+During BFCM, a clear discount makes the message easy to understand at a glance.
+What to borrow:
+Test a straightforward offer-led static alongside your existing creative. Make the discount, eligibility, and deadline easy to read on mobile.
+2️⃣ Give catalog retargeting its own budget
+The team separated catalog ads from static and video ads in retargeting, giving each campaign its own budget.
+That provided more control over the allocation between formats. Catalog ads could surface relevant products, including items shoppers had viewed.
+Retargeting generated
+more than 5.5x reported ROAS on the sale’s first day, over 30% above the account average
+.
+What to borrow:
+Review how spend is distributed across your retargeting formats. Separate campaigns are worth testing when you need more budget control and have enough volume to support them.
+3️⃣ Scale one main prospecting campaign
+The team consolidated BFCM prospecting into one main campaign and gradually increased its budget leading into the sale.
+Ad set spend minimums reserved a portion of the budget for priority ad sets, while Meta allocated the remaining spend.
+What to borrow:
+Look for opportunities to consolidate fragmented prospecting campaigns. Increase budgets as performance supports it, and use spend minimums selectively.
+4️⃣ Keep proven evergreen ads running
+The team kept evergreen winners live alongside sale creative, then adjusted budgets throughout the day, shifting more spend toward BFCM ads.
+What to borrow:
+Keep effective evergreen ads in the mix while you assess sale creative. Let results guide how much budget each receives.
+This account scaled with clear offers, deliberate budget allocation, and proven creative. As you review your own BFCM results, look for which of those choices deserves a test, and check reported ROAS against store sales and margins before increasing spend.
+---
+🎁 It's time to retire the “perfect gift” ad hook
+"The perfect gift for everyone on your list."
+How many times have you seen that headline while scrolling this month? 🙃
+Pilothouse's
+creative team suggests taking your
+best-performing product benefits
+and pairing them with
+the reason people give gifts in the first place
+.
+So think about what makes someone excited to give your product to another person. What reaction are they hoping for? What would make the gift feel thoughtful?
+Here's what that could look like for a few different brands:
+💍 A jewelry brand selling personalized necklaces
+Before:
+"The perfect gift for her."
+After:
+"Turn your favorite memory together into something she can wear every day."
+🍳 A cookware brand selling easy-clean pans
+Before:
+"Give the gift of great cooking."
+After:
+"For the friend who loves hosting and hates the cleanup."
+☕ A coffee brand selling specialty coffee subscriptions
+Before:
+"The ultimate holiday gift."
+After:
+"Give them a new coffee to look forward to every month."
+Once you've landed on your angle, bring it to life with
+creator content
+. Show the product being wrapped, opened, handed over, or used by the person who got it.
+Keep your branded statics and videos running too, and add these more personal gifting moments alongside them.
+Then take a look at your winning product benefits from this year.
+How could you reframe them for someone shopping for a person they love?
+---
+🔄 Five ways to reduce subscription churn without offering bigger discounts
+When a customer tries to cancel their subscription, is your first instinct to offer them another discount?
+You might be overlooking the real reason they're leaving.
+In this DTC Podcast episode, Eric sat down with Alina Prelicz, co-founder of
+Juo
+, to discuss how brands can build more effective subscription programs.
+According to Alina,
+over 40% of subscription cancellation responses cite having too much product
+.
+Here are five subscription optimizations worth testing:
+Reevaluate delivery frequency.
+If customers consistently report having too much product, consider extending your default delivery interval from 30 to 45 days.
+Introduce flexible baskets.
+One wellness brand doubled its LTV after allowing subscribers to switch products between renewals and introducing additional membership benefits.
+Add founder content to cancellation flows.
+One supplement brand saw five times as many would-be cancelers remain active after 90 days by introducing a founder video explaining its product value.
+Communicate upcoming rewards.
+Display milestone rewards across product pages, onboarding emails, and subscriber portals.
+Offer exclusive product trials.
+One home care brand increased LTV by 30% after offering subscribers a free trial of a new product line.
+❗ Audit your cancellation reasons.
+As you work to retain subscribers acquired during Q4, use this feedback to identify where your subscription experience needs improvement.
+▶️
+Watch here
+|
+🎧
+Listen on Spotify
+📄
+Download Juo’s Cancellation Flow Playbook

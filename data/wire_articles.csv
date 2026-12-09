@@ -1,9 +1,11 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
 2026-12-09,Modern Retail,Grand Theft Auto VI’s in-game fashion is sparking real-life influence,https://www.modernretail.co/retailers/grand-theft-auto-vis-in-game-fashion-is-sparking-real-life-influence/,News,Retail
+2026-12-09,Curtis Howland,"Howland: how to read Meta's new video click charts, in five shapes",https://www.linkedin.com/feed/update/urn:li:activity:7536448027381772288/,LinkedIn,Meta;Creative;Benchmarks
 2026-12-09,CTC,88%: What Our Incrementality Data Actually Shows,https://commonthreadco.com/blogs/coachs-corner/incrementality-data-cross-channel-halo,Blog,Measurement
 2026-12-08,Modern Retail,KraveBeauty and Amika’s holiday pop-up helped salvage over $1 million in inventory waste,https://www.modernretail.co/operations/kravebeauty-amika-holiday-pop-up-inventory-waste/,News,BFCM / Q4
 2026-12-08,Modern Retail,"Brands Briefing: The biggest BFCM takeaways from Away, Brunt, Thirdlove and more",https://www.modernretail.co/marketing/brands-briefing-the-biggest-bfcm-takeaways-from-away-brunt-thirdlove-and-more/,News,BFCM / Q4
+2026-12-08,Foxwell,The Must-Have Tools For Meta Advertisers In 2027,https://www.foxwelldigital.com/blog/g84twrxih7tg0kkoh5ox0u9xee33pi,Blog,Meta
 2026-12-08,Direct to Consumer,"Meta Video Ad Analytics, ChatGPT Visual Ads & BFCM Post-Mortem",https://www.directtoconsumer.co/newsletter/meta-video-ad-analytics-chatgpt-visual-ads-bfcm-post-mortem,Newsletter,Meta;AI;Creative;BFCM / Q4
 2026-12-08,Curtis Howland,Howland: sort Meta ads into openers and closers before cutting them on CPA,https://www.linkedin.com/feed/update/urn:li:activity:7536074715719839744/,LinkedIn,Meta;Measurement;Creative;Benchmarks
 2026-12-08,CTC,You're Already Seeing the Halo Effect. You're Just Not Measuring It.,https://commonthreadco.com/blogs/coachs-corner/halo-effect-measurement,Blog,

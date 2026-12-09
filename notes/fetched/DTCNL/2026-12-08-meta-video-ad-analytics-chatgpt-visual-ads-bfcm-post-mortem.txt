@@ -1,0 +1,91 @@
+Meta Video Ad Analytics, ChatGPT Visual Ads & BFCM Post-Mortem
+https://www.directtoconsumer.co/newsletter/meta-video-ad-analytics-chatgpt-visual-ads-bfcm-post-mortem
+2026-12-08
+
+Good morning.
+Here’s what’s in the stack today:
+Where people clicked in your Meta video ad
+A ChatGPT ad that sends shoppers straight to the homepage
+What to write down now so you’ll remember it next Black Friday
+And more!
+Let’s get this party started. 👇
+---
+👀 75 creator collabs, one marketer: how to scale creatives while reducing creator ops
+Between finding creators, sending follow-ups, and chasing late UGC, how much of your team's week is going toward managing creators?
+Insense
+can help you get
+40+ hours a month back
+to spend on making better ads.
+Here's what you get:
+Inbound campaign applications
+from individually screened creators.
+Niche creators
+across beauty, fitness, tech, and more.
+AI search tools
+to find experienced creators for your brand in seconds.
+Direct chat
+so one team member can communicate with 50+ creators.
+Get this: One team member at MadeGood ran five campaigns, received 300+ applications, and hired 75 creators using Insense.
+That's three weeks of work saved.
+Read the full case study
+.
+Book an Insense discovery call before December 18 and get $200 toward your first campaign
+.
+---
+🎬 Meta might be showing you where your video ads get the click
+This one could be a big deal for anyone running video.
+@IstvanicMarin
+found a chart in Meta Ads Manager (under Charts) that shows
+when
+people click during a video ad. It plots click-through rate across the length of the video, using your last 30 days of data (it can lag up to 72 hours), so you can see which part of the video is doing the work.
+Think about what that tells you. If most clicks happen in the first 5 seconds, your hook is pulling its weight. If nobody clicks until around the 20–25 second mark, when the discount finally shows up, a lot of people may never see your offer.
+A few ways to use it:
+Find your best moment and move it up.
+If clicks spike during the demo, try opening with the demo.
+Cut the slow parts.
+If a stretch of the video gets almost no clicks, see what happens without it.
+Look for patterns.
+Pull up your top three videos. Do the clicks spike at the same kind of moment? That's your next creative brief.
+It doesn't look like everyone has it yet, so check your account.
+Side note: we saw someone on X yesterday suggest trying your video ads at 2x speed (forgot to save the post, so if this was you, reply back!), since attention spans are so short. It's an easy test to run, and this chart could show you if the faster cut gets people clicking sooner.
+🖼️ ChatGPT ads are getting more visual
+ChatGPT is testing ads with multiple images and buttons
+. It's still a test, so don't panic if you haven't seen one.
+In one example, the ad looked shoppable but sent people to the brand's homepage. If you're advertising there, make sure people can find what they clicked on.
+🤖 "Black Friday" made AI name way more stores
+Add "Black Friday" to a shopping question, and AI suddenly gets a lot more helpful about where to buy.
+In LLMtel's tests across four AI models,
+store mentions in six consumer-product categories jumped from 9% to 64%
+.
+So when you check how your brand shows up in AI answers, don't just ask "best running shoes." Ask "where can I get running shoes on sale?" too. You might get a very different answer.
+🧹 Quick Google Ads cleanup tip
+Google Ads now lets you filter for excluded products
+in the Products section. Big catalog? Pull up the list before your next gifting push and make sure nothing you want to sell is sitting on the sidelines.
+🪝 Are all your hooks saying the same thing?
+Someone who doesn't know they have a problem needs a totally different opening than someone comparing you to a competitor.
+@AdamTaylorl
+broke down hooks for five stages, from "I don't know I need this" all the way to "I already know this brand."
+Here's a quick test. Pull up your current hooks and sort them by how much they assume the viewer already knows. If they're all in the same pile, write your next batch for a different one.
+---
+💡 Six questions to ask before closing the book on BFCM
+Before you shift your attention entirely to December sales, take some time to document your BFCM learnings while they're still fresh.
+On this week's AKNF, we're revisiting an episode with Aves, Pilothouse’s Head of Brand Content, who shares the post-mortem framework she uses to improve her Black Friday performance year after year.
+Here are six questions to guide your BFCM post-mortem:
+What happened?
+Document your strategy, workflows, creative output, staffing, and campaign timelines.
+What did your team execute well?
+Identify successful decisions and strategies that were within your control.
+What could your team have done better?
+Be objective about shortcomings, even if you exceeded your revenue targets.
+What external factors helped performance?
+Consider cultural trends, increased product demand, or competitor stockouts.
+What external factors hurt performance?
+Document challenges such as tariffs or supply chain disruptions.
+What will you do differently next year?
+Turn the findings into specific changes and deadlines.
+Schedule time in July or August to revisit this document. Give yourself enough runway to turn this year's learnings into an actionable BFCM 2027 strategy.
+▶️
+Watch here
+|
+🎧
+Listen on Spotify

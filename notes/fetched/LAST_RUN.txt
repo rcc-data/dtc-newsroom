@@ -1,13 +1,13 @@
-2026-12-08 15:20 UTC
+2026-12-09 00:53 UTC
 NBNL: nothing new
 NBBLOG: nothing new
-CTC: 15 items, 0 texts saved
+CTC: 11 items, 4 texts saved
 HAUS: nothing new
 TW: nothing new
 MR: 5 items, 0 texts saved
 2PM: 2 items, 0 texts saved
 GRAPHITE: nothing new
-DTCNL: 4 items, 0 texts saved
+DTCNL: 2 items, 0 texts saved
 HWSS: nothing new
 RUNNETH: retail reshuffled (14 ranks moved, 1 new brands), not a weekly update
 RUNNETH: unchanged apparel (same since 2026-11-26), sports-fitness (same since 2026-11-26), retail (same since 2026-11-26), accessories (same since 2026-11-26)

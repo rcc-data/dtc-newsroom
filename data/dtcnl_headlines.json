@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-08",
+  "url": "https://www.directtoconsumer.co/newsletter/meta-video-ad-analytics-chatgpt-visual-ads-bfcm-post-mortem",
+  "title": "Meta Video Ad Analytics, ChatGPT Visual Ads & BFCM Post-Mortem",
+  "headline": "Meta may now chart where in a video ad people click",
+  "take": "A chart under Charts in Ads Manager plots click-through rate across the length of a video, from the last 30 days (up to 72 hours' lag). If clicks only come when the offer appears late, move it up. Not every account has it yet.",
+  "quote": "shows when people click during a video ad",
+  "source": "@IstvanicMarin on X",
+  "heat": 2,
+  "topic": "Meta",
+  "meta": true
+ },
+ {
+  "date": "2026-12-08",
+  "url": "https://www.directtoconsumer.co/newsletter/meta-video-ad-analytics-chatgpt-visual-ads-bfcm-post-mortem",
+  "title": "Meta Video Ad Analytics, ChatGPT Visual Ads & BFCM Post-Mortem",
+  "headline": "Saying \"Black Friday\" made AI name stores 64% of the time, up from 9%",
+  "take": "LLMtel's tests across four AI models: store mentions in six product categories jumped when the question was about a sale. Test your AI visibility with buying-intent and sale prompts, not just \"best X\".",
+  "quote": "store mentions in six consumer-product categories jumped from 9% to 64%",
+  "source": "LLMtel",
+  "heat": 2,
+  "topic": "AI shopping & search",
+  "meta": false
+ },
+ {
   "date": "2026-12-07",
   "url": "https://www.directtoconsumer.co/newsletter/bfcm-meta-scaling-tiktok-shop-sales-holiday-gifting-creative",
   "title": "BFCM Meta Scaling, TikTok Shop Growth & Holiday Gifting Creative",

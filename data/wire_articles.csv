@@ -1,7 +1,18 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-09,Modern Retail,Grand Theft Auto VI’s in-game fashion is sparking real-life influence,https://www.modernretail.co/retailers/grand-theft-auto-vis-in-game-fashion-is-sparking-real-life-influence/,News,Retail
+2026-12-09,CTC,88%: What Our Incrementality Data Actually Shows,https://commonthreadco.com/blogs/coachs-corner/incrementality-data-cross-channel-halo,Blog,Measurement
 2026-12-08,Modern Retail,KraveBeauty and Amika’s holiday pop-up helped salvage over $1 million in inventory waste,https://www.modernretail.co/operations/kravebeauty-amika-holiday-pop-up-inventory-waste/,News,BFCM / Q4
 2026-12-08,Modern Retail,"Brands Briefing: The biggest BFCM takeaways from Away, Brunt, Thirdlove and more",https://www.modernretail.co/marketing/brands-briefing-the-biggest-bfcm-takeaways-from-away-brunt-thirdlove-and-more/,News,BFCM / Q4
+2026-12-08,Direct to Consumer,"Meta Video Ad Analytics, ChatGPT Visual Ads & BFCM Post-Mortem",https://www.directtoconsumer.co/newsletter/meta-video-ad-analytics-chatgpt-visual-ads-bfcm-post-mortem,Newsletter,Meta;AI;Creative;BFCM / Q4
+2026-12-08,Curtis Howland,Howland: sort Meta ads into openers and closers before cutting them on CPA,https://www.linkedin.com/feed/update/urn:li:activity:7536074715719839744/,LinkedIn,Meta;Measurement;Creative;Benchmarks
+2026-12-08,CTC,You're Already Seeing the Halo Effect. You're Just Not Measuring It.,https://commonthreadco.com/blogs/coachs-corner/halo-effect-measurement,Blog,
+2026-12-08,CTC,Stop Judging TikTok Shop by Its Own Numbers,https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-roas-measurement,Blog,TikTok
+2026-12-08,CTC,Shopify Analytics Now Counts Sessions Your Browser Tracking Missed. Here Is What Every Ecommerce Brand Must Check Today.,https://commonthreadco.com/blogs/coachs-corner/shopify-analytics-now-counts-sessions-your-browser-tracking-missed-here-is-what-every-ecommerce-brand-must-check-today,Blog,
+2026-12-08,CTC,Google's December 2026 Spam Update Is Live and Link Spam Losses Are Now Permanent. What Should Every Ecommerce Brand Do Now?,https://commonthreadco.com/blogs/coachs-corner/googles-december-2026-spam-update-is-live-and-link-spam-losses-are-now-permanent-what-should-every-ecommerce-brand-do-now,Blog,Google
+2026-12-08,CTC,Google Just Gave Ecommerce Brands Object-Level Ad Creative Editing with Nano Banana 3. Here Is What to Test Today.,https://commonthreadco.com/blogs/coachs-corner/google-just-gave-ecommerce-brands-object-level-ad-creative-editing-with-nano-banana-3-here-is-what-to-test-today,Blog,Google;Creative;Tariffs / policy
+2026-12-08,CTC,Google Is Now Piloting Ads for Early Research Questions in AI Search. What Should Every Ecommerce Brand Do Now?,https://commonthreadco.com/blogs/coachs-corner/google-is-now-piloting-ads-for-early-research-questions-in-ai-search-what-should-every-ecommerce-brand-do-now,Blog,Google;AI
+2026-12-08,2PM,Memo: The Ground Beneath Commerce,https://2pml.com/2026/12/08/ground-beneath/,Memo,
 2026-12-07,Northbeam,Northbeam: Meta CPMs hit an all-time high of $27.43 in Black Friday/Cyber Monday week,https://x.com/BryanBumgardner/status/2130005505997250784,X,Meta;BFCM / Q4;Benchmarks
 2026-12-07,Modern Retail,What 2026’s holiday campaigns reveal about the future of creator marketing,https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/,News,BFCM / Q4
 2026-12-07,Modern Retail,Unseasonably warm weather hurt Q3 sales — was it preventable?,https://www.modernretail.co/operations/unseasonably-warm-weather-hurt-q3-sales-was-it-preventable/,News,
@@ -153,6 +164,7 @@ date,pub,title,url,type,topics
 2026-11-19,Northbeam,"Media Buyer Index, 8-15 Nov: Meta ROAS up 7.6%, but conversion rate down 3.6%",https://x.com/BryanBumgardner/status/2123375810132217909,X,Meta;Benchmarks
 2026-11-19,Modern Retail,Retailers ride the Grand Theft Auto VI wave with special promos,https://www.modernretail.co/marketing/retailers-ride-the-grand-theft-auto-vi-wave-with-special-promos/,News,Retail
 2026-11-19,Modern Retail,In Graphic Detail: Welcome to the agentic commerce quarter,https://www.modernretail.co/technology/in-graphic-detail-welcome-to-the-agentic-commerce-quarter/,News,AI;Earnings
+2026-11-19,Haus,Thrive Causemetics: Haus Architect's media allocation vs business as usual,https://www.haus.io/customer/thrive-causemetics,Case study,AI;Measurement
 2026-11-19,Haus,"Fund the BFCM lead-up: one brand's Google Shopping test ran 2x break-even at +40%, the extra peak spend 80% below",https://x.com/oliviaakory/status/2123607569423884296,X,Google;Measurement;BFCM / Q4
 2026-11-19,Direct to Consumer,"Google Promotion Mode, Thread Wallets CRO & BFCM Checklist",https://www.directtoconsumer.co/newsletter/google-promotion-mode-thread-wallets-cro-bfcm-checklist,Newsletter,Google;BFCM / Q4
 2026-11-19,Curtis Howland,"Two BFCM targets, not one: about half of BFCM revenue comes from customers you already have",https://www.linkedin.com/feed/update/urn:li:activity:7529189305949380608/,LinkedIn,BFCM / Q4;Retail

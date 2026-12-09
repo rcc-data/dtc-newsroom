@@ -1,4 +1,7 @@
 @@SRC:CTC
+2026-12-09|88%: What Our Incrementality Data Actually Shows|https://commonthreadco.com/blogs/coachs-corner/incrementality-data-cross-channel-halo|coachs-corner
+2026-12-08|Google's December 2026 Spam Update Is Live and Link Spam Losses Are Now Permanent. What Should Every Ecommerce Brand Do Now?|https://commonthreadco.com/blogs/coachs-corner/googles-december-2026-spam-update-is-live-and-link-spam-losses-are-now-permanent-what-should-every-ecommerce-brand-do-now|coachs-corner
+2026-12-08|Google Is Now Piloting Ads for Early Research Questions in AI Search. What Should Every Ecommerce Brand Do Now?|https://commonthreadco.com/blogs/coachs-corner/google-is-now-piloting-ads-for-early-research-questions-in-ai-search-what-should-every-ecommerce-brand-do-now|coachs-corner
 2026-12-08|Shopify Analytics Now Counts Sessions Your Browser Tracking Missed. Here Is What Every Ecommerce Brand Must Check Today.|https://commonthreadco.com/blogs/coachs-corner/shopify-analytics-now-counts-sessions-your-browser-tracking-missed-here-is-what-every-ecommerce-brand-must-check-today|coachs-corner
 2026-12-08|Google Just Gave Ecommerce Brands Object-Level Ad Creative Editing with Nano Banana 3. Here Is What to Test Today.|https://commonthreadco.com/blogs/coachs-corner/google-just-gave-ecommerce-brands-object-level-ad-creative-editing-with-nano-banana-3-here-is-what-to-test-today|coachs-corner
 2026-12-08|Stop Judging TikTok Shop by Its Own Numbers|https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-roas-measurement|coachs-corner

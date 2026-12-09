@@ -1,0 +1,75 @@
+Memo: The Ground Beneath Commerce
+https://2pml.com/2026/12/08/ground-beneath/
+2026-12-08
+
+Why 2PM continues to write about security, supply, and economy.
+Much of what I believe about commerce solidified last month at Shopify’s Partner Town Hall. The company put its chief information security officer on stage and spent the vast majority of the session on cybersecurity in elementary terms: restrict the IP addresses that can reach your app, make your access tokens expire, scan your code.
+It was the right meeting for that room.
+Stores are being breached through exactly those doors
+. I also left thinking about everything the session didn’t cover.
+What wasn’t discussed was the math.
+P versus NP never came up, and it is the unproven bet beneath every lock in digital commerce, the bet that some problems are far harder to solve than to check. Neither did
+Shor’s algorithm
+, which is how a large enough quantum computer picks those locks, or the adversaries who may already be storing encrypted traffic so they can read it later. NIST finalized its first post-quantum standards in 2024 and
+plans to deprecate today’s public-key encryption after 2030 and disallow it after 2035
+. I did not hear a migration date, the phrase “crypto-agility,” or a single question about how anyone takes inventory of the encryption inside 21,000 apps. I did not hear a word about what happens to years of saved payment credentials when the math underneath them expires.
+Some of that work is happening above our heads. Cloudflare has already rolled out post-quantum key agreement, as I wrote in
+The Woudenberg Problem
+. The apps are another matter.
+What became abundantly clear was that a billionaire and his C-suite can build an excellent ecosystem. Shopify’s core is one of the largest Ruby on Rails applications ever written. It runs on MySQL in Google’s cloud, behind Cloudflare’s network, and around it sits
+an app store of more than 21,000 apps whose developers were paid more than $1.3 billion last year
+. Each of those apps holds its own keys to a merchant’s data. I do admire what they built. But eventually the world, in its many facets, has a vote, and a key part of that world happens to be infrastructure, politics, economics, and defense. These c-suite members have no control over how the world impacts their ecosystem.
+Does the CEO of your favorite publicly traded tech company have an American security clearance of any kind? This question has never been more relevant given the cooperation between top AI labs, their frontier models, and the U.S. government.
+A few do, or did. Elon Musk obtained a top-secret clearance in 2022, by the Wall Street Journal’s account.
+Jensen Huang held a Q clearance from the Department of Energy until it was rescinded in November
+. Federal rules require the senior management official of any company cleared for classified work to hold a clearance personally, so the people running defense-first companies like Palantir almost certainly do. The leaders of Amazon, Microsoft, Alphabet, and Oracle may, since
+all four sell the Pentagon cloud services at every classification level
+, though none appears to have confirmed it publicly. The chief technology officers of Meta and Palantir were sworn in as Army Reserve lieutenant colonels last year. Shopify is a Canadian company, so the literal question does not apply to it. The proximity it stands for does.
+I would argue, though it did not seem to help Jensen Huang, that the closer these technology companies are to the insights and foresights of defense and intelligence, the more likely they will be to navigate the impending issues effectively.
+Tuesday night made the argument for me.
+I sat watching an
+outage chart
+for a company most shoppers can not name. The line had been flat all day, and a little after seven a few hundred people began reporting trouble with Cloudflare. Officially, it was a minor evening, and Cloudflare’s status page reported nothing major. It was a gag, likely played by opponents of Cloudfare. But what if it wasn’t?
+When Cloudflare failed last year,
+Store Leads counted roughly 99.3% of Shopify storefronts
+on that one network, and I still remember the morning of November 18, 2025. It was ten days before Black Friday. An internal file doubled in size and exceeded the limit its own software had set, and stores across the internet returned errors for about three hours while the network took nearly six to settle. Nobody attacked anything that day.
+That is the part I cannot get past. The merchants who lost that morning had done everything right. They picked a good platform and hired good people, and a file they will never see took them offline on a network most of them didn’t know they depended on.
+We take the foundation for granted.
+It was built to be taken for granted. Follow a single order backward. The van that brings it to the door knows where it is because of
+satellites operated by the United States Space Force
+. The checkout page loaded over cables on the ocean floor, which
+carry roughly 99% of international internet traffic
+. The container crossed sea lanes that navies keep open, and that sounded abstract until attacks in the Red Sea sent ships around the Cape of Good Hope and
+added as much as two weeks to a voyage
+.
+Keep going and you reach the ground itself. The phone the customer ordered on has cobalt in its battery, and
+roughly 73% of the world’s mined cobalt came out of the Democratic Republic of Congo last year
+, some of it dug by hand. The man in the photograph at the top of this memo is holding a piece of ore in his bare hands. He is closer to the foundation of commerce than anyone in that town hall, and he rarely appears in anything our industry reads.
+The economics are just as easy to miss. When the United States
+ended the de minimis exemption in August 2025
+, an entire category of cross-border brands woke up to different margins. This holiday season
+the topline grew, and every dollar inside it was harder to earn
+. Earlier this month in the Netherlands,
+a security incident at a single gift card processor
+took away a way to pay at some of the country’s best known retailers, and none of those retailers had been breached.
+None of this appears on a P&L, because nobody budgets for a sea lane. That is why 2PM covers national security and the macroeconomy: they are the study of what the P&L leaves out, and
+more and more they are the same subject
+. The aluminum in a beverage can is the aluminum in a missile body, and the cloud that serves a storefront also serves the Pentagon.
+Why I care this much.
+2PM began as a place to think about brands and the operators behind them, and I understand why a longtime reader might wonder what drone defense or the price of aluminum has to do with selling things online. My answer is that I have never been able to separate them, and my career is the reason.
+At Rogue I sold barbells, and the cost of a barbell is the cost of steel, which no marketer has ever controlled. At Mizzen+Main we sold shirts, and a shirt’s margin is settled by mills, freight, and the price of money long before a customer sees it. I ran eCommerce for publishers and watched the line between a media company and a store disappear. Today, at MTN Haus, I help brands move onto Shopify, which means part of what I sell is the foundation itself.
+Those jobs taught me that an operator controls far less than the dashboard suggests. Behind every store there is a founder who signed a personal guarantee and a team that packs the orders, and their families make plans around a conversion rate. They deserve an honest account of the ground they are standing on.
+It is incredibly important to account for all of the variables. When I look at a brand now, I want to know which single vendors sit underneath the store and what the plan is for the morning one of them fails. I want to know which lines in the forecast are really assumptions about peace, cheap capital, and an open internet.
+I write about these things because I would rather you hear them from me in a calm week than learn them from an error page on the biggest day of your year. I also write about them out of gratitude. The foundation is kept standing by people whose names we will never know: the engineer on call when that file doubled, the sailor in the Red Sea, the lineman, the miner. Paying attention is the least we owe them.
+The store is ours to build. The ground beneath it is borrowed.
+I do not know how the next bad morning will arrive. It could be a file, a tariff, a blockade, or a number that finally gets factored. I do know that the people closest to those problems are not the people our industry listens to, and I want 2PM to be a place where that changes.
+Research and Writing by Web Smith
+Disclosure: Web Smith is the Chief Revenue Officer of MTN Haus, a Shopify Platinum Partner.
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like this:
+Like
+Loading…

@@ -1,5 +1,41 @@
 [
  {
+  "date": "2026-12-09",
+  "url": "https://www.directtoconsumer.co/newsletter/ai-ugc-testing-holiday-creative-tiktok-live",
+  "title": "AI UGC Testing Results, Holiday Ad Creative & TikTok Live Strategy",
+  "headline": "AI UGC worked for 2 of 22 client accounts in one agency's four-month test",
+  "take": "Nick Theriot reports about $50K in client refunds, $80K in AI credits in one month and $30K in team costs, and is moving back to real creators. More ads do not mean more winners: raise the bar for what goes live.",
+  "quote": "it worked for two of 22 client accounts",
+  "source": "Nick Theriot",
+  "heat": 3,
+  "topic": "Creative",
+  "meta": true
+ },
+ {
+  "date": "2026-12-09",
+  "url": "https://www.directtoconsumer.co/newsletter/ai-ugc-testing-holiday-creative-tiktok-live",
+  "title": "AI UGC Testing Results, Holiday Ad Creative & TikTok Live Strategy",
+  "headline": "ChatGPT ads at a $3 billion annualized pace, but it is a Cyber Monday run rate",
+  "take": "OpenAI's CFO puts the ad business at a $3B pace with 100,000+ advertisers in 90 countries. The figure stretches Cyber Monday spend across a year, so it is not $3B collected.",
+  "quote": "reached a $3 billion annualized revenue pace",
+  "source": "OpenAI CFO Sarah Friar",
+  "heat": 2,
+  "topic": "AI shopping & search",
+  "meta": false
+ },
+ {
+  "date": "2026-12-09",
+  "url": "https://www.directtoconsumer.co/newsletter/ai-ugc-testing-holiday-creative-tiktok-live",
+  "title": "AI UGC Testing Results, Holiday Ad Creative & TikTok Live Strategy",
+  "headline": "Omdia: Meta, TikTok and YouTube to take 72% of video ad revenue by 2031",
+  "take": "Forecast of $545B a year by 2031: Meta 40%, TikTok with Douyin 24%, YouTube 8%. Video creative capacity is where budget is heading.",
+  "quote": "will collectively capture 72% of global video advertising revenue by 2031",
+  "source": "Omdia",
+  "heat": 1,
+  "topic": "Meta",
+  "meta": true
+ },
+ {
   "date": "2026-12-08",
   "url": "https://www.directtoconsumer.co/newsletter/meta-video-ad-analytics-chatgpt-visual-ads-bfcm-post-mortem",
   "title": "Meta Video Ad Analytics, ChatGPT Visual Ads & BFCM Post-Mortem",

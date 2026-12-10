@@ -1,4 +1,5 @@
 @@SRC:CTC
+2026-12-10|The Siloed P&L Is Costing You More Than You Think|https://commonthreadco.com/blogs/coachs-corner/siloed-pl-budget-decisions|coachs-corner
 2026-12-09|Shopify BFCM 2026: $18.1 Billion in Sales and 6.6x AI Channel Growth Tell Ecommerce Brands What to Do Next|https://commonthreadco.com/blogs/coachs-corner/shopify-bfcm-2026-18-1-billion-in-sales-and-6-6x-ai-channel-growth-tell-ecommerce-brands-what-to-do-next|coachs-corner
 2026-12-09|Google Exact and Phrase Match Keywords Are Now Eligible for AI Overviews: What Ecommerce Brands Must Act On Now|https://commonthreadco.com/blogs/coachs-corner/google-exact-and-phrase-match-keywords-are-now-eligible-for-ai-overviews-what-ecommerce-brands-must-act-on-now|coachs-corner
 2026-12-09|Shopify Flow Just Added AI Data Scoring to Your Automation Workflows. Here Is What Every Ecommerce Brand Must Do Now.|https://commonthreadco.com/blogs/coachs-corner/shopify-flow-just-added-ai-data-scoring-to-your-automation-workflows-here-is-what-every-ecommerce-brand-must-do-now|coachs-corner
@@ -13,4 +14,3 @@
 2026-12-08|You're Already Seeing the Halo Effect. You're Just Not Measuring It.|https://commonthreadco.com/blogs/coachs-corner/halo-effect-measurement|coachs-corner
 2026-12-07|53% of BFCM Shoppers Used AI, but Agents Placed 1 Order in 6,150. What Does This Mean for Your Ecommerce Brand?|https://commonthreadco.com/blogs/coachs-corner/53-of-bfcm-shoppers-used-ai-but-agents-placed-1-order-in-6-150-what-does-this-mean-for-your-ecommerce-brand|coachs-corner
 2026-12-07|Google Ads Is Pausing All Shopping Ads in Italy on December 16. Here Is What Every Ecommerce Brand Running European Campaigns Must Do Now.|https://commonthreadco.com/blogs/coachs-corner/google-ads-is-pausing-all-shopping-ads-in-italy-on-december-16-here-is-what-every-ecommerce-brand-running-european-campaigns-must-do-now|coachs-corner
-2026-12-07|IAB: 39% of Advertisers Are Losing Search Query Data to AI Platforms. What Should Every Ecommerce Brand Do Now?|https://commonthreadco.com/blogs/coachs-corner/iab-39-of-advertisers-are-losing-search-query-data-to-ai-platforms-what-should-every-ecommerce-brand-do-now|coachs-corner

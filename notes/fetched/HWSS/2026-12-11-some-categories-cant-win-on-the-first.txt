@@ -1,0 +1,73 @@
+Some Categories Can’t Win on the First Order
+https://newsletter.curtishowland.com/p/some-categories-cant-win-on-the-first
+2026-12-11
+Health & Wellness needs a 65% margin just to cover the ad. Automotive needs 31%.
+
+If you look across 53,000+ brands:
+Health & Wellness brands pay a $20.34 CPM and get a 1.55 ROAS.
+Automotive brands pay $11.66 and get 3.27.
+Those numbers are from
+Triple Whale’s 2026 ecommerce benchmarks
+, which break out 15 verticals for August 2025 to July 2026.
+Different categories have different baselines. In the top left, the first order pays for the ad. In the bottom right it usually doesn’t, and repeat purchases have to.
+Brought to you by Triple Whale
+These benchmarks are theirs. Most of our clients at Misfit run on Triple Whale, and we recommend it to any brand that doesn’t have a multi-touch attribution (MTA) tool yet. Shout out to them for supporting this piece of the Substack; thank you! (And also for sharing the data for the rest of it as well)
+If you’re looking for a way to better hone your understanding of how your Meta performance is working and therefore better optimize it, I could hands down recommend Triple Whale. I’ve used them for over half a decade across a dozen different brands.
+There’s no point in optimizing off of bad data. If you want to see how your own numbers compare,
+start here
+.
+All 15, Ranked
+Split the chart on the medians: a $14.11 CPM and a 2.31 ROAS.
+First order pays
+(top left: cheaper auction, higher ROAS): Automotive, Sports & Outdoors, Baby, Apparel
+In between:
+Travel, Home & Garden, Toys, Lifestyle, Electronics, Books & Music
+LTV has to pay
+(bottom right: pricier auction, lower ROAS): Food & Beverage, Pets, Beauty, Health & Wellness, Elearning
+The last column is the contribution margin an order needs just to cover its ad: 1 ÷ ROAS. Automotive needs 31%. Elearning needs 79%.
+The groups come from CPM and ROAS alone. Whether your own first order pays depends on your margin.
+Thanks for reading Curtis Howland on DTC Marketing! Subscribe for free to receive new posts and support my work.
+Same CPA, Smaller Basket
+Two things separate the groups: what the auction charges and how big the basket is.
+First order pays: $26.65 to $35.80 CPA, $75.33 to $116.34 AOV
+LTV has to pay: $28.19 to $37.85 CPA, $42.79 to $63.32 AOV
+The bottom right pays more for the impression. It also has the three best conversion rates of the 15: Food & Beverage (2.60%), Pets (2.39%) and Beauty (2.38%).
+So the CPA ranges mostly overlap. The AOV ranges don’t touch.
+And that kind of makes sense. The bottom right tends to be consumables, which we see as classic subscription products.
+Your Break-Even ROAS Is 1 ÷ Contribution Margin
+Everyone has to focus on margins, but your competition depends on the category you’re in.
+Contribution margin
+is what’s left of an order after discounts, returns, COGS, shipping, payment fees and fulfillment, before any ad spend. Measure it against the same revenue your ROAS counts.
+60% contribution margin: 1 ÷ 0.60 = 1.67 break-even ROAS
+45%: 1 ÷ 0.45 = 2.22
+30%: 1 ÷ 0.30 = 3.33
+That’s the last column of the table, flipped. Check your margin against your category’s number there. If you’re in between, that’s what decides which side you’re on.
+Above break-even you profit on the first order. Below it, LTV has to carry you to profitability (or someone’s money does).
+Same thing in CPA terms: break-even CPA = AOV × contribution margin. A $100 AOV at a 45% margin is a $45 break-even CPA.
+Treat the table as blended. It doesn’t split new customers from returning ones, and new customer ROAS usually runs lower. Run the math on new customer orders only, with your own numbers and the full cost stacked.
+This is exactly what we use Triple Whale for: new customer CPA and ROAS, not just blended numbers.
+The full build, with a free model, is in
+The First Customer P&L
+.
+Bottom Right: LTV Is as Important as Acquisition
+You need to really focus on your retention and repurchase here, and track your cash flow.
+Order one can’t set your target. Your
+allowable CAC
+is the most you can pay for a new customer, fully loaded, and still be profitable by the month you need payback.
+Project cumulative profit per customer before marketing, month by month.
+Pick a payback month you can justify. Month 3 is a good target. Month 6 if the product is sticky and the cash can carry it.
+The profit at that month is your allowable CAC.
+Different companies have different goals, so the payback month is your call.
+The example brand in The First Customer P&L:
+Reported CPA: $25
+Fully loaded (creative, creator licensing, agency fee, commissions, tools): $33.50
+Contribution margin on order one: $26.21
+Loss on order one: $33.50 - $26.21 = $7.29 per customer
+Allowable CAC at the payback month: $35
+That brand loses $7.29 on every first order and is still under its allowable CAC. It works because customers keep reordering. If they slow down, the $35 drops with them.
+Allowable CAC protects unit economics. Cash is a second limit, a minimum blended MER, and whichever is tighter is your constraint.
+Top Left: The First Order Has to Pay
+If you’re in the top left, don’t pretend you can lose money on acquisition and still retain enough customers to become profitable.
+Automotive needs a 31% margin to cover the ad. Sports & Outdoors needs 33%, Baby and Apparel 37%.
+Your break-even CPA is your allowable CAC. Manage to marginal CPA: more spend is more profit as long as the next customer still comes in under it.
+Curtis

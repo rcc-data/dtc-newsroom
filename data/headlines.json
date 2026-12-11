@@ -4,8 +4,8 @@
    "id": "2026-12-07",
    "start": "2026-12-07",
    "end": "2026-12-13",
-   "title": "December auctions keep getting dearer: Meta CPMs up again a week after Cyber Monday",
-   "dek": "Northbeam's Meta CPM hit an all-time high of $27.43 in BFCM week, and Triple Whale's 7 Dec snapshot has the median Meta CPM still rising, up in 11 of 12 industries to $19.75. 2PM maps Shopify's app security deadlines (script tags stop loading 1 Mar 2027). A Pilothouse apparel client nearly tripled Black Friday Meta spend with reported ROAS up 20%, and TikTok Shop says US sales over its 20-day BFCM event rose 84%. Last week's Cyber 5 results are in the archive below.",
+   "title": "Meta conversion rates bounce back as December auctions stay dear",
+   "dek": "Northbeam's average Meta CVR, down from 1.3% to 0.6% between January 2025 and June 2026, is back near its highs, and in Black Friday week Meta CPM rose 22.6% while CVR rose 18%. Meta CPM hit an all-time high of $27.43 in BFCM week and Triple Whale's 7 Dec snapshot has the median still rising. Curtis Howland shows how a $5.00 BFCM ROAS can be 28 cents of new-customer profit, and which categories can't win on the first order. TikTok Shop says US BFCM sales rose 84%, and is coming to Canada in 2027.",
    "items": [
     {
      "id": "nb-cpm-peak26",
@@ -450,6 +450,174 @@
       "value": "$3B",
       "label": "annualized pace of ChatGPT's ad business",
       "sub": "Annualizes Cyber Monday spend; 100,000+ advertisers"
+     }
+    },
+    {
+     "id": "nb-cvr-rebound-1210",
+     "date": "2026-12-10",
+     "pub": "Northbeam",
+     "impact": 3,
+     "topics": [
+      "Meta",
+      "Benchmarks"
+     ],
+     "lib": "nb-mb-cvr-20261210",
+     "label": "Data",
+     "headline": "Meta conversion rates are back near 2025 highs after a year-long slide",
+     "take": "Northbeam's average Meta CVR fell from 1.3% in January 2025 to 0.6% in June 2026, then reversed and nearly returned to its previous highs. CPC has sat on a low plateau since February, bottoming at $1.44 in the week of 15 Nov.",
+     "figs": [
+      "CVR 1.3% to 0.6%, now recovered",
+      "CPC low $1.44"
+     ],
+     "why": "Pricier auctions are being offset by better conversion. Judge December and Q1 on CPA and new-customer ROAS, not CPM, and plan 2027 for the January CPM climb.",
+     "url": "https://themediabuyer.northbeam.io/p/meta-conversion-rates-are-back-up",
+     "to": "#nb-meta",
+     "src": "The Media Buyer (Northbeam), 10 Dec 2026",
+     "stat": {
+      "value": "0.6%",
+      "label": "Meta CVR low in June 2026, now near 1.3% again",
+      "sub": "Northbeam accounts, weighted, outliers removed"
+     }
+    },
+    {
+     "id": "nb-mbi-1206",
+     "date": "2026-12-10",
+     "pub": "Northbeam",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "Google",
+      "BFCM",
+      "Benchmarks"
+     ],
+     "lib": "nb-mbi-20261206",
+     "label": "Weekly index",
+     "headline": "Black Friday week: Meta CPM up 22.6%, CVR up 18%, share to 55.4%",
+     "take": "Week of 29 Nov to 6 Dec against the week before: Meta CPM +22.64%, CPC +19.91%, CVR +18.19%, ROAS +10.98%, new-customer CAC +7.17%. Google did better on cost: CAC -21.36%, ROAS +24.21%.",
+     "figs": [
+      "Meta CPM +22.64%",
+      "Google CAC -21.36%",
+      "Meta share 55.36%"
+     ],
+     "why": "Google search and Shopping were the cheaper new customer over the peak. Check whether Google budget was capped during Cyber Week before setting the next sale's split.",
+     "url": "https://themediabuyer.northbeam.io/p/meta-conversion-rates-are-back-up",
+     "to": "#nb-channels",
+     "src": "Media Buyer Index, The Media Buyer, 10 Dec 2026",
+     "stat": {
+      "value": "+22.64%",
+      "label": "Meta CPM, Black Friday week vs the week before",
+      "sub": "CVR +18.19%, ROAS +10.98%; Google CAC -21.36%"
+     }
+    },
+    {
+     "id": "hw-poas-1210",
+     "date": "2026-12-10",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "BFCM",
+      "Measurement"
+     ],
+     "lib": "li-howland-20261210",
+     "label": "Operator take",
+     "headline": "A $5.00 BFCM ROAS can be 28 cents of new-customer profit",
+     "take": "In his worked example, past buyers make up $3.25 of a $5.00 Meta ROAS, leaving $1.75 new-customer ROAS; product and shipping at 50% off take $1.47 of that, leaving $0.28 new-customer POAS per ad dollar.",
+     "figs": [
+      "$5.00 ROAS",
+      "$1.75 NC ROAS",
+      "$0.28 NC POAS"
+     ],
+     "why": "Pull new-customer ROAS next to ROAS for 27 to 30 Nov, ad by ad, before calling the sale a win.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536799431359365120/",
+     "to": "#howland",
+     "src": "Curtis Howland on LinkedIn, 10 Dec 2026 (Triple Whale partner post)",
+     "stat": {
+      "value": "$0.28",
+      "label": "new-customer profit per ad dollar behind a $5.00 ROAS",
+      "sub": "His worked example: 50% off, past buyers stripped out"
+     }
+    },
+    {
+     "id": "hw-ss-first-order",
+     "date": "2026-12-11",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "Benchmarks"
+     ],
+     "lib": "howland-ss-some-categories-cant-win-on-the-first",
+     "label": "Newsletter",
+     "headline": "Some categories need 65% margin just to cover the ad; others 31%",
+     "take": "Reading Triple Whale's 15-vertical benchmarks, Health & Wellness pays a $20.34 CPM for 1.55 ROAS and Automotive $11.66 for 3.27. Split on the medians ($14.11 CPM, 2.31 ROAS), CPAs overlap but AOVs don't: low-basket consumables need LTV to pay back.",
+     "figs": [
+      "H&W 1.55 ROAS",
+      "Automotive 3.27 ROAS",
+      "break-even ROAS = 1 / margin"
+     ],
+     "why": "Set your target from 1 divided by contribution margin. If your category sits below it, manage to an allowable CAC at a payback month, not to first-order ROAS.",
+     "url": "https://newsletter.curtishowland.com/p/some-categories-cant-win-on-the-first",
+     "to": "#hw-news",
+     "src": "Curtis Howland newsletter, 11 Dec 2026 (sponsored by Triple Whale)",
+     "stat": {
+      "value": "65%",
+      "label": "margin Health & Wellness needs just to cover the ad",
+      "sub": "Automotive 31%; break-even ROAS = 1 / margin"
+     }
+    },
+    {
+     "id": "haus-gauntlet-1211",
+     "date": "2026-12-11",
+     "pub": "Haus",
+     "impact": 1,
+     "topics": [
+      "Measurement"
+     ],
+     "lib": "haus-gauntlet-open-source",
+     "label": "Research",
+     "headline": "Haus says its geo estimator beats Meta GeoLift and Google's tools by 22 to 26%",
+     "take": "Placebo tests on 771 KPIs from 96 real experiments: Haus's average error was 4.79 points of lift against 6.15 to 6.51 for Meta GeoLift, Google Meridian GeoX and CausalImpact, and it had the lower error on 85 to 94% of KPIs.",
+     "figs": [
+      "771 KPIs, 96 tests",
+      "4.79 vs 6.15-6.51 pts",
+      "lower on 85-94% of KPIs"
+     ],
+     "why": "A vendor grading its own product, but the placebo method is worth copying: run a fake test on pre-period data before trusting any geo-lift read, open source or paid.",
+     "url": "https://www.haus.io/blog/we-wish-open-source-was-good-enough",
+     "to": "#haus",
+     "src": "Haus blog, 11 Dec 2026",
+     "stat": {
+      "value": "4.79",
+      "label": "Haus average error, points of lift (open source 6.15 to 6.51)",
+      "sub": "Placebo tests, 771 KPIs from 96 experiments"
+     }
+    },
+    {
+     "id": "dtcnl-tts-canada-1210",
+     "date": "2026-12-10",
+     "pub": "Direct to Consumer",
+     "impact": 1,
+     "topics": [
+      "Creative"
+     ],
+     "lib": "dtcnl-20261210",
+     "label": "Platform news",
+     "headline": "TikTok Shop is coming to Canada in the first half of 2027",
+     "take": "Shoppable videos, LIVE shopping and a creator affiliate program; TikTok says more than 16 million people in Canada use the app. No date, fees or eligibility rules yet. Same issue: a UK brand halved December ad spend and held sales, but new customers fell to 133 from 326.",
+     "figs": [
+      "H1 2027",
+      "16M+ Canadian users",
+      "NC 326 to 133"
+     ],
+     "why": "Canadian sellers have a few months to line up creators and a LIVE plan. In any December spend cut, track new customers, not just revenue and profit.",
+     "url": "https://www.directtoconsumer.co/newsletter/tiktok-shop-canada-holiday-return-policies-netrition-email-strategy",
+     "to": "#dtcnl",
+     "src": "Direct to Consumer newsletter, 10 Dec 2026",
+     "stat": {
+      "value": "H1 2027",
+      "label": "TikTok Shop launch window in Canada",
+      "sub": "TikTok says 16M+ people in Canada use the app"
      }
     }
    ]

@@ -1,9 +1,19 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-11,Haus,We Wish Open Source Was Good Enough for Geo Experiments,https://www.haus.io/blog/we-wish-open-source-was-good-enough,Blog,AI;Measurement
+2026-12-11,Curtis Howland,Some Categories Can’t Win on the First Order,https://newsletter.curtishowland.com/p/some-categories-cant-win-on-the-first,Newsletter,
+2026-12-10,Northbeam,Meta conversion rates are back up,https://themediabuyer.northbeam.io/p/meta-conversion-rates-are-back-up,Newsletter,Meta
 2026-12-10,Modern Retail,The rise of AI scam marketing,https://www.modernretail.co/technology/the-rise-of-ai-scam-marketing/,News,AI
 2026-12-10,Modern Retail,"Poshmark, ThredUp, Fashionphile ramp up holiday promotions as shoppers turn to resale",https://www.modernretail.co/marketing/poshmark-thredup-fashionphile-promotions-holiday-shoppers-resale/,News,BFCM / Q4
+2026-12-10,Modern Retail,Costco’s slowing membership growth puts a damper on earnings,https://www.modernretail.co/operations/costcos-slowing-membership-growth-puts-a-damper-on-earnings/,News,Earnings
 2026-12-10,Modern Retail,Best Buy wants to lure you in with experiences,https://www.modernretail.co/operations/best-buy-wants-to-lure-you-in-with-experiences/,News,
+2026-12-10,Direct to Consumer,"TikTok Shop Canada Expansion, Holiday Return Policies & Ecommerce Email Strategy",https://www.directtoconsumer.co/newsletter/tiktok-shop-canada-holiday-return-policies-netrition-email-strategy,Newsletter,TikTok;BFCM / Q4
+2026-12-10,Curtis Howland,Howland: a $5.00 Meta ROAS BFCM weekend can be 28 cents of new-customer profit,https://www.linkedin.com/feed/update/urn:li:activity:7536799431359365120/,LinkedIn,Meta;BFCM / Q4;Benchmarks
 2026-12-10,CTC,The Siloed P&L Is Costing You More Than You Think,https://commonthreadco.com/blogs/coachs-corner/siloed-pl-budget-decisions,Blog,
+2026-12-10,CTC,Google's Year in Search 2026 Reveals a 5-Year Query Growth High. What Should Every Ecommerce Brand Do Now?,https://commonthreadco.com/blogs/coachs-corner/googles-year-in-search-2026-reveals-a-5-year-query-growth-high-what-should-every-ecommerce-brand-do-now,Blog,Google
+2026-12-10,CTC,Google's November Core Update Hit Scaled and Commodity Content Hardest. What Should Every Ecommerce Brand Do Now?,https://commonthreadco.com/blogs/coachs-corner/googles-november-core-update-hit-scaled-and-commodity-content-hardest-what-should-every-ecommerce-brand-do-now,Blog,Google
+2026-12-10,CTC,Google Just Updated Gemini in Chrome to Auto-Apply Skills in Your Browser. Here Is What Every Ecommerce Brand Must Do Now.,https://commonthreadco.com/blogs/coachs-corner/google-just-updated-gemini-in-chrome-to-auto-apply-skills-in-your-browser-here-is-what-every-ecommerce-brand-must-do-now,Blog,Google;AI
+2026-12-10,CTC,Cloudflare Is Sharing Your Store's Page Data with AI Search Services by Default on January 15. Here Is What Every Ecommerce Brand Must Do Now.,https://commonthreadco.com/blogs/coachs-corner/cloudflare-is-sharing-your-stores-page-data-with-ai-search-services-by-default-on-january-15-here-is-what-every-ecommerce-brand-must-do-now,Blog,AI;Retail
 2026-12-09,Modern Retail,Grand Theft Auto VI’s in-game fashion is sparking real-life influence,https://www.modernretail.co/retailers/grand-theft-auto-vis-in-game-fashion-is-sparking-real-life-influence/,News,Retail
 2026-12-09,Haus,Meet the Top Marketers of 2026,https://www.haus.io/blog/top-marketers-winners,Product,
 2026-12-09,Direct to Consumer,"AI UGC Testing Results, Holiday Ad Creative & TikTok Live Strategy",https://www.directtoconsumer.co/newsletter/ai-ugc-testing-holiday-creative-tiktok-live,Newsletter,TikTok;AI;Creative;BFCM / Q4;Earnings

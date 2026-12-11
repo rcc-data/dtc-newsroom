@@ -1,0 +1,89 @@
+Meta conversion rates are back up
+https://themediabuyer.northbeam.io/p/meta-conversion-rates-are-back-up
+2026-12-10
+
+Home
+Posts
+Meta conversion rates are back up
+Meta conversion rates are back up
+And it's not just Black Friday. What's going on?
+Dec 10, 2026
+Bryan Bumgardner
+This week, in data
+This week’s charts are comparing the week of Black Friday to the week prior, so of course they look a little crazy.
+Also congrats, you survived Black Friday. I hope you’re reading this from a beach somewhere.
+This week, I would like to turn your attention to Meta Ads performance.
+As the seasons change, we approach another cycle of Meta’s annual performance trends. But this time, there’s a catch.
+Observe these two charts, showing average CPM, cost per click, and conversion rate across all Northbeam accounts over the last two years.
+Both of these charts are updated with recent data. There’s a lot, so let’s break it down.
+The CPM cycle
+I have published nearly 200 of these newsletters over the last four years. Over that time I have watched the following cycle in Meta Ads CPMs:
+January: CPMs creep up slowly until about June.
+They stay flat through June, until they climb slightly in September.
+CPMs then spike over Black Friday.
+They regress to a mean in December, before rising again in January.
+The cycle is the same every year, and this year is no different. The first chart clearly demonstrates this pattern repeating again in 2026.
+It’s important to plan for decreasing efficiency when you’re planning 2027. How much less efficient is a unique, personal measure — it’s tough to predict a benchmark, as every business is different.
+But if you are ignoring these rising ad costs, you’re gonna have a bad time. Plan around it. Make up for it with new creative volume, exciting new tests, or some kind of other pattern-breaking plan that can help you weather more expensive ads.
+Sliding Meta CVRS
+We’ve talked at length in this newsletter about the decrease in Meta conversion rates we’ve seen over the last 12 months.
+Good news: it’s come to an end, somewhat abruptly. For more than a year, average conversion rates on Meta Ads were dropping from a high of 1.3% in January 2025 to a low of .6% in June 2026.
+The data you see here is normalized for outliers and weighted to prevent large spenders from influencing the dataset. This downward trend is real and it was very annoying for more than a year.
+But now, it’s completely reversed, and conversion rates on Meta Ads have dramatically improved, nearly returning to their previous highs. So what happened?
+Since we cannot see inside Meta’s ad algorithm, we can only hypothesize:
+Meta changed their ad algorithm over this 12-month period, which decreased the effectiveness of their ad delivery in the short term.
+For example:
+the launch of the GEM model.
+If you haven’t heard about GEM, it’s ok. I know performance marketers don’t read. GEM is “
+"the industry's largest recommendation system (RecSys) foundation model," and it "established Meta's first LLM-inspired paradigm for ads recommendation."
+Basically, in mid-2026 Meta launched a model that creates a unified ad algorithm based on a users behavior across all of Meta’s apps, instead of looking at your behavior on those apps separately. They claim it boosted converison rates by 15.7% on Facebook alone.
+These changes, along with Lattice, Adaptive Ranking, and the Generative Recommender, probably threw Meta’s ad performance into a tailspin in the short term — but suddenly, everything started to click in June. To my next point:
+Marketers were caught off guard by these algorithmic changes.
+Even if you’re a marketer who DOES read, these dense blog posts about GEM don’t really tell us how we’re supposed to run our marketing differently under this paradigm.
+There are finally some decent interpretations of what’s going on.
+Brayden Cruz has the best one on Andromeda.
+A huge swath of Meta ads users, unprepared for these changes, just saw conversion performance tank for a year until their ad experiments caught up. And why wouldn’t they? The major lever is ad creative. Most teams spend most of their time struggling to generate that.
+And for my final interpretation…
+There was an epic vibe shift this summer which revitalized American commerce.
+Consumer sentiment bottomed out in May,
+but has started to improve slowly. It’s still terrible, relatively, but it’s on the way up. This supports the “vibes are improving” angle.
+Knicks won the Championship. The world lived vicariously through New York City, and emotional contagion is real.
+The World Cup turned us all into soccer fans.
+More than 62 million people watched the 2026 World Cup Final,
+which was an absolute stunner of a match.
+Gas prices relaxed just in time for America’s 250th birthday. All these amazing summer parties helped consumers shake off the stress of the spring.
+There’s a lot more, of course. But this improved vibe, alongside Meta’s algorithmic improvements, likely carried conversion rates to their current levels. Consumer Sentiment in December is at a ten month high. Will we be able to keep riding this wave into 2027?
+👁️
+👄
+👁️
+How well are your AI-generated ad creatives performing?
+Take my extremely scientific survey.
+🔎
+Google says it's reinventing search ads for the AI era.
+Brace yourselves.
+📺 YouTube might let The Trade Desk buy ads directly, skipping DV360.
+Mostly YouTube TV, for now.
+Next week, I’ll be at Operators 2027, discussing the tricks, trends and trivia you need to know going into the new year!
+We have tons of free gifts. Click the link below to register:"
+Operators 2027 Planning
+Join us Dec 15th from 1–4pm EST for the only online event by operators, for operators. Over 25 of the biggest names and brands, guiding you into 2027.
+www.9operators.com/2027
+Love this newsletter? Please forward it to your friends, coworkers, or Nicky Hilton Rothschild.
+Subscribe here to get this data in your inbox every week.
+Reply
+Newest first
+Login
+or
+Subscribe
+to participate
+Recommended for you
+View all
+caret-right
+Quick Links
+Subscribe
+Archive
+Subscription
+Reset Password
+Update Password
+Search
+Socials

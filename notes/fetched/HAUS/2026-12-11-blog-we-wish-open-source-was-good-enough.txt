@@ -1,0 +1,84 @@
+We Wish Open Source Was Good Enough for Geo Experiments
+https://www.haus.io/blog/we-wish-open-source-was-good-enough
+2026-12-11
+
+The Incrementality Blog
+Research Reports
+Haus Platform
+Education
+Inside Haus
+Industry News
+Show search box
+We Wish Open Source Was Good Enough for Geo Experiments
+We benchmarked Meta’s GeoLift and Google’s Meridian GeoX and CausalImpact against Haus across 771 KPIs from 96 real experiments.
+Joe Wyer
+Chief Scientist
+,
+Haus
+Dec 11, 2026
+The short version
+Haus’ production estimator had
+22–26%
+lower average error than Meta GeoLift, Google Meridian GeoX and Google CausalImpact
+Haus had the lower error on
+85–94%
+of KPIs against each open-source engine
+On the noisiest quarter of KPIs, Haus’ error was
+2–3.5 points
+lower than open source, vs. about 1.5 points overall
+Haus’ lower error means a narrower range around lift, so tests can run shorter with smaller holdouts and still give a read you can act on
+Meta and Google have published capable tools for analyzing geo experiments that your agents can just pick up and run with: Meta’s
+GeoLift
+and Google’s
+Meridian GeoX
+and
+CausalImpact
+. If they read an experiment as precisely as anything we could build, my team would use them and spend our time on other problems.
+Unfortunately, on the kind of data our customers run experiments on, they are well behind. We tested them against Haus’ production estimator on 771 KPIs from 96 real experiments. Our average error was 22–26% lower, and we had the lower error on 85–94% of those KPIs. Here’s how we measured it and what it means for a test and learn program.
+There are no benchmarks for causal marketing models
+When an AI lab says its new model is better, it can point to shared benchmarks. Causal models in marketing have no equivalent. That’s a problem because there are so many modeling choices that can substantially change the results. Swap the model, or keep the model and change its settings, and the same experiment will report a different lift and point your budget in a different direction. Without an objective benchmark, the choice across models and their configurations is driven by debate. People bring good intuition and theoretical arguments to those debates, but making modeling decisions at scale requires clear, objective criteria.
+You need to know the answers for a benchmark
+Causal models are hard to grade because you don’t have an answer key to compare the model estimates to. Nobody knows the true lift for a real experiment. But we do know the answer when nothing was actually changed: zero.
+So, we take the data from a real experiment in the weeks before it launched, when no campaign was running. We randomly label some regions as “treated” and ask the estimator for the lift. The right answer is zero because this is before any changes were actually made, so whatever it reports must be error. We repeat that hundreds of times with different random groups, and we learn how far off the estimator tends to be on that particular KPI.
+We call the root mean squared error of these placebo tests from zero lift the Model Reliability Index (MRI):
+MRI = √ [ average of (estimated lift − true lift)² ]
+MRI is in percentage points of lift, and lower is better.
+Squared error splits into two parts:
+MRI² = bias² + variance
+Bias is error that consistently leans in one direction; variance is just scatter around the truth. We check bias on its own, and we don’t ship estimators that lean either direction away from zero. MRI is also how we govern our own work. A change to our production model ships only if it lowers MRI, or adds a new capability without raising it.
+What a better MRI means for you
+Lower error gives you a tighter range around the lift on the exact same experiment, so real lift that used to get lost in the noise becomes clear enough to act on. This means you will accumulate confidence in your learnings more quickly, get more precision for calibrating your attribution and MMM models, and run less expensive tests because you can run them faster and with smaller holdouts.
+And if you're using an AI agent to analyze experiments or act on the results, estimator error matters even more. An agent won't catch a noisy lift estimate on its own; it just takes whatever the model hands it and runs with it.
+Real advertiser data is the best test
+To build a representative set of real data for our benchmark, we drew 100 completed customer experiments at random from our database. After some qualification checks, we were left with 771 KPIs from 96 experiments. We then put different estimators through this battery of placebo tests to compare them. We call it
+The Gauntlet
+. The charts below compare five of them: our production estimator, the engines behind Meta GeoLift, Google Meridian GeoX, and Google CausalImpact, and textbook difference-in-differences (a simple baseline).
+Our production estimator’s average MRI was 4.79 points. The open-source engines scored between 6.15 and 6.51. All three cut the difference-in-differences error by more than half, so they’re helpful tools, but the gap between them and Haus’ production estimator is still 22–26%. When a typical paid-media test is trying to detect a few percentage points of lift, 1.5 points of error is often the difference between a clear decision and an inconclusive test.
+A great average performance could come from a few large wins, so we also compare one KPI at a time. Our estimator had the lower error on 94.2% of KPIs against Meta GeoLift, 86.4% against Google CausalImpact, and 84.6% against Google Meridian GeoX.
+On the median KPI, our estimator missed by 3.29 points. The open-source engines missed by 3.70 to 4.93. Our errors are also more tightly grouped. The middle half of KPIs falls in a narrower range, and the 90th percentile is lower. This means we consistently perform well across many brands' KPIs, not just some select winners.
+Much more to come
+Accuracy isn’t an academic detail. As teams test faster and start handing budget decisions to AI agents, noisy measurement doesn’t average out; it compounds into worse calls (as our team showed in
+our simulation of noisy incrementality tests
+).
+That’s why we’re not stopping at geo experiments. We’ve built benchmark criteria for
+Causal MMM
+,
+Causal Attribution
+,
+Time Tests
+, Incrementality Index (our foundational incrementality model), and
+Architect
+(our media buying agent). And we already have stronger models in development that are beating our current production numbers on The Gauntlet.
+Subscribe to our newsletter
+Article tags
+Science
+GeoLift
+Meta
+Google
+Article authors
+Joe Wyer
+•
+Chief Scientist
+,
+Haus
+Joe Wyer is the Chief Scientist at Haus. Prior to Haus, he was a Senior Economist at Amazon, where he launched the Decision Science team, whose mandate was to build frameworks for scalable, consistent, high-quality decision-making. He holds a PhD in Economics from the University of Oregon.

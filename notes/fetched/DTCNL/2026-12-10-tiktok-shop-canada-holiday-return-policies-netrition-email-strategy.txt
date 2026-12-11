@@ -1,0 +1,102 @@
+TikTok Shop Canada Expansion, Holiday Return Policies & Ecommerce Email Strategy
+https://www.directtoconsumer.co/newsletter/tiktok-shop-canada-holiday-return-policies-netrition-email-strategy
+2026-12-10
+
+Good morning.
+Allow. Allow. Allow. ✅
+Here's what's in the stack today:
+🍁 What TikTok Shop's Canada news means for your 2027 plans
+💰 The return policy changes that help gift shoppers say yes
+🥣 How one food retailer gives every kind of shopper a way in
+And more!
+Grab a snack and let's get into it. 👇
+---
+🎙️ What 44 founders told us after the mics went off
+All year on the DTC Podcast, we asked the founders behind 44 brands what was
+really
+driving growth. After we stopped recording, we asked them one more thing: where they're putting their money in 2027.
+It's all going into one report, including:
+The story behind O Positiv's
+$70K-a-day TikTok Shop
+How Bobbie owned
+91% of its category conversation
+with just
+4% market share
+Why Flex told Target no
+twice
+and still landed in
+30,000 stores
+You'll also get their 2027 plans,
+in their own words
+. If you're still building next year's plan, it's worth seeing where they're betting before you lock yours in.
+The report isn't out yet, but the waitlist is open. Join now and it lands in your inbox the moment it goes live.
+See what they're betting on
+---
+🍁 TikTok Shop is coming to Canada in the first half of 2027
+TikTok announced on Dec 9 that TikTok Shop is coming to Canada in the first half of 2027
+, with shoppable videos, LIVE shopping, and an affiliate program for Canadian creators. TikTok says more than 16 million people in Canada use the app. There's no exact date, seller fees, or eligibility rules yet.
+Canadian brands have a few months to line up creators and a LIVE plan before the channel opens.
+🇬🇧 A UK brand halved its December ad spend and held sales flat
+@OffGridEcom
+, a UK founder who shares his real numbers, is eight days into a two-week test: £13,461 in sales against £13,488 for the same days last year (which included Cyber Monday), on £3,883 of ads against £7,921. Profit is £5,401 against "roughly nothing," but new customers fell to 133 from 326.
+For any December test, track profit and new customers against last year, along with revenue.
+🔎 Shopify Analytics can now count sessions that ad blockers hide
+As of Dec 8, Shopify Analytics can count sessions that browser tracking misses
+, like when an ad blocker stops it. Default reports stay the same, but marketing reports by referring channel or UTM campaign now include those sessions, so they can show lower conversion rates.
+Seeing a dip there? Check the new "Session browser activity" filter before you blame traffic quality.
+💬 ChatGPT ads get a “Start chat” button, but brands won't see the chats
+OpenAI is rolling out a "Start chat" button for ChatGPT ads
+that lets shoppers talk to a brand's AI agent right from the ad. It only runs on Conversion optimization campaigns, with no separate charge for chats, and advertisers see patterns across conversations instead of the chats themselves.
+If you're testing ChatGPT ads, make sure your sizing, shipping, and returns answers are agent-ready.
+🏷️ Google Merchant Center adds one view for pricing clicks
+Google launched a Unified Pricing View in Merchant Center
+, a scorecard under Pricing in the Analytics tab that shows clicks from sale prices, promotions, price changes, and automated discounts in one place. It counts clicks, not revenue or conversions.
+We'd check it before the last shipping days to see which holiday promos are pulling Shopping clicks.
+---
+💰 Your return policy is a holiday marketing tool
+For a lot of brands, the return policy is a footer link customers only open once something's gone wrong. In December, it's one of the best answers you have to "what if they don't love it?"
+Pilothouse
+treats return policy messaging as part of its approach to purchase objections. In retargeting ads and on landing pages, the team answers the questions that can hold shoppers back, including what happens if a gift isn't right.
+Q4 is when those objections matter most, so it helps to treat returns as part of how you sell. In some cases, that means rolling out a temporary, more generous policy for gifting season to win more new customers while acquisition is at its peak.
+Three ways to put holiday shoppers at ease:
+1️⃣ Think like a gift buyer
+Holiday shoppers are buying for other people, guessing at sizes and tastes, and often shopping weeks before the gift gets opened. Returns come with the territory.
+That's why plenty of brands stretch their window from 30 days to 60 over the holidays, so gifts can come back after the season. That's the peace of mind you're selling.
+Last holiday season, a Happy Returns and NRF survey found
+retailers expected
+about 17%
+of holiday sales to be returned
+. You can't wish that number away, but you can decide whether those returns end the relationship or keep it going.
+2️⃣ Build a policy for gifting season, then make it easy to find
+Shoppers check the policy before they buy, especially around the holidays. According to Loop's survey data,
+58%
+of consumers have walked away from a brand because of its return policy
+.
+That's more than half
+. 😬
+Here's what that can look like:
+Extend the return window.
+A gift bought in November might not be opened until late December, so 30 days often isn't enough.
+Weigh free returns or exchanges.
+Check whether the potential conversion benefit covers shipping, processing, and inventory costs. Free exchanges may be a more workable option for some brands.
+Steer customers toward exchanges.
+An exchange keeps the revenue. A refund doesn't. Make exchanges easy for shoppers who want another size, color, or product, and keep the refund option clear.
+Be transparent.
+Put your return policy information on every touchpoint, including the ads, landing page, FAQ, PDPs, cart, and checkout. Make the return deadline, fees, exclusions, and refund options easy to find, so the answer is waiting when shoppers go looking for it.
+3️⃣ Test the message before you commit
+A generous policy only helps if shoppers know about it. Pilothouse recommends testing return messaging in your ad copy (for example, "Free holiday returns through January"), on product detail pages, and in your checkout and cart messaging.
+Track return rates, exchange rates, conversion, and contribution margin after return costs, then assess the full result once the return window closes. If there isn't time for a controlled test, review your support questions about returns, your return reasons, and your past holiday costs. Use what you find to clarify your policy and pick what to test next.
+Returns are coming whatever your policy says. Before the last shipping days, make sure yours is winning new customers and saving sales through exchanges, not getting in the way.
+---
+🥣 How Netrition makes a huge catalog easier to shop
+Before shoppers worry about returns, they have to find the right thing, and the bigger your catalog, the harder that gets. Online food retailer
+Netrition
+tackles that by giving shoppers several ways into its assortment, starting inside the inbox.
+Pilothouse broke down emails that combine new products, recommendations, individual food categories, dietary goals, and educational content within the same campaign. Each section lines up with a different way someone might shop.
+One customer might want to see what's new. Another might be looking specifically for bars, breakfast foods, or chocolate. Someone else arrives thinking about a dietary requirement such as sugar-free, gluten-free, or dairy-free.
+We're big fans of how Netrition builds a path for each of them. It also organizes products around occasions and needs: one email moves from quick snacks and energy bars into meal replacements, which gives someone who came looking for a snack another relevant category to explore.
+Education gets its own lane, too. An email about superfoods includes product recommendations and new arrivals before pointing readers to a guide where they can learn more. Even when a shopper isn't ready to buy from the first product grids, useful content gives them another reason to visit the site and keep browsing.
+💡 Your move:
+If you have a big catalog,
+list all the different ways customers might describe what they're looking for
+. Product type is only one option. Think use cases, dietary needs, occasion, goal, what's new, and what similar customers already love, then build those paths into your emails.

@@ -619,6 +619,32 @@
       "label": "TikTok Shop launch window in Canada",
       "sub": "TikTok says 16M+ people in Canada use the app"
      }
+    },
+    {
+     "id": "hw-li-auto-rules",
+     "date": "2026-12-11",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Meta"
+     ],
+     "lib": "li-howland-20261211",
+     "label": "LinkedIn",
+     "headline": "Meta budget rules can lift weekend ROAS and still cut the week's",
+     "take": "A rule that cuts budget when ROAS dips can improve weekend ROAS, but the big adjustment can send ad sets back into Learning, so Monday drops and weekly ROAS ends lower. He removes most automated rules when taking over an account.",
+     "figs": [
+      "2 adjustments a day on top spenders",
+      "1 a day on other ads"
+     ],
+     "why": "Before trusting a budget rule, compare Monday ROAS and CPA with Mondays before it, check for ad sets back in Learning, and judge it on full-week ROAS.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537161786169421824/",
+     "to": "#hw-posts",
+     "src": "Curtis Howland, LinkedIn, 11 Dec 2026",
+     "stat": {
+      "value": "2",
+      "label": "budget adjustments a day on top-spending ads",
+      "sub": "1 a day on other ads; small manual changes over big automatic swings"
+     }
     }
    ]
   },

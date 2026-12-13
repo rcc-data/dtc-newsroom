@@ -1,5 +1,7 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-12,CTC,Google AI Search Traffic Is Now in Google Analytics: What Ecommerce Brands Must Do Right Now,https://commonthreadco.com/blogs/coachs-corner/google-ai-search-traffic-is-now-in-google-analytics-what-ecommerce-brands-must-do-right-now,Blog,Google;AI
+2026-12-12,2PM,Memo: Age of Autonomy,https://2pml.com/2026/12/12/autonomy/,Memo,
 2026-12-11,Haus,We Wish Open Source Was Good Enough for Geo Experiments,https://www.haus.io/blog/we-wish-open-source-was-good-enough,Blog,AI;Measurement
 2026-12-11,Foxwell,"How to Build a Trybe Creator Program That Works: Tiers, Briefs and Payouts",https://www.foxwelldigital.com/blog/how-to-build-a-trybe-creator-program-that-works-tiers-briefs-and-payouts,Blog,
 2026-12-11,Curtis Howland,Some Categories Can’t Win on the First Order,https://newsletter.curtishowland.com/p/some-categories-cant-win-on-the-first,Newsletter,

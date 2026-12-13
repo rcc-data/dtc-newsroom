@@ -1,0 +1,97 @@
+Memo: Age of Autonomy
+https://2pml.com/2026/12/12/autonomy/
+2026-12-12
+
+The best agencies are no longer the ones who can build what they are told. They are the ones who know what to build.
+One of the best brand founders in the space sent me this, and I answered in the only way that seemed adequate.
+He was writing about a particular kind of person. Most of what gets said about these tools concerns engineers working faster and companies needing fewer of them. He passed over all of it to describe the operator who has known for years what ought to exist and has always had to ask someone else to make it.
+I took my first enterprise eCommerce job in 2010, and most of the people who read 2PM have been at this as long or longer. What an operator carries after that much time does not fit on a résumé. It is the memory of the replatform that swallowed a fourth quarter, the subscription program that lost customers faster than it found them, and the product page that tested beautifully and sold nothing. A win tells an operator what worked once and a loss tells them what breaks, which is why a veteran can look over a roadmap and see which half of it should never be built.
+Until very recently, all of that knowledge waited on someone else’s calendar, someone else’s budget, and someone else’s understanding of why it mattered.
+We live in the age of autonomy.
+The hole in the roof: Cathedral of Florence
+The future tends to resemble the past; this one has happened before. For decades, the cathedral of Florence stood with a hole in its roof. The city had raised walls for a dome wider than anyone alive knew how to build. And in 1418, its overseers offered 200 gold florins to whoever could tell them how to close it. The man who came forward was a goldsmith and clockmaker named Filippo Brunelleschi. Seventeen years earlier, he had lost the commission for the Baptistery doors to Lorenzo Ghiberti, and he had spent the years since in Rome measuring what the ancients had built and figuring out how they had done it.
+Brunelleschi told the overseers he could build the dome but declined to tell them how. They argued, and he was
+twice thrown out of the assembly
+.
+Vasari adds a story that may be only a story: Brunelleschi proposes that the job go to whoever can stand an egg on its end, lets his rivals fail, and then cracks the base of his own against the table, remarking that they could have built the dome too if he had shown them his plan.
+He was given the work in 1420, with Ghiberti appointed beside him as a check.
+The machines he needed did not exist, so he made them.
+He began with a three-speed hoist that a single yoke of oxen could drive up or down without being turned around. Sixteen years later, the cathedral was consecrated. Along the way, the men who paid the two superintendents drew their own conclusion, raising Brunelleschi to 100 florins a year and leaving Ghiberti at 36.
+Everything in the founder’s text is in that story: the long study, the public loss, the certainty that came afterward, the committee that wanted the certainty explained, and the tools that were not there until he built them. Today is no different.
+The explanation tax
+Brunelleschi’s overseers are still with us. For twenty years, the scarce thing in eCommerce has been translation, because an operator knew what the business needed and before any of it could exist it had to pass through a brief, a discovery phase, a statement of work, a ticket, and at last a developer who had never carried inventory or sat through a board meeting after a bad quarter. Each handoff took a little of the original intent with it, so what shipped was the version that could be explained, which was rarely the version that was understood.
+I call this the explanation tax, and I have paid it from both sides of the table, first as the operator asking and now from inside an agency being asked. It was never only an engineering problem. The same operator had to explain the idea to a CFO, who then wanted a forecast for something that had never been tried, to a board that wanted comparables, and to an agency that wanted the requirements frozen before the first invoice. Most of what a twenty-year operator knows cannot be written into a requirements document, and so the best of them learned to ask for less than they knew, because the full version would not survive the room.
+The hoist
+Shopify named last December’s product release the
+Renaissance Edition
+and compared the moment to Florence. The comparison holds up better than most product marketing does because what shipped was a hoist. A merchant can now describe a custom tool for the store’s admin to Sidekick and be handed the tool. In April, a DTC co-founder named Benjamin Huang
+wrote about
+the showroom ordering system he had wanted for years and could never justify hiring a developer to scope. He built it himself in a few days with Claude Code, and his sales staff now enter orders on tablets that feed straight into Shopify where they used to fill out forms by hand.
+The hoist did not design the dome, and none of this makes the platform optional. Shopify’s field CTO, Eduardo Frias,
+has made the case
+that a team with these tools can stand up something that looks like a storefront in a few days and still be a long way from a business that handles payments, fraud, and tax and stays online while it does. He is right; it does not change what happened: the tools removed the wait between knowing and seeing. An operator can put a working version of the idea in front of the people who used to need it explained, and a working version ends the argument that a slide deck only starts.
+That is why the pushback has gone quiet; and it is also why the tools reward some people far more than others. Two weeks ago, in
+The Harder Dollar
+, I wrote that a person is still the last mile of every sale. A person is also the first mile of everything worth building. Give the hoist to someone with twenty years of losses behind them and you get the tool the business has needed for a decade. Give it to someone without them and you get what Huang calls “faster nonsense.”
+The masons
+For fifteen years, the agency was the mason on the site. A client described what it wanted, the agency turned the description into a scope and a team, and the building went up more or less as drawn. Good agencies did this well and were paid well for it. But a client who can now do the describing and much of the building has less need of a firm whose whole offer is to build what it is told.
+This is uncomfortable to write from inside an agency. But it is also the most useful thing I can tell a brand about hiring one. In 2019, I argued that
+the DTC playbook is a trap
+because the brands that last write their own, and the same is true of the firms that serve them. An operator used to ask whether an agency could build it. Every agency can build it now, so the question worth asking is whether the agency would have known to build it without being told.
+Three kinds of agencies
+Ask what a client is really paying for, and the agencies around Shopify sort into three kinds.
+Kind of agency
+What the client pays for
+Where the work comes from
+Where it leads
+Knows what to build
+Judgment, and a build that proves it
+Operators who seek it out and send their friends
+Fewer clients, kept for years
+Builds what it is told
+Hands
+RFPs and price comparisons
+A sale to a larger firm
+Lives on the platform’s referrals
+An introduction
+The top of Shopify
+As far as the relationship holds
+The first kind has brand-leader spirit in its DNA because it is led by people who have been brand leaders. They have owned a P&L and lived with a replatform they recommended, so they show up with a view of what the brand should build next and the nerve to say what it should leave alone. An operator who can build alone has little use for another pair of hands. What that operator wants is a peer who has made the same decisions under the same pressure, and who will answer for the parts that still have to be right the first time, like the security of the store and a migration that cannot fail.
+The second kind sells hands. This year alone,
+Domaine bought the design agency Pattern
+in January,
+Huge bought the London consultancy Rotate°
+in June. A private equity-backed
+Simplistic made its first acquisition
+in September. And the Dutch group
+Happy Horizon bought Ask Phill
+, a Shopify Platinum Partner, in October. Several of those are strong firms buying strong firms, and their own explanations make the argument for me, since Domaine was buying brand design and Huge described its deal as small, senior teams working alongside AI agents. The buyers are paying for taste and experience; a shop with neither is left to compete on price until someone larger takes it in.
+The third kind is Ghiberti’s, holding its place by appointment. Anyone who has worked an enterprise deal on Shopify knows how it goes: the platform lands a large merchant, someone senior decides which partner gets the introduction, and a short list of agencies has built a pipeline out of being that name.
+Part of it is formal, in that a trade report this fall
+described one agency
+as one of ten partners in Shopify’s Large Accounts program, and on January 1 the
+partner tiers reset
+around two numbers, attributed GMV and attributed shops. Those numbers measure how much commerce has passed through an agency’s hands, which is a fair thing to measure and a different thing from knowing what to build. Ghiberti was no fraud; his bronze doors are among the finest things in Florence. But a title on the dome did not make him the man who knew how to raise it. A referral is a fine way to meet a client, but a fragile foundation for an entire business, because the brand on the other end of the introduction is hiring for something the platform cannot vouch for.
+Brand leader spirit
+Brand-leader spirit is easy to claim but it is not hard to check. Ask who on the agency’s side has run a brand or answered for a P&L, and whether that person will be in the work or only in the pitch. Ask what they would tell you not to build, because an agency that has never talked a client out of a project is taking orders. Notice whether they arrive with a point of view on your business before you have briefed them, since the ones with the instinct cannot help doing the thinking first.
+Ask where their clients come from: operators who found them and told their friends, or a list someone else controls.
+The answers matter more than they did five years ago because the operator across the table has changed. They have watched their own idea run on a screen, and they can tell inside of one meeting whether the people in front of them understand the business or are waiting for instructions. The agencies that earn that operator’s trust will be the ones that would have built the same thing, or a better one, if nobody had asked.
+An unfinished sentence
+For most of my career, the people who knew what to build and the people who could build it sat on opposite sides of a contract. I once wrote that
+the lines of demarcation between media and commerce were fading
+; now the line is between knowing and building. This is the fade. The operators who spent two decades gathering know-how, taking losses, and explaining themselves to the people who held the tools can finally build what they know needs to be built, and the partners worth having beside them are the ones who would recognize it on sight.
+Brunelleschi is buried in the crypt of the cathedral that the men who wanted an explanation could not finish without him.
+Look again at how the founder’s text ends. There was no period, and the thought never quite closes, trailing off at “the age we’re in” the way people write when the thing they are describing is still happening to them. I did not ask him to finish the sentence, because the people he was describing are finishing it themselves.
+Six-hundred years later, engineers still study how the dome was built.
+Research and Writing By Web Smith
+Disclaimer: Web Smith serves as the Chief Revenue Officer of
+MTN Haus
+.
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like this:
+Like
+Loading…

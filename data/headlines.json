@@ -1,6 +1,88 @@
 {
  "weeks": [
   {
+   "id": "2026-12-14",
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "title": "Meta prices keep climbing into the last gifting week",
+   "dek": "Triple Whale's median Meta CPM for $1M to $10M brands passed $20 in the 30 days to 13 Dec, up in all 12 industries, while Meta ROAS held at 2.20x. Google rewrote PMax learning-period rules and ChatGPT Ads retires Max Bid on 4 Jan, per Common Thread.",
+   "items": [
+    {
+     "id": "tw-1214-cpm",
+     "date": "2026-12-14",
+     "pub": "Triple Whale",
+     "impact": 2,
+     "topics": [
+      "Benchmarks",
+      "Meta"
+     ],
+     "lib": "tw-weekly",
+     "label": "Benchmarks",
+     "headline": "Meta CPM median passes $20 as the 30-day window drops pre-BFCM weeks",
+     "take": "Triple Whale's 14 Dec snapshot ($1M to $10M brands, 30 days to 13 Dec) has the median Meta CPM up in all 12 industries since 7 Dec, from $19.75 to $20.23 at the middle of the 12. Meta ROAS still edged up, from 2.15x to 2.20x, and the median discount rate rose to 9.03%. Health and beauty rose most ($23.75 to $24.86).",
+     "figs": [
+      "Meta CPM $20.23",
+      "Up in 12 of 12",
+      "Meta ROAS 2.20x"
+     ],
+     "why": "Gifting-week auctions are pricing above BFCM-window levels, not cooling. Hold bids to CPA and new-customer ROAS rather than CPM, and plan January tests for when the window rolls past the holidays.",
+     "url": "https://benchmark.triplewhalelabs.com/",
+     "src": "Triple Whale benchmarks, snapshot of 14 Dec 2026",
+     "to": "#triplewhale",
+     "chart": {
+      "title": "Median Meta CPM across 12 industries, Triple Whale $1M to $10M brands (trailing 30 days)",
+      "views": [
+       {
+        "label": "Meta CPM",
+        "type": "line",
+        "unit": "$",
+        "labels": [
+         "2 Nov",
+         "9 Nov",
+         "12 Nov",
+         "16 Nov",
+         "19 Nov",
+         "23 Nov",
+         "26 Nov",
+         "30 Nov",
+         "3 Dec",
+         "7 Dec",
+         "10 Dec",
+         "14 Dec"
+        ],
+        "series": [
+         {
+          "name": "Median Meta CPM",
+          "data": [
+           16.16,
+           16.14,
+           16.07,
+           16.36,
+           16.63,
+           17.11,
+           17.61,
+           18.62,
+           19.27,
+           19.75,
+           19.87,
+           20.23
+          ],
+          "color": "meta"
+         }
+        ]
+       }
+      ]
+     },
+     "points": [
+      "Snapshot of 14 Dec 2026: trailing 30 days, 14 Nov to 13 Dec, $1M to $10M revenue brands, any AOV",
+      "Meta CPM rose most in health and beauty ($23.75 to $24.86) and health and wellness ($25.73 to $26.73)",
+      "Median of the 12 industry medians; blended ROAS 3.14x, Google CPM $20.20",
+      "10 Dec snapshot (Meta CPM $19.87) added late; all 60 cohorts captured automatically on 14 Dec"
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-07",
    "start": "2026-12-07",
    "end": "2026-12-13",

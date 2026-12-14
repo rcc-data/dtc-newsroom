@@ -1,12 +1,17 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-14,Northbeam,"Raycon spends close to 40% of revenue on marketing, Northbeam says it's a new growth playbook",https://x.com/northbeam/status/2132480797458272290,X,Creative
 2026-12-14,Modern Retail,The $300 blankets taking over your feed,https://www.modernretail.co/marketing/the-300-blankets-taking-over-your-feed/,News,
 2026-12-14,Modern Retail,How M.M.LaFleur uses Slack for customer engagement and IRL events,https://www.modernretail.co/marketing/how-m-m-lafleur-uses-slack-for-customer-engagement-and-irl-events/,News,
+2026-12-14,Curtis Howland,Howland: when to test 300 cheap ad variations instead of 5 ads per ad set,https://www.linkedin.com/feed/update/urn:li:activity:7538248940039716864/,LinkedIn,Meta;Creative
+2026-12-13,Curtis Howland,Howland: 18 ideas to sell more around the holiday shipping cutoffs,https://www.linkedin.com/feed/update/urn:li:activity:7537886554078351360/,LinkedIn,BFCM / Q4
 2026-12-13,CTC,TikTok Shop Saw 84% Sales Growth and Creators Drove $1 Billion on BFCM 2026. What Should Every Ecommerce Brand Do Now?,https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-saw-84-sales-growth-and-creators-drove-1-billion-on-bfcm-2026-what-should-every-ecommerce-brand-do-now,Blog,TikTok;BFCM / Q4
 2026-12-13,CTC,Google Just Rewrote the PMax Learning Period Rules. Here Is What Every Ecommerce Brand Running Smart Bidding Must Do Now.,https://commonthreadco.com/blogs/coachs-corner/google-just-rewrote-the-pmax-learning-period-rules-here-is-what-every-ecommerce-brand-running-smart-bidding-must-do-now,Blog,Google
 2026-12-13,CTC,Google Analytics Just Launched an AI Assistant That Diagnoses Your Campaign Performance. Here Is What Every Ecommerce Brand Must Do Now.,https://commonthreadco.com/blogs/coachs-corner/google-analytics-just-launched-an-ai-assistant-that-diagnoses-your-campaign-performance-here-is-what-every-ecommerce-brand-must-do-now,Product,Google;AI
 2026-12-13,CTC,ChatGPT Ads Just Launched a Business Agent Ad Format and Max Bid Is Retiring January 4. Here Is What Every Ecommerce Brand Must Do Now.,https://commonthreadco.com/blogs/coachs-corner/chatgpt-ads-just-launched-a-business-agent-ad-format-and-max-bid-is-retiring-january-4-here-is-what-every-ecommerce-brand-must-do-now,Product,AI
 2026-12-13,2PM,Member Brief: Exile Stack,https://2pml.com/2026/12/13/exile-stack/,Memo,
+2026-12-12,Foxwell,"Win Q1 with Your Shopify Data, the One Audience Nobody Can Outbid",https://www.foxwelldigital.com/blog/win-q1-with-your-shopify-data-the-one-audience-nobody-can-outbid,Blog,
+2026-12-12,Curtis Howland,Howland: a 1.6x ROAS ad on dead stock can make as much cash as a 2.0x on a best seller,https://www.linkedin.com/feed/update/urn:li:activity:7537524176929353728/,LinkedIn,Meta;Benchmarks
 2026-12-12,CTC,Google AI Search Traffic Is Now in Google Analytics: What Ecommerce Brands Must Do Right Now,https://commonthreadco.com/blogs/coachs-corner/google-ai-search-traffic-is-now-in-google-analytics-what-ecommerce-brands-must-do-right-now,Blog,Google;AI
 2026-12-12,2PM,Memo: Age of Autonomy,https://2pml.com/2026/12/12/autonomy/,Memo,
 2026-12-11,Haus,We Wish Open Source Was Good Enough for Geo Experiments,https://www.haus.io/blog/we-wish-open-source-was-good-enough,Blog,AI;Measurement

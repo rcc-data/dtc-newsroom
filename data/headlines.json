@@ -79,6 +79,60 @@
       "Median of the 12 industry medians; blended ROAS 3.14x, Google CPM $20.20",
       "10 Dec snapshot (Meta CPM $19.87) added late; all 60 cohorts captured automatically on 14 Dec"
      ]
+    },
+    {
+     "id": "hw-300-ads",
+     "date": "2026-12-14",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Creative",
+      "Meta"
+     ],
+     "lib": "li-howland-20261214",
+     "label": "Creative volume",
+     "headline": "Howland's exception: 300 cheap variations can beat 5 careful ads",
+     "take": "Howland's default is 5 ads per ad set, one concept at a time. When an idea is clear and variations cost little, he combines 30 stock clips with 10 images into 300 ads in ad sets of 30 to 40. If the hit rate halves from 10% to 5% on 10x the ads, that is 5x the winners.",
+     "figs": [
+      "300 ads",
+      "5% hit rate, 5x winners",
+      "Ad sets of 30-40"
+     ],
+     "why": "Match testing volume to production cost: keep full-effort concepts on the 5-ad test, and judge cheap batches on CAC and spend, not hit rate. He warns it won't work in most accounts.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538248940039716864/",
+     "to": "#hw-post/li-howland-20261214",
+     "src": "Curtis Howland on LinkedIn, 14 Dec 2026",
+     "stat": {
+      "value": "5x",
+      "label": "the winners from 10x the ads at half the hit rate",
+      "sub": "300 ads from 30 clips x 10 images"
+     }
+    },
+    {
+     "id": "nb-raycon-40",
+     "date": "2026-12-14",
+     "pub": "Northbeam",
+     "impact": 1,
+     "topics": [
+      "Measurement"
+     ],
+     "lib": "nb-x-raycon-40pct",
+     "label": "Budgets",
+     "headline": "Raycon spends close to 40% of nine-figure revenue on marketing",
+     "take": "Northbeam quoted Raycon's Roman from its 2026 conference: the brand spends close to 40% of its nine-figure revenue on marketing. Northbeam calls it a new playbook across its brands, big creative backed by serious budgets and optimization for profitability; Bryan Bumgardner said some nine-figure brands won't spend past 5%.",
+     "figs": [
+      "~40% of revenue",
+      "Nine-figure brand"
+     ],
+     "why": "Context, not a target: a high marketing share only works with measurement that ties spend to profit. Check your own contribution margin before reading this as permission to scale.",
+     "url": "https://x.com/northbeam/status/2132480797458272290",
+     "to": "#northbeam",
+     "src": "Northbeam on X, 14 Dec 2026",
+     "stat": {
+      "value": "~40%",
+      "label": "of revenue Raycon spends on marketing",
+      "sub": "nine-figure revenue brand, per Northbeam"
+     }
     }
    ]
   },
@@ -726,6 +780,89 @@
       "value": "2",
       "label": "budget adjustments a day on top-spending ads",
       "sub": "1 a day on other ads; small manual changes over big automatic swings"
+     }
+    },
+    {
+     "id": "hw-dead-stock",
+     "date": "2026-12-12",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "Benchmarks"
+     ],
+     "lib": "li-howland-20261212",
+     "label": "Profit",
+     "headline": "A 1.6x ROAS on dead stock can leave as much cash as 2.0x on a best seller",
+     "take": "Howland's example: $10K on a best seller at 2.0x returns $20K, but $4K goes back into reordering at 20% COGS, leaving $6K. $10K on dead stock at 1.6x returns $16K with nothing to reorder, also $6K. His rule: dead stock ROAS target = winner's ROAS x (1 - COGS %).",
+     "figs": [
+      "2.0x = 1.6x cash",
+      "Target 1.9x at 25% dead stock",
+      "1.6x at 100%"
+     ],
+     "why": "If you run to a cash goal, set a lower ROAS bar for clearance ads using your own COGS, but check the gap: Howland says the winner usually still deserves the budget.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537524176929353728/",
+     "to": "#hw-post/li-howland-20261212",
+     "src": "Curtis Howland on LinkedIn, 12 Dec 2026",
+     "stat": {
+      "value": "1.6x",
+      "label": "ROAS on dead stock that leaves the same cash as 2.0x on a best seller",
+      "sub": "at 20% COGS; target = winner's ROAS x (1 - COGS %)"
+     }
+    },
+    {
+     "id": "fox-q1-data",
+     "date": "2026-12-12",
+     "pub": "Foxwell",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "Creative"
+     ],
+     "lib": "fox-q1-shopify-data",
+     "label": "Retention",
+     "headline": "Tag Q4 orders four ways now; one email to past buyers did $18.4K",
+     "take": "Chris Lang of Fresh Chile Co. treats Q4 as data collection for Q1: tag each order by first product, full price or discount, gift or self, and new or returning. A $10 off send to lapsed big spenders brought in about $2,000, and one email to past buyers of a limited-run product did $18.4K across 295 orders.",
+     "figs": [
+      "$18.4K from one email",
+      "295 orders",
+      "~$2,000 from a $10 off send"
+     ],
+     "why": "Add the four order tags before the holiday orders stop, then build January email, SMS and Meta customer-list audiences from them while CPMs ease.",
+     "url": "https://www.foxwelldigital.com/blog/win-q1-with-your-shopify-data-the-one-audience-nobody-can-outbid",
+     "to": "#foxwell",
+     "src": "Foxwell Digital blog, 12 Dec 2026",
+     "stat": {
+      "value": "$18.4K",
+      "label": "from one email to past buyers of a limited-run product",
+      "sub": "295 orders (Fresh Chile Co., per Foxwell)"
+     }
+    },
+    {
+     "id": "hw-cutoffs",
+     "date": "2026-12-13",
+     "pub": "Curtis Howland",
+     "impact": 1,
+     "topics": [
+      "Creative"
+     ],
+     "lib": "li-howland-20261213",
+     "label": "Holiday",
+     "headline": "Howland's 18 tactics for selling through the holiday shipping cutoffs",
+     "take": "Before the cutoff: order-by dates in every email, banner, ad and cart, gift guides and a gifts under $25 section. Once standard shipping closes, charge for expedited shipping or make it free on the bigger bundle. After the last cutoff, push e-gift cards and move ad spend to gift cards and treat-yourself angles.",
+     "figs": [
+      "18 tactics",
+      "Gift card per $100 spent",
+      "Under $25 section"
+     ],
+     "why": "Put the order-by date and a countdown in Meta ads now, and have gift-card and treat-yourself creative ready to switch on the day your last shipping cutoff passes.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537886554078351360/",
+     "to": "#hw-post/li-howland-20261213",
+     "src": "Curtis Howland on LinkedIn, 13 Dec 2026",
+     "stat": {
+      "value": "18",
+      "label": "tactics for before, during and after the shipping cutoffs",
+      "sub": "Curtis Howland"
      }
     }
    ]

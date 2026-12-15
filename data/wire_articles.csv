@@ -1,9 +1,13 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-15,Modern Retail,The retail winners and losers of the US housing market crisis,https://www.modernretail.co/operations/the-winners-and-losers-of-the-us-housing-market-crisis/,News,Retail
+2026-12-15,Modern Retail,"New York or Nowhere moves into Rockefeller Center, leaning into its popularity with tourists",https://www.modernretail.co/marketing/new-york-or-nowhere-moves-into-rockefeller-center-leaning-into-its-popularity-with-tourists/,News,
 2026-12-14,Northbeam,"Raycon spends close to 40% of revenue on marketing, Northbeam says it's a new growth playbook",https://x.com/northbeam/status/2132480797458272290,X,Creative
 2026-12-14,Modern Retail,The $300 blankets taking over your feed,https://www.modernretail.co/marketing/the-300-blankets-taking-over-your-feed/,News,
 2026-12-14,Modern Retail,How M.M.LaFleur uses Slack for customer engagement and IRL events,https://www.modernretail.co/marketing/how-m-m-lafleur-uses-slack-for-customer-engagement-and-irl-events/,News,
+2026-12-14,Direct to Consumer,"Holiday Landing Page Optimization, Six Meta Creative Tests & YouTube Checkout",https://www.directtoconsumer.co/newsletter/last-minute-holiday-shopping-meta-creative-tests-youtube-checkout,Newsletter,Meta;Google;Creative;BFCM / Q4
 2026-12-14,Curtis Howland,Howland: when to test 300 cheap ad variations instead of 5 ads per ad set,https://www.linkedin.com/feed/update/urn:li:activity:7538248940039716864/,LinkedIn,Meta;Creative
+2026-12-14,CTC,"ChatGPT Ads December 2026: Business Agent Ads, Product Feeds, and the January 4 Bidding Deadline Every Ecommerce Brand Must Act On",https://commonthreadco.com/blogs/coachs-corner/chatgpt-ads-december-2026-business-agent-ads-product-feeds-and-the-january-4-bidding-deadline-every-ecommerce-brand-must-act-on,Blog,AI;Tariffs / policy
 2026-12-13,Curtis Howland,Howland: 18 ideas to sell more around the holiday shipping cutoffs,https://www.linkedin.com/feed/update/urn:li:activity:7537886554078351360/,LinkedIn,BFCM / Q4
 2026-12-13,CTC,TikTok Shop Saw 84% Sales Growth and Creators Drove $1 Billion on BFCM 2026. What Should Every Ecommerce Brand Do Now?,https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-saw-84-sales-growth-and-creators-drove-1-billion-on-bfcm-2026-what-should-every-ecommerce-brand-do-now,Blog,TikTok;BFCM / Q4
 2026-12-13,CTC,Google Just Rewrote the PMax Learning Period Rules. Here Is What Every Ecommerce Brand Running Smart Bidding Must Do Now.,https://commonthreadco.com/blogs/coachs-corner/google-just-rewrote-the-pmax-learning-period-rules-here-is-what-every-ecommerce-brand-running-smart-bidding-must-do-now,Blog,Google
@@ -16,6 +20,7 @@ date,pub,title,url,type,topics
 2026-12-12,2PM,Memo: Age of Autonomy,https://2pml.com/2026/12/12/autonomy/,Memo,
 2026-12-11,Haus,We Wish Open Source Was Good Enough for Geo Experiments,https://www.haus.io/blog/we-wish-open-source-was-good-enough,Blog,AI;Measurement
 2026-12-11,Foxwell,"How to Build a Trybe Creator Program That Works: Tiers, Briefs and Payouts",https://www.foxwelldigital.com/blog/how-to-build-a-trybe-creator-program-that-works-tiers-briefs-and-payouts,Blog,
+2026-12-11,Direct to Consumer,Liquid I.V. Brand Breakdown: Three Amazon Creative Tests,https://www.directtoconsumer.co/newsletter/liquid-iv-brand-breakdown-amazon-creative-holiday-gift-incentives,Newsletter,Amazon;Creative
 2026-12-11,Curtis Howland,Some Categories Can’t Win on the First Order,https://newsletter.curtishowland.com/p/some-categories-cant-win-on-the-first,Newsletter,
 2026-12-11,Curtis Howland,Howland: Meta automated rules can lift daily ROAS and still cut weekly ROAS,https://www.linkedin.com/feed/update/urn:li:activity:7537161786169421824/,LinkedIn,Meta;Measurement;Benchmarks
 2026-12-11,CTC,Google's Updated Rater Guidelines Flag Fake Dates as Low Quality. What Should Every Ecommerce Brand Audit Now?,https://commonthreadco.com/blogs/coachs-corner/googles-updated-rater-guidelines-flag-fake-dates-as-low-quality-what-should-every-ecommerce-brand-audit-now,Blog,Google

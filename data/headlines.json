@@ -4,8 +4,8 @@
    "id": "2026-12-14",
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "title": "Meta prices keep climbing into the last gifting week",
-   "dek": "Triple Whale's median Meta CPM for $1M to $10M brands passed $20 in the 30 days to 13 Dec, up in all 12 industries, while Meta ROAS held at 2.20x. Google rewrote PMax learning-period rules and ChatGPT Ads retires Max Bid on 4 Jan, per Common Thread.",
+   "title": "Shipping cutoffs land this week as Meta prices keep climbing",
+   "dek": "USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December for expected delivery before Christmas in the lower 48. Triple Whale's median Meta CPM for $1M to $10M brands passed $20 in the 30 days to 13 Dec, up in all 12 industries, while Meta ROAS held at 2.20x. Google is rolling checkout into YouTube ads, and ChatGPT Ads retires Max Bid on 4 Jan, per Common Thread.",
    "items": [
     {
      "id": "tw-1214-cpm",
@@ -132,6 +132,116 @@
       "value": "~40%",
       "label": "of revenue Raycon spends on marketing",
       "sub": "nine-figure revenue brand, per Northbeam"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-ship-cutoffs-1214",
+     "date": "2026-12-14",
+     "impact": 3,
+     "topics": [
+      "BFCM"
+     ],
+     "lib": "dtcnl-20261214",
+     "label": "Deadline",
+     "headline": "USPS Ground cutoff for Christmas is Thursday 17 Dec; Priority Mail is Friday 18",
+     "take": "For expected delivery before Christmas in the lower 48, USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December. Direct to Consumer's advice: count back from your last warehouse pickup, put the order-by time and time zone under the Add to cart button, and switch to a gift card message once the cutoff passes.",
+     "figs": [
+      "Ground: Thu 17 Dec",
+      "Priority: Fri 18 Dec",
+      "Lower 48 only"
+     ],
+     "why": "Line up ad copy, landing pages and budgets with your own order-by date this week. Plan the swap to gift cards or store pickup creative before the cutoff, so you are not paying for clicks on gifts that will arrive late. Check UPS, FedEx and Canadian carrier dates separately.",
+     "url": "https://www.directtoconsumer.co/newsletter/last-minute-holiday-shopping-meta-creative-tests-youtube-checkout",
+     "src": "Direct to Consumer newsletter, 14 Dec 2026 (USPS dates)",
+     "stat": {
+      "value": "17 Dec",
+      "label": "USPS Ground Advantage date for expected pre-Christmas delivery",
+      "sub": "Priority Mail 18 Dec; lower 48 states"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-youtube-checkout-1214",
+     "date": "2026-12-14",
+     "impact": 2,
+     "topics": [
+      "Google"
+     ],
+     "lib": "dtcnl-20261214",
+     "label": "Platform change",
+     "headline": "US shoppers can check out inside YouTube ads as Google rolls checkout into PMax",
+     "take": "Google's checkout is rolling out in Demand Gen and Performance Max on mobile and TV in the US, powered by Google Pay and the Merchant Center feed, as cited by Direct to Consumer. No performance figures were given.",
+     "figs": [
+      "Demand Gen + PMax",
+      "Mobile and TV",
+      "US rollout"
+     ],
+     "why": "Your feed now carries the sale, not just the click: check prices, stock and shipping in Merchant Center before switching it on, and compare checkout orders with site orders on new-customer share.",
+     "url": "https://www.directtoconsumer.co/newsletter/last-minute-holiday-shopping-meta-creative-tests-youtube-checkout",
+     "src": "Direct to Consumer newsletter, 14 Dec 2026 (per Google)",
+     "stat": {
+      "value": "2",
+      "label": "Google campaign types getting checkout inside YouTube ads",
+      "sub": "Demand Gen and Performance Max, mobile and TV, US"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-aimax-report-1214",
+     "date": "2026-12-14",
+     "impact": 2,
+     "topics": [
+      "Google",
+      "Measurement"
+     ],
+     "lib": "dtcnl-20261214",
+     "label": "Reporting",
+     "headline": "Google Ads now shows which AI Max feature is earning its conversions",
+     "take": "Search Insights breaks out search term matching, text customization and final URL expansion, alone and in pairs, with conversions and ROAS, per Search Engine Land as cited by Direct to Consumer.",
+     "figs": [
+      "3 features split out",
+      "Alone and in pairs",
+      "Conversions and ROAS"
+     ],
+     "why": "If you run AI Max, pull the split before the January budget reset and switch off the feature that is not paying, rather than judging AI Max as one block.",
+     "url": "https://www.directtoconsumer.co/newsletter/last-minute-holiday-shopping-meta-creative-tests-youtube-checkout",
+     "src": "Direct to Consumer newsletter, 14 Dec 2026 (per Search Engine Land)",
+     "stat": {
+      "value": "3",
+      "label": "AI Max features now reported separately",
+      "sub": "Search term matching, text customization, final URL expansion"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-nrf-nov-1214",
+     "date": "2026-12-14",
+     "impact": 1,
+     "topics": [
+      "BFCM",
+      "Benchmarks"
+     ],
+     "lib": "dtcnl-20261214",
+     "label": "Results",
+     "headline": "November US retail sales rose 3.4%, with a record 219.7 million holiday-weekend shoppers",
+     "take": "The CNBC/NRF Retail Monitor put November sales at $562.8 billion, up 3.4% year over year and a 14th straight monthly gain. A record 219.7 million people shopped Thanksgiving through Cyber Monday.",
+     "figs": [
+      "$562.8bn",
+      "+3.4% YoY",
+      "219.7M shoppers"
+     ],
+     "why": "Use it as the backdrop for your own November: this is all retail, not just online, so compare your growth with the ecommerce reads (Adobe, Northbeam) as well.",
+     "url": "https://www.directtoconsumer.co/newsletter/last-minute-holiday-shopping-meta-creative-tests-youtube-checkout",
+     "src": "Direct to Consumer newsletter, 14 Dec 2026 (CNBC/NRF Retail Monitor)",
+     "stat": {
+      "value": "+3.4%",
+      "label": "US retail sales in November, year over year",
+      "sub": "$562.8bn, CNBC/NRF Retail Monitor"
      }
     }
    ]
@@ -863,6 +973,60 @@
       "value": "18",
       "label": "tactics for before, during and after the shipping cutoffs",
       "sub": "Curtis Howland"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-openai-credits-1211",
+     "date": "2026-12-11",
+     "impact": 2,
+     "topics": [
+      "AI"
+     ],
+     "lib": "dtcnl-20261211",
+     "label": "Platform offer",
+     "headline": "OpenAI offers some advertisers up to $300,000 in ChatGPT ad credits until 31 Dec",
+     "take": "Existing advertisers get 20% back on spend over baseline once they beat it by $100,000; newcomers get 10% on their first $100,000, per Digiday as cited by Direct to Consumer. The offer goes to some advertisers, not all.",
+     "figs": [
+      "Up to $300,000",
+      "20% back over baseline",
+      "Ends 31 Dec"
+     ],
+     "why": "Ask your OpenAI rep whether you qualify, but do not raise spend just to reach a threshold. If a test was planned for Q1, starting it before 31 December may be cheaper.",
+     "url": "https://www.directtoconsumer.co/newsletter/liquid-iv-brand-breakdown-amazon-creative-holiday-gift-incentives",
+     "src": "Direct to Consumer newsletter, 11 Dec 2026 (per Digiday)",
+     "stat": {
+      "value": "$300,000",
+      "label": "maximum ChatGPT ad credits for some advertisers",
+      "sub": "Runs through 31 Dec"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-gift-box-1211",
+     "date": "2026-12-11",
+     "impact": 2,
+     "topics": [
+      "BFCM"
+     ],
+     "lib": "dtcnl-20261211",
+     "label": "Offer test",
+     "headline": "A free $0.80 gift box beat 10% off in one brand's pop-up",
+     "take": "Dave Diederen says a client swapped its 10% pop-up discount for a free gift box and saw more pop-up purchases and a reported 10% profit increase. It is one brand, self-reported.",
+     "figs": [
+      "$0.80 gift box",
+      "vs 10% off",
+      "Profit +10% (reported)"
+     ],
+     "why": "A cheap test while gifting intent is high: run a free gift box against your welcome discount and judge it on profit per visitor, not sign-up rate.",
+     "url": "https://www.directtoconsumer.co/newsletter/liquid-iv-brand-breakdown-amazon-creative-holiday-gift-incentives",
+     "src": "Direct to Consumer newsletter, 11 Dec 2026 (Dave Diederen)",
+     "stat": {
+      "value": "$0.80",
+      "label": "gift box that beat a 10% pop-up discount",
+      "sub": "One brand, as reported in a post"
      }
     }
    ]

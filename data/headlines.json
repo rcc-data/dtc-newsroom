@@ -5,8 +5,115 @@
    "start": "2026-12-14",
    "end": "2026-12-20",
    "title": "Shipping cutoffs land this week as Meta prices keep climbing",
-   "dek": "USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December for expected delivery before Christmas in the lower 48. Triple Whale's median Meta CPM for $1M to $10M brands passed $20 in the 30 days to 13 Dec, up in all 12 industries, while Meta ROAS held at 2.20x. Google is rolling checkout into YouTube ads, and ChatGPT Ads retires Max Bid on 4 Jan, per Common Thread.",
+   "dek": "USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December for expected delivery before Christmas in the lower 48. Triple Whale's median Meta CPM for $1M to $10M brands passed $20 in the 30 days to 13 Dec, up in all 12 industries, while Meta ROAS held at 2.20x. Google is rolling checkout into YouTube ads, and ChatGPT Ads retires Max Bid the week of 4 Jan, per Common Thread.",
    "items": [
+    {
+     "id": "hw-old-winners",
+     "date": "2026-12-15",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Creative",
+      "Meta"
+     ],
+     "lib": "li-howland-20261215",
+     "label": "Creative fatigue",
+     "headline": "Three ways to bring back an old winning ad, and when each one fits",
+     "take": "Howland reruns a paused winner in its original ad set when its replacement fatigues, which keeps the ad ID, engagement and learnings. He rounds up past winners in a new ad set when the old one is tired, which resets learnings. He relaunches as a fresh ad with a new landing page after a stockout or a quick drop-off.",
+     "figs": [
+      "Rerun first",
+      "3 methods"
+     ],
+     "why": "Before briefing new ads for January, turn one paused winner back on where it first worked. He says that sometimes beats moving the same ad ID to a new ad set. He gives no performance figures, so judge it on your own CAC.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538611339615813632/",
+     "to": "#hw-post/li-howland-20261215",
+     "src": "Curtis Howland on LinkedIn, 15 Dec 2026",
+     "stat": {
+      "value": "3",
+      "label": "ways to bring back an old winning ad",
+      "sub": "rerun, roundup, relaunch"
+     }
+    },
+    {
+     "id": "nb-custom-attribution",
+     "date": "2026-12-15",
+     "pub": "Northbeam",
+     "impact": 1,
+     "topics": [
+      "Meta",
+      "Measurement"
+     ],
+     "lib": "nb-x-custom-attribution",
+     "label": "Custom Attribution",
+     "headline": "Northbeam says few buyers have noticed Meta's Custom Attribution yet",
+     "take": "Bryan Bumgardner asked a room of media buyers a month ago about Meta's custom attribution model and says nobody knew it. JAXXON uses it through Northbeam Apex, and Northbeam also names Raycon. Neither post gives results; Northbeam's earlier Kitsch test of Apex against Meta's standard attribution showed new-customer ROAS up 8.2%.",
+     "figs": [
+      "JAXXON, Raycon",
+      "Kitsch test: +8.2% nROAS"
+     ],
+     "why": "Northbeam sells Apex, so treat this as a vendor claim. If you already pay for third-party attribution, ask your Meta rep whether your account has it and run an A/B test against your current setting before switching.",
+     "url": "https://x.com/BryanBumgardner/status/2132864257649778816",
+     "to": "#northbeam",
+     "src": "Bryan Bumgardner on X, 15 Dec 2026",
+     "stat": {
+      "value": "+8.2%",
+      "label": "new-customer ROAS in Kitsch's earlier Apex A/B test",
+      "sub": "Northbeam newsletter, 29 Oct 2026"
+     }
+    },
+    {
+     "id": "ctc-chatgpt-bids",
+     "date": "2026-12-14",
+     "pub": "CTC",
+     "impact": 2,
+     "topics": [
+      "AI"
+     ],
+     "lib": "ctc-chatgpt-ads-dec26",
+     "label": "ChatGPT Ads",
+     "headline": "ChatGPT Ads retires Max Bid and Max CPC the week of 4 January",
+     "take": "Common Thread says ChatGPT Ads' 12 December update retires both manual bidding options the week of 4 January 2027. The same update adds an 'Ask a question' button that opens a chat with a brand's Business Agent, and product feed setup inside Ads Manager by CSV, hosted URL or SFTP.",
+     "figs": [
+      "Week of 4 Jan",
+      "Max Bid, Max CPC end"
+     ],
+     "why": "If you run ChatGPT Ads, move any Max Bid or Max CPC campaign to a supported option before the holidays, while someone is watching the account. If you don't, nothing changes for Meta or Google.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/chatgpt-ads-december-2026-business-agent-ads-product-feeds-and-the-january-4-bidding-deadline-every-ecommerce-brand-must-act-on",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 14 Dec 2026",
+     "stat": {
+      "value": "4 Jan",
+      "label": "week Max Bid and Max CPC retire on ChatGPT Ads",
+      "sub": "per the platform's 12 Dec update, via CTC"
+     }
+    },
+    {
+     "id": "fox-ai-setup",
+     "date": "2026-12-14",
+     "pub": "Foxwell",
+     "impact": 1,
+     "topics": [
+      "AI",
+      "Creative"
+     ],
+     "lib": "fox-agency-ai-setup",
+     "label": "AI workflow",
+     "headline": "One agency cut a 2 to 3 hour video edit to about 20 minutes",
+     "take": "On a Foxwell panel, Thomas Moen said an agent now starts each listing-video edit in Premiere and the editor finishes the last 20%. He also found that long agent files written for older models were holding his setup back. Will Sartorius reviews 10 system-made ads every morning to teach the tool his taste.",
+     "figs": [
+      "2-3 hrs to ~20 min",
+      "10 ads reviewed daily"
+     ],
+     "why": "Trim your prompts and skill files before adding another tool, and use one tool the whole team will open. These are self-reported agency examples, not measured ad results.",
+     "url": "https://www.foxwelldigital.com/blog/how-agencies-should-set-up-ai-without-over-engineering-it",
+     "to": "#foxwell",
+     "src": "Foxwell Digital, 14 Dec 2026",
+     "stat": {
+      "value": "~20 min",
+      "label": "to edit a listing video, from 2 to 3 hours",
+      "sub": "Thomas Moen's agency, self-reported"
+     }
+    },
     {
      "id": "tw-1214-cpm",
      "date": "2026-12-14",
@@ -1027,6 +1134,32 @@
       "value": "$0.80",
       "label": "gift box that beat a 10% pop-up discount",
       "sub": "One brand, as reported in a post"
+     }
+    },
+    {
+     "id": "haus-profound-agents",
+     "date": "2026-12-13",
+     "pub": "Haus",
+     "impact": 1,
+     "topics": [
+      "AI"
+     ],
+     "lib": "haus-x-profound-b2a",
+     "label": "AI shopping agents",
+     "headline": "AI shopping agents largely ignore persuasion and reward provable benefits",
+     "take": "Haus's Olivia Kory highlighted Profound's study of 1,781 live shopping tasks across nearly 300 categories. Agents largely disregarded tactics aimed at human psychology and favoured tangible, verifiable benefits.",
+     "figs": [
+      "1,781 shopping tasks",
+      "~300 categories"
+     ],
+     "why": "Put checkable facts (materials, sizing, test results, returns) in product pages and feeds. Profound sells AI-visibility software, so treat the finding as directional.",
+     "url": "https://x.com/oliviaakory/status/2132308728481300552",
+     "to": "#haus",
+     "src": "Olivia Kory on X, 13 Dec 2026",
+     "stat": {
+      "value": "1,781",
+      "label": "live shopping tasks Profound ran with AI agents",
+      "sub": "across nearly 300 categories"
      }
     }
    ]

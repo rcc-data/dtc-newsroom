@@ -1,0 +1,146 @@
+Holiday Landing Page Optimization, Six Meta Creative Tests & YouTube Checkout
+https://www.directtoconsumer.co/newsletter/last-minute-holiday-shopping-meta-creative-tests-youtube-checkout
+2026-12-14
+
+Good morning.
+Good morning. If you’re putting “let’s revisit this in January” in writing, I’d leave out the year. 😉
+Here’s what’s in today’s issue:
+🚚 How to get a last-minute gift shopper from your ad to checkout
+🎥 Six Meta video tests for your last creator shoot of the year
+👀 Quick hits on YouTube checkout, November retail sales, and Black Friday scams
+Let’s get into it.
+---
+🧾 Your BFCM spend went up 45%. Did your revenue?
+Before today's issue, a quick look at the BFCM receipt.
+If you felt like you were spending a lot more to get a little more, you weren't imagining it. Spend per brand rose
+45%
+, while revenue per brand rose just
+15%
+. Meta CPMs climbed nearly 33%, new customer reach cost 18% more, and Black Friday's peak hour moved from 1 PM to 8 PM.
+The old math doesn't work anymore
+.
+For
+The BFCM Breakdown 2026
+, Triple Whale went line by line through
+$3.8B in orders from 34,000+ brands
+. The report itemizes ad benchmarks for Meta, Google, TikTok, and Amazon, unit economics across 12 industries, the hour-by-hour timeline, and a
+479% surge in AI-referred orders
+.
+If you run paid ads,
+put your own BFCM numbers next to theirs before you lock your Q1 budget.
+See if your revenue kept up
+---
+🎁 Follow a last-minute gift shopper from your ad to checkout
+If your warehouse needs two days to pack a gift,
+Thursday is already looking close
+. ⏰ For expected delivery before Christmas in the lower 48,
+USPS recommends mailing Ground Advantage by Thursday, Dec. 17, and Priority Mail by Friday, Dec. 18
+.
+So the job this week is making the last gift-buying days easy for shoppers who are short on time. Picture one: it’s Monday lunch, they still need a gift for their coffee-obsessed brother, and they tap your ad. Here’s what the page needs to do next.
+First, it should repeat the reason they tapped. Sort the last year of ads by purchases. If the winners pitch the product for a specific person, like “for the coffee snob” or “for the new parent,”
+put that exact line in your page headline, above the fold
+.
+Next, they need to know what to buy. Group products that make sense for one recipient, list what’s inside, and add one line on why they work together.
+One bundle is one decision, not a dozen open tabs
+.
+Then the big December question:
+will it arrive in time?
+Answer it
+right under the Add to cart button
+in plain words, like “Order by noon ET on Dec. 15 for expected delivery by Dec. 24 with Ground.”
+Work backward from the last pickup your warehouse can make for each shipping service, and
+spell out the time zone
+.
+USPS
+,
+UPS
+, and
+FedEx
+all publish theirs, and dates vary by service and ZIP, so check your lanes.
+If your margins allow it,
+show the savings in dollars
+on the bundle itself: “Save $15 when you buy the set.” We’d test dollars against percent off, and keep the math visible so shoppers never have to work it out.
+When they tap the bundle button, link it to a cart with the right items and quantities already in it. Using
+Shopify’s cart link format
+, yourstore.com/cart/12345:1,67890:2?storefront=true opens the cart with one of the first item and two of the second, and leaving off storefront=true sends shoppers straight to checkout.
+Swap in your variant IDs. Then
+open it on your phone
+and confirm the bundle price, any gift wrap, and any delivery date field show up before shoppers pay.
+The last few taps are payment. Pair the page with
+Apple Pay and Shop Pay buttons
+to cut checkout steps. One catch:
+those buttons skip cart attributes like gift-wrap fields and delivery date pickers
+, so test before you rely on both.
+Now say they’d waited until Wednesday. 😬 Once your cutoff passes,
+swap the line for a fallback: a gift card
+. On Shopify, buyers can
+email a gift card straight to the recipient with a message and a scheduled send date
+, if your theme supports the recipient form.
+💡 Your move:
+Compare the updated page with your current one using similar traffic. Track purchase conversion rate and revenue per visitor so you can see whether more shoppers buy and what those orders are worth.
+Page fixed. Now for the ad that sends shoppers to it.
+---
+🎬 Six creative tests for your next Meta video
+If you’ve got one more creator shoot before the holidays,
+grab a few extra takes for January
+. We’d start with two: film a second opening for the same ad, then record a version where the creator says the price out loud. Here’s what we’d put in the brief.
+1. 🥊 Product first or problem first
+Brief two openings for the same ad. Version A opens on the product in use within the first second. Version B opens on the annoyance it fixes, then brings the product in. For a water bottle, the product opening could show the creator tossing it into a gym bag: “I can throw this in next to my headphones.” For the problem opening, have them pull a soaked T-shirt out of the bag: “My water bottle leaked again.”
+Keep everything after the opening identical
+, and make sure viewers get enough context before the hook ends.
+Before you brief the next hook, open a video ad you’re already running and look under Charts in Meta Ads Manager. If you have
+the video CTR chart we covered last Tuesday
+, see where click-through rate picks up. If it jumps 20 seconds in, right when the creator flips the bottle upside down, try opening with that shot.
+2. 🗣️ A CTA that sounds like a person
+Test a conversational close like “See which one fits your routine” against a plain “Shop now.” The delivery can be relaxed as long as the instruction is clear. Add one line to the brief:
+the creator says what viewers will find after the click
+, whether that’s a quiz, a bundle page, or a size guide.
+3. 🏷️ Price in or price out
+Version A has the creator say the price out loud and shows it on screen. Version B leaves it out. Keep the offer the same in both. Showing price may change who clicks, so we’d
+judge the pair on cost per purchase and total purchases
+,
+not click-through rate alone
+.
+4. 👕 Simpler creator styling
+Film one take in the creator’s usual top and one in a solid color, with nothing patterned near the product. Keep the background, framing, script, and delivery the same
+so wardrobe is the only variable
+.
+Your product shouldn’t have to compete with a loud holiday sweater.
+If your product is white, ask for a contrasting top so it doesn’t disappear.
+5. 🔊 A sound that belongs to the product
+Pick the sound people already link to your product: the pouch tearing, the lid clicking, the pour. Record it up close with the phone near the product. Make two cuts with the same opening shot, hook, and captions,
+add the sound to one, and leave it out of the other
+. Captions stay on so both work with sound off.
+6. 🎨 A different colorway
+Film your bestseller and a brighter color in the same setup. Keep the backdrop, lighting, and script the same so shoppers see the same ad in two colors. Check that your landing page
+shows the same colorway as the ad
+, so shoppers aren’t hunting for the one they saw.
+💡 Your move:
+Pick the one or two tests you can brief by the end of this week. In Meta’s
+A/B test tool
+, choose creative as the variable and change only that element, which matches
+Meta’s own best practice
+of testing one variable at a time.
+Decide before launch whether purchase CPA or ROAS picks the winner,
+then put the winners in front of your January budget.
+---
+📺 US shoppers can now check out right inside YouTube ads.
+Google’s checkout is rolling out in Demand Gen and Performance Max on mobile and TV, powered by Google Pay and your Merchant Center feed,
+per Google
+.
+🛍️ November retail sales rose 3.4% year over year.
+The CNBC/NRF Retail Monitor put sales at $562.8 billion, a 14th straight monthly gain, and a record 219.7 million people shopped Thanksgiving through Cyber Monday,
+per NRF
+.
+🔍 Unhiding the mobile search bar lifted conversion rate 19.4%.
+SplitBase’s CEO says a large-catalog home decor brand showed search site-wide instead of tucking it behind an icon for about three weeks,
+per his post
+.
+🎛️ Google Ads quietly started showing how each AI Max feature performs.
+Search Insights now breaks out search term matching, text customization, and final URL expansion, alone and in pairs, with conversions and ROAS,
+per Search Engine Land
+.
+🎭 Visa blocked 75% more scams by value on Black Friday.
+Scammers leaned on paid social, sponsored search, and fake storefronts, so keep an eye out for ads impersonating your brand,
+per Modern Retail
+.

@@ -1,8 +1,42 @@
 [
  {
+  "id": "an-muse-agents",
+  "date": "2026-12-16",
+  "kicker": "Newsroom analysis · AI shopping",
+  "title": "Meta's Muse is out in front of ChatGPT in early AI shopping orders, but the channel is still tiny",
+  "dek": "Forter gives Muse 41% of Cyber Week agent orders against ChatGPT's 26%, and one tea brand logged nearly 9 times more conversions from Muse in November. Bain still puts agents at 0.4% of global ecommerce transactions. Get the feed and the tracking right now; leave the budget alone.",
+  "body": [
+   "Two separate reads now put Meta's assistant first. Forter, as cited by 2PM, has Muse taking 41% of AI agent orders in Cyber Week, ahead of ChatGPT at 26%, Grok at 19% and Instinct at 9%. Art of Tea, per Adweek, logged nearly 2,500 organic conversions from Muse in November, while its ChatGPT conversions fell from about 3,000 in September to 267.",
+   "The growth is real and the base is small. Forter counted 202 times as many agent orders over BFCM as last year, with an average order of $224 against $99 for a person checking out alone. But Bain puts agents at 0.4% of global ecommerce transactions and 0.2% of value, and brands on Triple Whale took $845,000 from AI agent orders over BFCM, out of $3.8bn in sales.",
+   "Read the Art of Tea numbers with care. They are one brand's own count, the window includes Cyber Week, and OpenAI says they aren't comparable. Forter's split is an outside count and points the same way, which makes the direction more believable than the size.",
+   "What wins these orders looks different too. Profound ran 1,781 live shopping tasks and found agents largely disregarded persuasion tactics and favoured tangible, verifiable benefits. Profound sells AI-visibility software, so treat that as directional.",
+   "What to do with it: keep your Meta catalog clean and current, put checkable facts such as materials, sizing and returns in product pages and feeds, and track agent orders as their own channel, starting with Shopify's agentic orders tab. At 0.4% of transactions this is a feed and measurement job for January, not a reason to move money out of Meta or Google ads."
+  ],
+  "sources": [
+   [
+    "Direct to Consumer, 15 Dec 2026 (Art of Tea, per Adweek)",
+    "https://www.directtoconsumer.co/newsletter/meta-outage-q5-creative-strategy-merit-brand-breakdown"
+   ],
+   [
+    "2PM, Agency of Record, 5 Dec 2026 (Forter, Bain)",
+    "https://2pml.com/2026/12/05/muse-agency-of-record/"
+   ],
+   [
+    "Triple Whale, BFCM 2026 breakdown",
+    "https://www.triplewhale.com/bfcm-2026"
+   ],
+   [
+    "Olivia Kory on X, 13 Dec 2026 (Profound)",
+    "https://x.com/oliviaakory/status/2132308728481300552"
+   ]
+  ],
+  "to": "#headlines",
+  "toLabel": "This week's headlines"
+ },
+ {
   "id": "an-black-friday-results",
   "date": "2026-12-03",
-  "kicker": "Newsroom analysis \u00b7 BFCM Live",
+  "kicker": "Newsroom analysis · BFCM Live",
   "title": "Cyber 5 grew the market, but the median brand paid more for every sale",
   "dek": "Northbeam's full Cyber 5 read has the median brand spending 8.3% more for 2.6% more revenue, with new-customer CAC up 5.0%. The averages look far better, which says a few strong advertisers carried the year. Adobe's market total rose 9.9%. (Updated 3 Dec; was the Black Friday read.)",
   "body": [
@@ -64,7 +98,7 @@
  {
   "id": "an-meta-cpm-bfcm",
   "date": "2026-11-26",
-  "kicker": "Newsroom analysis \u00b7 Meta costs",
+  "kicker": "Newsroom analysis · Meta costs",
   "title": "Meta's Black Friday price spike will start from a higher floor",
   "dek": "Ten sources point the same way: Meta was already dearer than last year before Q4, the midterms added about 10% on top, and the pre-Black Friday rise has now started, with Northbeam's Meta CPM up 8.7% in the week to 22 November. The brands that came out ahead in 2025 judged the peak on cost per purchase, not CPM.",
   "body": [
@@ -122,7 +156,7 @@
  {
   "id": "an-meta-cvr-bfcm",
   "date": "2026-11-06",
-  "kicker": "Newsroom analysis \u00b7 Meta performance",
+  "kicker": "Newsroom analysis · Meta performance",
   "title": "Meta's problem going into Black Friday is conversion, not cost",
   "dek": "Meta CPMs have gone flat week to week, but Northbeam's weekly index shows Meta conversion rate falling three weeks running while click-through climbs. Its own analyst says conversion rates are at record lows. ROAS is holding, and Google is quietly taking share.",
   "body": [
@@ -160,51 +194,5 @@
   ],
   "to": "#nb-channels",
   "toLabel": "Northbeam channel index"
- },
- {
-  "id": "an-meta-pre-bfcm",
-  "date": "2026-11-04",
-  "kicker": "Newsroom analysis \u00b7 Meta platform",
-  "title": "Meta is changing how it measures, builds and reports ads in the three weeks before Black Friday",
-  "dek": "Five Meta changes land between 28 October and 12 November. One deadline has gone away. The rest mean more conversions reported, more AI-made creative and finer reporting, just as budgets peak.",
-  "body": [
-   "Measurement moves first. On 12 November Meta switches on \"Measure conversions on customer devices\" in Events Manager for every account. Common Thread cites early Meta tests showing up to 15% more attributed purchases for Advantage+ Sales campaigns. Pilothouse, via the DTC Newsletter, says leave it on but take a 7, 14 and 28-day baseline against Shopify first. Either way, Meta-reported ROAS will step up mid-month for reasons that have nothing to do with the ads.",
-   "Creative is being made for you. Since 2 November Image Animation, Video Expansion and Catalog-to-Video are on by default in new Advantage+ campaigns, so static product shots can run as video. Meta says its Andromeda and GEM delivery upgrades lifted conversions 15.7% and clicks 8.3% (as reported by Common Thread), and the takeaway from all of it is that the creative is now the targeting.",
-   "Reporting gets finer. Since 28 October Ads Manager breaks out seven metrics, including spend, CTR, CPA and ROAS, per individual creative in Advantage+ Shopping, Flexible and Dynamic Creative ads. Since 19 October API partners can also pair a creative with an age and gender range inside one ad set, though Meta has published no results for it.",
-   "The deadline that disappeared: Meta's new Commercial and Self-Serve Ad Terms, which would have made advertisers solely liable for AI-generated creative from 20 November, were delayed indefinitely on 3 November after EU and UK regulators opened inquiries. The March 2024 terms still apply. That removes a legal deadline, not the need to review what the AI makes.",
-   "What to do: baseline your Meta-vs-Shopify gap before 12 November and don't make structural changes in the two weeks after it; audit which Advantage+ Creative enhancements are on, ad by ad; use the new per-creative breakdown to pick Black Friday winners instead of a third-party tool."
-  ],
-  "sources": [
-   [
-    "Common Thread, on-device Pixel measurement",
-    "https://commonthreadco.com/blogs/coachs-corner/meta-is-adding-on-device-pixel-measurement-on-november-12-what-every-ecommerce-brand-must-check-before-bfcm"
-   ],
-   [
-    "Common Thread, Image Animation",
-    "https://commonthreadco.com/blogs/coachs-corner/meta-just-launched-ai-video-ads-from-static-images-and-your-legal-liability-deadline-is-november-20"
-   ],
-   [
-    "Common Thread, Andromeda and GEM",
-    "https://commonthreadco.com/blogs/coachs-corner/metas-andromeda-and-gem-ai-engines-just-got-15-7-more-powerful-what-ecommerce-brands-must-know-before-bfcm"
-   ],
-   [
-    "Common Thread, creative-level reporting",
-    "https://commonthreadco.com/blogs/coachs-corner/meta-just-unlocked-creative-level-reporting-in-ads-manager-what-ecommerce-brands-must-check-right-now"
-   ],
-   [
-    "Common Thread, ad terms delayed",
-    "https://commonthreadco.com/blogs/coachs-corner/metas-new-ad-terms-are-now-indefinitely-delayed-what-every-ecommerce-brand-must-know"
-   ],
-   [
-    "DTC Newsletter, 28 Oct (Pilothouse on conversion counting)",
-    "https://www.directtoconsumer.co/newsletter/meta-conversions-shopify-bots-bfcm-creative"
-   ],
-   [
-    "DTC Newsletter, 2 Nov (audience per creative)",
-    "https://www.directtoconsumer.co/newsletter/eu-shipping-fees-meta-audiences-ai-creative"
-   ]
-  ],
-  "to": "#bfcm",
-  "toLabel": "BFCM desk"
  }
 ]

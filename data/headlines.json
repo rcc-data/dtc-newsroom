@@ -4,9 +4,146 @@
    "id": "2026-12-14",
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "title": "Shipping cutoffs land this week as Meta prices keep climbing",
-   "dek": "USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December for expected delivery before Christmas in the lower 48. Triple Whale's median Meta CPM for $1M to $10M brands passed $20 in the 30 days to 13 Dec, up in all 12 industries, while Meta ROAS held at 2.20x. Google is rolling checkout into YouTube ads, and ChatGPT Ads retires Max Bid the week of 4 Jan, per Common Thread.",
+   "title": "Meta's outage muddies the last shipping week before Christmas",
+   "dek": "Orders at the most Meta-reliant brands ran about 31% below trend in the first hour of the 14 December outage, per data from 145 stores. USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December for the lower 48. Triple Whale's median Meta CPM for $1M to $10M brands passed $20 in the 30 days to 13 Dec, up in all 12 industries, while Meta ROAS held at 2.20x. ChatGPT Ads retires Max Bid the week of 4 Jan, per Common Thread.",
    "items": [
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-meta-outage-1215",
+     "date": "2026-12-15",
+     "impact": 3,
+     "topics": [
+      "Meta",
+      "Measurement"
+     ],
+     "lib": "dtcnl-20261215",
+     "label": "Meta outage",
+     "headline": "Meta's 14 December outage cut orders about 31% at the most Meta-reliant brands",
+     "take": "That was the first hour, against trend, per data from 145 stores shared by Taylor Holiday. Pilothouse tracked a two to three hour disruption around midnight, with spend back in most accounts by about 9 a.m. PT but slower delivery. Some accounts showed $0 spend while still logging clicks and purchases.",
+     "figs": [
+      "~31% below trend",
+      "145 stores",
+      "First hour"
+     ],
+     "why": "Line up hourly store orders with Meta spend for 14 December once reporting catches up. If orders held, it was a reporting delay; if they dropped, it was lost sales. Either way, leave that day out of this week's CPA and ROAS comparisons before changing budgets.",
+     "url": "https://www.directtoconsumer.co/newsletter/meta-outage-q5-creative-strategy-merit-brand-breakdown",
+     "src": "Direct to Consumer newsletter, 15 Dec 2026 (Taylor Holiday, Pilothouse)",
+     "stat": {
+      "value": "-31%",
+      "label": "orders at the most Meta-reliant brands in the outage's first hour",
+      "sub": "Against trend, 145 stores"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-muse-artoftea-1215",
+     "date": "2026-12-15",
+     "impact": 2,
+     "topics": [
+      "AI",
+      "Meta"
+     ],
+     "lib": "dtcnl-20261215",
+     "label": "AI shopping",
+     "headline": "Meta's Muse sent one brand nearly 9 times ChatGPT's conversions in November",
+     "take": "Art of Tea logged nearly 2,500 organic conversions from Muse in November, while ChatGPT fell from about 3,000 in September to 267, per Adweek as cited by Direct to Consumer. The figures are self-reported and include Cyber Week, and OpenAI says they aren't comparable.",
+     "figs": [
+      "Muse: ~2,500",
+      "ChatGPT: 267",
+      "One brand"
+     ],
+     "why": "Keep your Meta catalog clean and current, and track AI agent orders as their own channel. Shopify's agentic orders tab is the easy place to start. Don't move budget on one brand's numbers.",
+     "url": "https://www.directtoconsumer.co/newsletter/meta-outage-q5-creative-strategy-merit-brand-breakdown",
+     "src": "Direct to Consumer newsletter, 15 Dec 2026 (per Adweek)",
+     "stat": {
+      "value": "~2,500",
+      "label": "organic conversions from Meta's Muse in November",
+      "sub": "Art of Tea, self-reported; ChatGPT: 267"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-q5-creative-1215",
+     "date": "2026-12-15",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "Creative"
+     ],
+     "lib": "dtcnl-20261215",
+     "label": "Q5",
+     "headline": "Agency Marlbank: get January creative live before Christmas",
+     "take": "Marlbank says CPMs come down after the shipping cutoffs and shoppers start buying for themselves, with workout routines on their minds by 26 December. It advises keeping gifting in its own campaigns so switching it off doesn't disturb evergreen. Across its clients, median Meta revenue rose 52% year over year this BFCM on 27% more spend.",
+     "figs": [
+      "Live before 25 Dec",
+      "Client Meta revenue +52%",
+      "Spend +27%"
+     ],
+     "why": "Launch one or two self-purchase or New Year angles in evergreen this week, next to the gifting ads. The lower-CPM claim has no figure behind it here, so check your own CPM after the cutoff before adding budget.",
+     "url": "https://www.directtoconsumer.co/newsletter/meta-outage-q5-creative-strategy-merit-brand-breakdown",
+     "src": "Direct to Consumer newsletter, 15 Dec 2026 (Marlbank)",
+     "stat": {
+      "value": "+52%",
+      "label": "median Meta revenue across Marlbank's clients this BFCM",
+      "sub": "Year over year, on 27% more spend; agency-reported"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-amazon-reports-1215",
+     "date": "2026-12-15",
+     "impact": 2,
+     "topics": [
+      "Amazon"
+     ],
+     "lib": "dtcnl-20261215",
+     "label": "Deadline",
+     "headline": "Amazon Ads deletes its legacy reports and their history on 31 January",
+     "take": "Amazon plans to close its legacy sponsored ads and DSP reporting pages on 31 January 2027 and delete the reports and historical data stored there. Creating or editing reports on the old pages ends 18 January.",
+     "figs": [
+      "Deleted 31 Jan",
+      "Last edits 18 Jan"
+     ],
+     "why": "If you sell on Amazon, export your year-over-year reports before 18 January, starting with older product and audience breakdowns, which the new view can't fully pull. Then move recurring reports to unified reporting.",
+     "url": "https://www.directtoconsumer.co/newsletter/meta-outage-q5-creative-strategy-merit-brand-breakdown",
+     "src": "Direct to Consumer newsletter, 15 Dec 2026",
+     "stat": {
+      "value": "31 Jan",
+      "label": "Amazon Ads legacy reporting pages close and their data is deleted",
+      "sub": "No new or edited reports there after 18 Jan"
+     }
+    },
+    {
+     "pub": "2PM",
+     "to": "#wire",
+     "id": "2pm-sanctuary-pace",
+     "date": "2026-12-15",
+     "impact": 1,
+     "topics": [
+      "Benchmarks"
+     ],
+     "lib": "2pm-20261215-sanctuary-pace",
+     "label": "Running",
+     "headline": "US running shoe sales grew 13% in early 2026 while footwear overall rose 1%",
+     "take": "2PM cites Circana: running shoes grew 13% in dollars and pairs in the first half of 2026 against 1% for all US footwear. On's third-quarter net sales rose 17.2% to CHF 931.4 million. London's 2027 marathon ballot drew 1,338,544 applicants, up 18% in a year.",
+     "figs": [
+      "Running shoes +13%",
+      "All footwear +1%",
+      "On Q3 +17.2%"
+     ],
+     "why": "If you sell running or training gear, demand is growing much faster than the wider category, so January fitness creative has a tailwind. Keep running in its own campaigns and targets rather than averaging it with the rest of footwear.",
+     "url": "https://2pml.com/2026/12/15/sanctuary-pace/",
+     "src": "2PM, 15 Dec 2026 (Circana, On)",
+     "stat": {
+      "value": "+13%",
+      "label": "US running shoe sales, first half of 2026",
+      "sub": "All footwear +1%; Circana via 2PM"
+     }
+    },
     {
      "id": "hw-old-winners",
      "date": "2026-12-15",

@@ -5,8 +5,166 @@
    "start": "2026-12-14",
    "end": "2026-12-20",
    "title": "Meta's outage muddies the last shipping week before Christmas",
-   "dek": "Orders at the most Meta-reliant brands ran about 31% below trend in the first hour of the 14 December outage, per data from 145 stores. USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December for the lower 48. Triple Whale's median Meta CPM for $1M to $10M brands passed $20 in the 30 days to 13 Dec, up in all 12 industries, while Meta ROAS held at 2.20x. ChatGPT Ads retires Max Bid the week of 4 Jan, per Common Thread.",
+   "dek": "Orders at the most Meta-reliant brands ran about 31% below trend in the first hour of the 14 December outage, per data from 145 stores. USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December for the lower 48. Triple Whale's median Meta CPM for $1M to $10M brands passed $20 in the 30 days to 13 Dec, up in all 12 industries, while Meta ROAS held at 2.20x. AppLovin has offered about $1.5 billion for Criteo, and Google's 500 x 500 pixel image minimum starts on 31 January.",
    "items": [
+    {
+     "id": "app-criteo",
+     "date": "2026-12-16",
+     "pub": "AppLovin",
+     "impact": 2,
+     "topics": [
+      "Measurement"
+     ],
+     "lib": "app-criteo-offer",
+     "label": "AppLovin + Criteo",
+     "headline": "AppLovin offers about $1.5 billion in cash for retargeting giant Criteo",
+     "take": "AppLovin made a binding offer of $27.50 a share for Criteo, which serves about 17,000 performance advertisers, and plans to use it to open consumer ads in the EU. The deal still needs a works council process, shareholders and regulators, with closing expected in mid-2027. Haus's Olivia Kory says Criteo's retail data could make AppLovin's ecommerce offering more interesting.",
+     "figs": [
+      "$27.50 a share",
+      "~$1.5bn",
+      "Close mid-2027"
+     ],
+     "why": "Nothing changes in your accounts for Q1. If you run Criteo retargeting, avoid long contract renewals until the plan for the product is clear, and hold both channels to an incrementality test before adding budget.",
+     "url": "https://www.businesswire.com/news/home/20261216900641/en/AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-%2427.50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business",
+     "src": "AppLovin press release, 16 Dec 2026; Olivia Kory on X",
+     "stat": {
+      "value": "~$1.5bn",
+      "label": "AppLovin's cash offer for Criteo",
+      "sub": "$27.50 a share, expected close mid-2027"
+     }
+    },
+    {
+     "id": "hw-spot-winner",
+     "date": "2026-12-16",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Creative",
+      "Meta"
+     ],
+     "lib": "li-howland-20261216",
+     "label": "Creative testing",
+     "headline": "Wait for 5 to 10x target CPA before you judge a new Meta ad",
+     "take": "Howland says only about 1% of his 40,000+ ads drive half of spend. He holds judgement until an ad has spent 5 to 10 times its target CPA, then checks the hook, whether a competitor's name would fit just as well, the benefit, the reason to act and the full watch-through. He'd take a 30% hook rate that qualifies over a 70% one that doesn't.",
+     "figs": [
+      "~1% of ads = 50% of spend",
+      "5-10x target CPA"
+     ],
+     "why": "Write the spend floor into your testing rules: at a $50 target CPA, no verdict before $250 to $500. Then run the competitor-name swap on your current top five ads. These are one operator's rules of thumb, so set your own floor from your data.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538973782577692672/",
+     "to": "#hw-post/li-howland-20261216",
+     "src": "Curtis Howland on LinkedIn, 16 Dec 2026",
+     "stat": {
+      "value": "5-10x",
+      "label": "target CPA to spend before judging an ad",
+      "sub": "$250 to $500 at a $50 target"
+     }
+    },
+    {
+     "id": "ctc-gmc-500",
+     "date": "2026-12-15",
+     "pub": "CTC",
+     "impact": 2,
+     "topics": [
+      "Google"
+     ],
+     "lib": "ctc-gmc-images-500",
+     "label": "Shopping feeds",
+     "headline": "Google Shopping images must be 500 x 500 pixels from 31 January",
+     "take": "Google's minimum applies to every product category, and it says it will upscale some smaller images itself to avoid disapprovals. Common Thread says automatic image improvements switch on for all eligible accounts on 14 January; the Google help pages we read don't give that date and call the setting off by default.",
+     "figs": [
+      "500 x 500 px",
+      "31 Jan 2027"
+     ],
+     "why": "Open Needs attention in Merchant Center this week and filter for small images. Fix your highest-spend products first, in your store platform rather than Merchant Center, and check any image Google has altered before it runs.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/google-merchant-center-is-turning-on-automatic-image-improvements-january-14-here-is-what-every-ecommerce-brand-running-product-feeds-must-do-now",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 15 Dec 2026; Google Merchant Center Help",
+     "stat": {
+      "value": "31 Jan",
+      "label": "Google's 500 x 500 pixel image minimum starts",
+      "sub": "All product categories"
+     }
+    },
+    {
+     "id": "ctc-lovesac",
+     "date": "2026-12-15",
+     "pub": "CTC",
+     "impact": 2,
+     "topics": [
+      "AI"
+     ],
+     "lib": "ctc-lovesac-ai-wait",
+     "label": "AI and discounts",
+     "headline": "Lovesac says AI assistants told shoppers to wait for its 40% off sale",
+     "take": "Lovesac's online sales fell 22.2% to $29.0 million in the quarter to 1 November. Executives told analysts that AI assistants steered shoppers toward its usual 40% off events. Common Thread pins the drop on AI, but the company's own release blames marketing setbacks and a pricing strategy it has since reversed.",
+     "figs": [
+      "Online sales -22.2%",
+      "$29.0M"
+     ],
+     "why": "Ask ChatGPT, Gemini and Meta AI whether to buy your top product now or wait. If they quote your sale calendar back, vary the timing or the offer in 2027 instead of repeating the same sitewide percentage.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/ai-assistants-told-shoppers-to-wait-for-a-sale-and-cost-lovesac-22-here-is-what-every-ecommerce-brand-must-do-now",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 15 Dec 2026; Lovesac Q3 release",
+     "stat": {
+      "value": "-22.2%",
+      "label": "Lovesac online sales in the quarter to 1 Nov",
+      "sub": "AI is one of several causes management gave"
+     }
+    },
+    {
+     "id": "ctc-hub-autopublish",
+     "date": "2026-12-15",
+     "pub": "CTC",
+     "impact": 2,
+     "topics": [
+      "AI"
+     ],
+     "lib": "ctc-chatgpt-hub-autopublish",
+     "label": "ChatGPT agents",
+     "headline": "ChatGPT can put your brand's agent live three days after it's ready",
+     "take": "Common Thread read OpenAI's updated Business Hub guide: with 'Publish automatically' on, an eligible agent goes live without the owner pressing Publish. It is built from your site and product feed, and can launch before identity checks are finished.",
+     "figs": [
+      "3-day countdown",
+      "30 days to verify"
+     ],
+     "why": "If you or an agency claimed a Business Hub profile, check the toggle today and test the agent on price, stock and returns before it talks to holiday shoppers. Switching the toggle off won't pull down an agent that is already live.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/chatgpt-business-hub-now-auto-publishes-your-ecommerce-agent-without-your-review-here-is-what-every-brand-must-do-today",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 15 Dec 2026",
+     "stat": {
+      "value": "3 days",
+      "label": "until a ready ChatGPT brand agent can publish itself",
+      "sub": "If 'Publish automatically' is on"
+     }
+    },
+    {
+     "id": "ctc-aimax",
+     "date": "2026-12-15",
+     "pub": "CTC",
+     "impact": 1,
+     "topics": [
+      "Google",
+      "AI"
+     ],
+     "lib": "ctc-aimax-four",
+     "label": "AI Max",
+     "headline": "Google Ads now warns when AI Max tracking settings clash",
+     "take": "The alert appears when a tracking template runs alongside Final URL expansion or Page feeds, and points buyers to the Final URL suffix. Google also added AI Max campaign filters, live landing page links in two reports and faster text guidelines.",
+     "figs": [
+      "4 updates",
+      "New tracking alert"
+     ],
+     "why": "Look for the alert in each AI Max campaign before reading holiday ROAS, because clashing settings can garble conversion data, per Common Thread. Then click through your top expanded URLs to check they are in stock.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/google-ads-just-rolled-out-four-ai-max-updates-that-make-campaign-management-easier-here-is-what-every-ecommerce-brand-running-search-must-do-now",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 15 Dec 2026",
+     "stat": {
+      "value": "4",
+      "label": "AI Max management updates from Google Ads",
+      "sub": "Rolling out this week"
+     }
+    },
     {
      "pub": "Direct to Consumer",
      "to": "#dtcnl",

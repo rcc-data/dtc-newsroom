@@ -1,0 +1,144 @@
+Meta Outage Impact, Q5 Advertising Strategy & Creative Brief Optimization
+https://www.directtoconsumer.co/newsletter/meta-outage-q5-creative-strategy-merit-brand-breakdown
+2026-12-15
+
+Good morning.
+On the 10th day before Christmas, our browser gave to us 46 open tabs, three “quick” Looms, and a Meta outage in a pear tree. 🎄
+Here’s what you’ll read in today’s newsletter:
+📉 What yesterday’s Meta outage did to orders, and how to read your own numbers
+🎙️ Why Marlbank wants your January creative live before Christmas
+🎬 The questions to answer before your next creator shoot
+Before we dive in, our friends at Bundle have a smart fix for the post-BFCM discount hangover. 💸
+---
+🎁 Revit grew orders 34% without running a discount
+Before today's issue, a question for anyone coming off BFCM. How much margin did "20% off" cost you this year?
+Discounts work, but they teach customers to wait for the next one.
+Bundle
+gives them a better reason to buy now. Customers who buy get a shot at
+$100K+ in rewards
+, and Bundle funds the prizes, handles the legal, and pays the winners.
+You pay $2 per order
+.
+🛒
+Revit
+reported 34% more orders and about 15% higher AOV.
+📉
+Moonblink
+reported an 80% drop in cost per Meta-attributed purchase.
+🔁
+Drive lah
+reported 21% more lapsed renters coming back.
+If you're on Shopify, it goes live in minutes with no dev work, so
+it's an easy test to run before your next promo calendar locks
+.
+See what $2 an order gets you
+---
+📉 Meta went down yesterday. Here’s what brands saw.
+In the first hour of yesterday’s outage, orders at the most Meta-reliant brands ran about
+31% below trend
+, per data from 145 stores shared by
+@TaylorHoliday
+.
+Our team at Pilothouse tracked a two to three hour disruption around midnight. Some accounts showed $0 in spend even after Meta called it resolved, though some still logged clicks and purchases. Spend was back in most accounts by about 9 a.m. PT, with slower delivery.
+If your numbers looked off, compare hourly storefront orders with ad spend once reporting catches up to tell a reporting delay from a real sales drop.
+🤖 Meta’s Muse drove nearly 9x ChatGPT’s conversions for Art of Tea
+Nearly 2,500 organic conversions in one month. That’s what Art of Tea logged from Meta’s Muse in November,
+according to Adweek
+, while its ChatGPT conversions fell from about 3,000 in September to 267.
+Credit to Art of Tea for sharing real numbers. They’re self-reported from a window that includes Cyber Week, and OpenAI says they aren’t comparable.
+Still, it’s a signal worth acting on. Keep your Meta catalog clean and current, and start tracking AI agent orders as their own channel. Shopify’s agentic orders tab is an easy place to start.
+🖼️ New Performance Max campaigns pull landing page images by default
+Building PMax campaigns for January? Since Dec. 4, Google pulls images from your landing pages by default for new campaigns, even if Dynamic images is off at the account level,
+per Search Engine Journal
+. Existing campaigns keep their settings.
+Check the setting on each new campaign before launch, and scan your landing pages for expired offers or holiday graphics you wouldn’t want running in a January ad.
+📦 Download your Amazon Ads reports before they disappear
+Amazon Ads plans to
+close its legacy sponsored ads and DSP reporting pages on
+Jan. 31, 2027
+, deleting the reports and historical data stored there. Creating or editing reports on the old pages ends Jan. 18.
+Download the year-over-year exports you rely on before then, starting with older product and audience breakdowns the new reporting view can’t fully pull. Then move recurring reports to unified reporting.
+Speaking of January, Marlbank says it starts sooner than you think. 🗓️
+---
+🎙️ Your January creative should go live before Christmas
+Still running last-minute gifting ads? Start your January messaging this week too.
+Nate and Liam from Marlbank join this week’s AKNF. Across their clients, median Meta revenue was up 52% year over year this BFCM, and median spend rose 27%.
+Liam calls the stretch after shipping cutoffs “the official start of
+Q5
+.” CPMs come down, and shoppers start buying for themselves. 🛍️
+Marlbank says to
+launch aspirational creative early
+. By
+Dec. 26
+, people start thinking about their workout routines “like clockwork,” so a New Year’s angle that first goes live on Jan. 15 is already late. ⏰
+Keep scaling evergreen
+and give gifting
+its own campaigns
+. That way, Nate says, when you turn gifting off, “it’s not impacting evergreen.”
+Test new reasons to buy
+. How does your product fit into customers’ lives after the holidays? For statics, Liam’s shortcut is writing “six different ways of explaining why your product is different in 10 words or less.”
+Marlbank helps new and established brands start small on Meta, find what’s working, and scale it profitably. Want a hand with yours? Email
+Nate
+at
+nate@marlbank.co
+or
+Liam
+at
+liam@marlbank.co
+.
+To hear what else they’ve got to say, you can: 👇
+▶️
+Watch here
+|
+🎧
+Listen on Spotify
+Launching early means shooting early. Here’s how to brief it so every shot earns its spot. 🎯
+---
+🎬 Before you plan the shoot, decide what the ad needs to prove
+Your team has booked a creator, picked a location, and saved a folder of references. Quick test: can everyone on the team say, in one breath, why a customer should choose your brand?
+If the answers wobble,
+fix that before the camera comes out
+. 📸
+Two kinds of strategy, two different jobs
+Brand strategy is your
+position
+. It covers who you serve, what they need, why your brand is the compelling choice, and what backs up that promise. It changes slowly, and it should.
+Creative strategy is
+the plan for getting that position across in one ad
+. You pick the audience insight, message, proof, and format that hit one specific goal. The finished ads are that plan on camera.
+MERIT makes a handy example
+MERIT describes its purpose
+as simplifying what it takes to get ready, with a considered collection designed to bring ease to everyday routines. We like that, because it gives every product a shared role in the customer’s life.
+So “explain tubing mascara” is a content task. A stronger brief
+ties that education to a customer need
+and shows how this mascara fits into an easy daily routine, from application to removal.
+What that could look like for Clean Volume
+MERIT describes
+Clean Volume
+as a tubing mascara with buildable volume, resistance to sweat and humidity, and removal with warm water and cleanser. Here’s how we’d film it. 🎥
+Image: MERIT
+Start with the
+unfamiliar term
+. Pair a close-up application with a simple explanation of how the tubing formula wraps lashes, then follow the brush from root to tip so shoppers see the technique and the finish.
+Image: MERIT
+Wear
+is where we’d slow down. Capture
+honest, timed check-ins
+under clearly described conditions, and keep conclusions within what the footage and substantiated claims support.
+Then widen the cast with varied lash lengths and eye shapes, consistent lighting, and no beauty filters. Finish where the routine ends, with removal using warm water and cleanser, which brings it all back to ease of use. ✨
+Try this before your next shoot
+Write one sentence for each line. If one takes more than a minute,
+that’s the part of your strategy to sort out first
+.
+Customer:
+Who is this creative for?
+Barrier:
+What is stopping them from buying?
+Message:
+What should they understand after watching?
+Proof:
+What can we show to make that message credible?
+Test:
+Which version will we compare, and what result will determine success?
+💡 Your move:
+Hand those answers to your creator with the visual references. You’ll have a brief that explains what to film and why each shot belongs.

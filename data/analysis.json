@@ -1,5 +1,39 @@
 [
  {
+  "id": "an-q5-cheaper",
+  "date": "2026-12-17",
+  "kicker": "Newsroom analysis · Q5",
+  "title": "Everyone says ads get cheaper after Christmas. Only one platform has put a number on it",
+  "dek": "Pinterest reports Q5 CPMs 32% below its holiday-season average. Meta and the agencies offer the same promise without a figure, and Triple Whale's latest read still has Meta CPM above $20. Plan for the dip, but release the budget only when your own account shows it.",
+  "body": [
+   "The case for Q5, late December to mid-January, is being made from three sides this week. Meta says brands that stay active may face less competition for ad space. Agency Marlbank says CPMs ease after the shipping cutoffs. Pinterest is the only one with a number: last year's Q5 effective CPMs were 32% lower than its October 2025 to January 2026 average.",
+   "The benchmarks don't show a drop yet. Triple Whale's 17 December snapshot of $1M to $10M brands has the median Meta CPM at $20.18 for the 30 days to 16 December, level with $20.23 three days earlier but up from $19.27 on 3 December. The median click has gone from $0.76 to $0.82 over the same snapshots, while Meta ROAS moved from 2.09x to 2.20x. That window still holds all of Cyber Week, so it will be slow to show any change.",
+   "The demand side is easier to believe than the price side. Meta says 74% of holiday shoppers keep shopping after the season ends, and its November 2025 Ipsos survey found 83% of people who find gifts on social also buy for themselves. Bank of America's November card data has transactions up just over 8% while the average one shrank about 1%. Shoppers are still buying, in smaller baskets.",
+   "Read the sources for what they are. Meta and Pinterest sell the ads, Marlbank sells the management, and Pinterest's 32% says nothing about Meta's auction.",
+   "What to do with it: have self-purchase and New Year creative live before Christmas, in campaigns separate from gifting. Schedule the budget increase now but set a trigger, such as three days of your own CPM and new-customer CAC below the early-December level. Leave 14 December out of that baseline, because Meta's outage distorted the day. Then carry the best Q5 creative into January."
+  ],
+  "sources": [
+   [
+    "Direct to Consumer, 17 Dec 2026 (Meta, Pinterest)",
+    "https://www.directtoconsumer.co/newsletter/q5-playbook-shopify-buy-again-search-ads"
+   ],
+   [
+    "Direct to Consumer, 15 Dec 2026 (Marlbank, Meta outage)",
+    "https://www.directtoconsumer.co/newsletter/meta-outage-q5-creative-strategy-merit-brand-breakdown"
+   ],
+   [
+    "Triple Whale benchmarks, 17 Dec 2026 snapshot",
+    "https://benchmark.triplewhalelabs.com/"
+   ],
+   [
+    "Direct to Consumer, 16 Dec 2026 (Bank of America)",
+    "https://www.directtoconsumer.co/newsletter/lemme-acquisition-cutoff-day-homepage-celebrity-holiday-ads"
+   ]
+  ],
+  "to": "#headlines",
+  "toLabel": "This week's headlines"
+ },
+ {
   "id": "an-muse-agents",
   "date": "2026-12-16",
   "kicker": "Newsroom analysis · AI shopping",
@@ -152,47 +186,5 @@
   ],
   "to": "#bfcm",
   "toLabel": "BFCM desk"
- },
- {
-  "id": "an-meta-cvr-bfcm",
-  "date": "2026-11-06",
-  "kicker": "Newsroom analysis · Meta performance",
-  "title": "Meta's problem going into Black Friday is conversion, not cost",
-  "dek": "Meta CPMs have gone flat week to week, but Northbeam's weekly index shows Meta conversion rate falling three weeks running while click-through climbs. Its own analyst says conversion rates are at record lows. ROAS is holding, and Google is quietly taking share.",
-  "body": [
-   "Cost has stopped being the headline. In Northbeam's Media Buyer Index for the week ending 1 November, Meta CPM moved -0.11% week over week and CPC fell 4.87%. CPMs are still about 24% above last year on Northbeam's weekly chart, but the week-to-week climb has paused for now.",
-   "Conversion is where it's slipping. Meta's conversion rate fell in each of the last three weekly readings: -1.63% (w/e 18 Oct), -2.88% (w/e 25 Oct) and -5.05% (w/e 1 Nov). Over the same three weeks click-through rose each time, by 5.35%, 2.17% and 4.86%. In the latest week new-customer CAC rose 1.50%.",
-   "Northbeam's Bryan Bumgardner reads the same pattern across about $6B of spend from 1,000 Northbeam customers: Meta conversion rates are at record lows while ROAS is better than ever. His explanation is that Meta now optimises toward clicks, which sends more, less-qualified traffic to the site. The index agrees on the ROAS side: Meta ROAS was up in all three weeks (+0.66%, +3.85%, +1.54%).",
-   "Google is picking up the slack. Its budget share in the index rose from 16.51% (w/e 18 Oct) to 18.00% (w/e 1 Nov), while Meta's slipped 0.74 points to 55.25% in the latest week. Google also opened Promotion Mode in beta, which lets Search and Performance Max campaigns lower their target ROAS for sales running 3 to 14 days.",
-   "What to do: treat the landing page as the Black Friday lever, because more clicks are reaching it and fewer are converting. Send new-customer signals back to Meta so it can find buyers, not just clickers. And keep a Shopify baseline for conversion rate, since Meta's on-device measurement switches on 12 November and will lift reported conversions for reasons unrelated to the site."
-  ],
-  "sources": [
-   [
-    "Northbeam Media Buyer Index, w/e 18 Oct to 1 Nov",
-    "#nb-channels"
-   ],
-   [
-    "Northbeam, Black Friday Survival Guide (w/e 1 Nov index)",
-    "https://themediabuyer.northbeam.io/p/northbeam-s-black-friday-survival-guide-2026-edition"
-   ],
-   [
-    "Bryan Bumgardner on X, 5 Nov",
-    "https://x.com/BryanBumgardner/status/2118318914426081553"
-   ],
-   [
-    "Northbeam weekly Meta CPM chart",
-    "#nb-meta"
-   ],
-   [
-    "Direct to Consumer, Google Promotion Mode",
-    "https://www.directtoconsumer.co/newsletter/google-promotion-mode-ai-shopping-bfcm-cro"
-   ],
-   [
-    "Common Thread, on-device measurement",
-    "https://commonthreadco.com/blogs/coachs-corner/meta-is-adding-on-device-pixel-measurement-on-november-12-what-every-ecommerce-brand-must-check-before-bfcm"
-   ]
-  ],
-  "to": "#nb-channels",
-  "toLabel": "Northbeam channel index"
  }
 ]

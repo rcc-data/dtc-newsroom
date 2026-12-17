@@ -4,9 +4,292 @@
    "id": "2026-12-14",
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "title": "Meta's outage muddies the last shipping week before Christmas",
-   "dek": "Orders at the most Meta-reliant brands ran about 31% below trend in the first hour of the 14 December outage, per data from 145 stores. USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December for the lower 48. Triple Whale's median Meta CPM for $1M to $10M brands passed $20 in the 30 days to 13 Dec, up in all 12 industries, while Meta ROAS held at 2.20x. AppLovin has offered about $1.5 billion for Criteo, and Google's 500 x 500 pixel image minimum starts on 31 January.",
+   "title": "Shipping cutoffs arrive and the plan turns to Q5",
+   "dek": "USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December for the lower 48. Triple Whale's median Meta CPM has levelled off at $20.18 in the 30 days to 16 Dec, but the median click now costs $0.82 and Meta ROAS is holding at 2.20x. Google's paid click growth slowed to 8% in Q3 while cost per click rose 4%. Meta's 14 December outage still muddies the week's numbers, and Google's 500 x 500 pixel image minimum starts on 31 January.",
    "items": [
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-google-clicks-1217",
+     "date": "2026-12-17",
+     "impact": 2,
+     "topics": [
+      "Google",
+      "Benchmarks"
+     ],
+     "lib": "dtcnl-20261217",
+     "label": "Google search",
+     "headline": "Google's paid click growth slowed to 8% as cost per click rose 4%",
+     "take": "Alphabet's paid clicks grew 8% in Q3, down from 13% in each of the two quarters before, per Digiday as cited by Direct to Consumer. Clicks are still growing, just more slowly. Digiday says AI answers are absorbing some queries, yet none of the agency executives it spoke to said clients were cutting search budgets.",
+     "figs": [
+      "Clicks +8%",
+      "Was +13%",
+      "CPC +4%"
+     ],
+     "why": "Split branded from nonbranded search and check whether new-customer volume is keeping pace with ROAS. A healthy blended ROAS can hide branded clicks doing most of the work, so settle that before setting January search budgets.",
+     "url": "https://www.directtoconsumer.co/newsletter/q5-playbook-shopify-buy-again-search-ads",
+     "src": "Direct to Consumer newsletter, 17 Dec 2026 (per Digiday)",
+     "stat": {
+      "value": "+8%",
+      "label": "growth in Google's paid clicks, Q3 2026",
+      "sub": "Down from +13% in Q1 and Q2; CPC +4%"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-short-titles-1217",
+     "date": "2026-12-17",
+     "impact": 2,
+     "topics": [
+      "Google",
+      "AI"
+     ],
+     "lib": "dtcnl-20261217",
+     "label": "Merchant Center",
+     "headline": "Google will shorten product titles on YouTube and Discover automatically",
+     "take": "Automated Short Titles are coming to Merchant Center. Google says short titles lift clicks by 5.5% on average, and Search Engine Land adds that extra clicks may not become orders. Search and Product Listing Ads titles stay as they are, and you can turn the feature off.",
+     "figs": [
+      "Clicks +5.5%, says Google",
+      "YouTube and Discover",
+      "Can be turned off"
+     ],
+     "why": "Check your bestsellers' short titles for lost detail such as pack size or dimensions. Judge the change on orders, not clicks: the 5.5% is Google's own figure.",
+     "url": "https://www.directtoconsumer.co/newsletter/q5-playbook-shopify-buy-again-search-ads",
+     "src": "Direct to Consumer newsletter, 17 Dec 2026 (per Search Engine Land)",
+     "stat": {
+      "value": "+5.5%",
+      "label": "clicks from short product titles, on average",
+      "sub": "Google's own figure; YouTube and Discover only"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-pinterest-q5-1217",
+     "date": "2026-12-17",
+     "impact": 2,
+     "topics": [
+      "Benchmarks",
+      "Creative"
+     ],
+     "lib": "dtcnl-20261217",
+     "label": "Q5",
+     "headline": "Pinterest says its CPMs ran 32% lower in last year's Q5",
+     "take": "Pinterest reports that last year's Q5 effective CPMs were 32% below its October 2025 to January 2026 average. It also says 63% of vision boards are created in December, and that people there switch from gifting to planning after Christmas.",
+     "figs": [
+      "CPM 32% lower",
+      "Last year's Q5",
+      "63% of boards in Dec"
+     ],
+     "why": "If you already run Pinterest, move from gift guides to planning and routine creative after the cutoff. This is Pinterest's own historical figure, so watch your actual CPM before adding budget, and don't assume the same drop on Meta.",
+     "url": "https://www.directtoconsumer.co/newsletter/q5-playbook-shopify-buy-again-search-ads",
+     "src": "Direct to Consumer newsletter, 17 Dec 2026 (per Pinterest)",
+     "stat": {
+      "value": "-32%",
+      "label": "Pinterest effective CPM in last year's Q5",
+      "sub": "Against its Oct 2025 to Jan 2026 average"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-q5-selfgift-1217",
+     "date": "2026-12-17",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "Creative"
+     ],
+     "lib": "dtcnl-20261217",
+     "label": "Q5",
+     "headline": "Meta: 74% of holiday shoppers keep buying after the season ends",
+     "take": "Meta says competition for ad space may ease from late December to mid-January. In its November 2025 Ipsos survey, 83% of people who find gifts on social said they buy for themselves, against 67% of holiday shoppers overall. In Jon Loomer's 30-day test at $25 a day per ad set, Advantage+ audience drove the most lead signups and lookalikes the fewest.",
+     "figs": [
+      "74% keep shopping",
+      "83% self-gift",
+      "Loomer: lookalikes last"
+     ],
+     "why": "Swap the hook on a holiday winner for self-gifters, and schedule budget increases now rather than making big edits that can restart learning. Loomer tested free signups, not purchases, so run your own Advantage+ against lookalike split on cost per new customer.",
+     "url": "https://www.directtoconsumer.co/newsletter/q5-playbook-shopify-buy-again-search-ads",
+     "src": "Direct to Consumer newsletter, 17 Dec 2026 (Meta, Jon Loomer)",
+     "stat": {
+      "value": "74%",
+      "label": "of holiday shoppers keep shopping after the season ends",
+      "sub": "Per Meta"
+     }
+    },
+    {
+     "pub": "Triple Whale",
+     "to": "#triplewhale",
+     "id": "tw-1217-cpc",
+     "date": "2026-12-17",
+     "impact": 2,
+     "topics": [
+      "Benchmarks",
+      "Meta"
+     ],
+     "lib": "tw-weekly",
+     "label": "Benchmarks",
+     "headline": "Meta CPMs level off near $20, but the median click keeps getting dearer",
+     "take": "Triple Whale's 17 Dec snapshot ($1M to $10M brands, 30 days to 16 Dec) has the middle of 12 industry medians at $20.18, against $20.23 on 14 Dec, though CPM still rose in 10 of the 12. Median Meta CPC went from $0.80 to $0.82, up in 11 of 12. Meta ROAS held at 2.20x.",
+     "figs": [
+      "Meta CPM $20.18",
+      "Meta CPC $0.82",
+      "Meta ROAS 2.20x"
+     ],
+     "why": "No sign yet of cheaper auctions after the shipping cutoffs, because this window still holds all of Cyber Week. Use your own daily CPM to decide when to add January budget, and keep bids tied to CPA and new-customer ROAS.",
+     "url": "https://benchmark.triplewhalelabs.com/",
+     "src": "Triple Whale benchmarks, snapshot of 17 Dec 2026",
+     "stat": {
+      "value": "$0.82",
+      "label": "median Meta cost per click, 30 days to 16 Dec",
+      "sub": "$1M to $10M brands; $0.77 on 7 Dec"
+     },
+     "chart": {
+      "title": "Median Meta CPC across 12 industries, Triple Whale $1M to $10M brands (trailing 30 days)",
+      "views": [
+       {
+        "label": "Meta CPC",
+        "type": "line",
+        "unit": "$",
+        "labels": [
+         "3 Dec",
+         "7 Dec",
+         "10 Dec",
+         "14 Dec",
+         "17 Dec"
+        ],
+        "series": [
+         {
+          "name": "Median Meta CPC",
+          "data": [
+           0.76,
+           0.77,
+           0.78,
+           0.8,
+           0.82
+          ],
+          "color": "meta"
+         }
+        ]
+       }
+      ]
+     },
+     "points": [
+      "Snapshot of 17 Dec 2026: trailing 30 days, 17 Nov to 16 Dec, $1M to $10M revenue brands, any AOV",
+      "Travel accessories ($21.17 to $20.70) and food and beverage ($21.22 to $21.18) were the two industries where Meta CPM fell",
+      "Median of the 12 industry medians; Google ROAS 5.39x, from 5.36x on 14 Dec",
+      "The window includes the Meta outage of 14 Dec"
+     ]
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-gemini-deals-1216",
+     "date": "2026-12-16",
+     "impact": 2,
+     "topics": [
+      "Google",
+      "AI"
+     ],
+     "lib": "dtcnl-20261216",
+     "label": "AI shopping",
+     "headline": "Google's new Gemini agent can watch for a deal and then check out",
+     "take": "It launched on 15 December in the U.S., Canada, Australia and South Korea, per Google as cited by Direct to Consumer. Google Pay checkout is U.S. only for now. No usage figures were given.",
+     "figs": [
+      "4 countries, incl. Canada",
+      "Checkout: U.S. only"
+     ],
+     "why": "A deal-watching agent acts on the price it can read. Keep sale prices, dates and stock identical in your feed and on your product pages before Boxing Day, and test one product yourself.",
+     "url": "https://www.directtoconsumer.co/newsletter/lemme-acquisition-cutoff-day-homepage-celebrity-holiday-ads",
+     "src": "Direct to Consumer newsletter, 16 Dec 2026 (per Google)",
+     "stat": {
+      "value": "4",
+      "label": "countries at launch, including Canada",
+      "sub": "Google Pay checkout is U.S. only"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-chatgpt-dots-1216",
+     "date": "2026-12-16",
+     "impact": 1,
+     "topics": [
+      "AI",
+      "Measurement"
+     ],
+     "lib": "dtcnl-20261216",
+     "label": "AI shopping",
+     "headline": "Shoppers can let ChatGPT buy from Shopify stores within a preset limit",
+     "take": "In ChatGPT's dots, a shopper picks the store, the payment method, a spending limit and how often it resets. Dots can then buy without asking each time, per Shopify. The Shopify admin won't show which orders came that way.",
+     "figs": [
+      "Preset spending limit",
+      "Not flagged in admin"
+     ],
+     "why": "Expect a blind spot: agent order counts will miss these purchases. Keep price, stock and returns details accurate, and don't read a flat agent-order line as no demand.",
+     "url": "https://www.directtoconsumer.co/newsletter/lemme-acquisition-cutoff-day-homepage-celebrity-holiday-ads",
+     "src": "Direct to Consumer newsletter, 16 Dec 2026 (per Shopify)",
+     "stat": {
+      "value": "0",
+      "label": "of these orders flagged in the Shopify admin",
+      "sub": "Shopify shows no marker for preapproved dots purchases"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-bofa-nov-1216",
+     "date": "2026-12-16",
+     "impact": 1,
+     "topics": [
+      "Benchmarks"
+     ],
+     "lib": "dtcnl-20261216",
+     "label": "Consumer",
+     "headline": "Shoppers bought about 8% more often in November but spent less each time",
+     "take": "Bank of America's card data has spending per household up 4.7% year over year, excluding gas. Transactions rose just over 8% while the average transaction dipped about 1%. Lower-income households led at 5.9%, and their spending at non-store retailers jumped about 17%.",
+     "figs": [
+      "Spend +4.7%",
+      "Transactions +8%",
+      "Average size -1%"
+     ],
+     "why": "Compare your own November order count with AOV. If AOV is slipping, test value bundles and clear price framing before a deeper discount. This is one bank's customers, so treat it as direction.",
+     "url": "https://www.directtoconsumer.co/newsletter/lemme-acquisition-cutoff-day-homepage-celebrity-holiday-ads",
+     "src": "Direct to Consumer newsletter, 16 Dec 2026 (per Bank of America)",
+     "stat": {
+      "value": "+4.7%",
+      "label": "card spending per household, November",
+      "sub": "Year over year, excluding gas"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-lemme-1216",
+     "date": "2026-12-16",
+     "impact": 1,
+     "topics": [
+      "Benchmarks"
+     ],
+     "lib": "dtcnl-20261216",
+     "label": "Deals",
+     "headline": "Lemme sells for a reported $1 billion, four years after launching three gummies",
+     "take": "The Quality Group has signed a deal for the supplement brand. Terms weren't disclosed; industry sources told WWD it is worth $1 billion. Lemme projects more than $300 million in gross 2026 revenue and says it has been profitable since launch, adding Ulta in 2023, Target in 2024 and Walmart this year.",
+     "figs": [
+      "Reported $1bn",
+      "$300M+ gross 2026 revenue"
+     ],
+     "why": "The useful part is the pacing: three products first, then one big retailer at a time. If retail is in your 2027 plan, set how you will measure store sales driven by Meta before the first launch.",
+     "url": "https://www.directtoconsumer.co/newsletter/lemme-acquisition-cutoff-day-homepage-celebrity-holiday-ads",
+     "src": "Direct to Consumer newsletter, 16 Dec 2026 (per WWD)",
+     "stat": {
+      "value": "$1bn",
+      "label": "reported price for Lemme",
+      "sub": "Terms not disclosed; industry sources via WWD"
+     }
+    },
     {
      "id": "app-criteo",
      "date": "2026-12-16",

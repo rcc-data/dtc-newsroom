@@ -1,0 +1,169 @@
+Q5 Playbook, Shopify Buy Again & Search Ads
+https://www.directtoconsumer.co/newsletter/q5-playbook-shopify-buy-again-search-ads
+2026-12-17
+
+Good morning.
+If your to-do list looks like that before the break, same.
+Here’s what you’ll read in today’s newsletter:
+🔁 Shopify’s Buy again button now remembers the details
+🔎 Why Google’s paid click growth is slowing as costs creep up
+🧠 Five ways to win Q5 while everyone else naps
+📧 Would your subscribers open this without a coupon?
+But first… 👇
+---
+🏔️ We're buying dinner for 30 Salt Lake City founders
+Before we dive into today's issue, a quick invite if you're building a DTC brand in Utah.
+On
+January 21
+, we're bringing DTC Dines to town for an invite-only dinner with
+30 founders and senior operators
+. You show up around 6:30, grab a drink, and spend the night with people who get the exact stage you're at.
+No speeches, no pitches, and no agenda
+.
+We've hosted these in Vancouver, LA, and Austin this year, and
+every single one hit a waitlist.
+We curate every seat to keep the table worth your night, and
+dinner and drinks are on us
+. 🍴
+Request your seat
+---
+🔁 Shopify’s Buy again button now remembers the details
+When a customer clicks “Buy again” in their account, Shopify now carries more of the original order into the new cart, per
+Shopify
+.
+Three things stand out.
+Subscriptions
+keep their selling plan and pricing.
+Customizations
+like engravings, monograms, and gift messages come along, and add-ons such as gift wrapping or warranties stay attached to their parent item.
+Stock changes
+show up in a summary before the cart, whether something is sold out, low on stock, or no longer available.
+A few edge cases are covered too. If a selling plan is gone, the item is left out instead of added as a one-time purchase. Add-ons are skipped if their parent item is out of stock, and orders with more than 100 line items can now be reordered.
+The update is automatic for stores with Buy again enabled in checkout settings. If you sell refills, subscriptions, or personalized items,
+check that yours is on
+.
+🔎 Search ads are getting the shrinkflation treatment
+Google’s paid click growth slowed to 8% in Q3, down from 13% in each of the previous two quarters. That’s slower growth, not fewer clicks. Alphabet says searches are growing at their fastest pace in five years, and cost per click rose 4% in Q3, per
+Digiday
+.
+Digiday’s name for it is “search shrinkflation.” You pay a bit more per click, and Digiday says AI answers are absorbing some of the queries ads used to catch. None of the agency execs on its call said clients were cutting search budgets.
+One agency exec told Digiday search still delivers healthy ROAS because it’s “a bottom funnel catch,” while clients keep asking why fewer customers come through. That’s why we’d
+split branded and nonbranded search
+and check whether new customer volume is keeping pace with ROAS.
+📌 New year, cheaper CPMs?
+Pinterest says 63% of vision boards are created in December, and that after Christmas people there switch from gifting to planning. It also reports that
+last year’s Q5 effective CPMs were 32% lower than its October 2025 to January 2026 average
+. That’s historical performance, so keep an eye on your own auction costs.
+If you’re staying live,
+lead with planning, not gifting
+. A cookware brand could trade its gift guide for a weeknight meal-prep Pin.
+🛒 Google Shopping clicks, no sales? Run this checklist
+@blvckledge
+posted a checklist for Google Shopping campaigns that get clicks but don’t convert. Here are three places to start.
+Start with the feed
+. Put the main keyword and key attributes in the first 30 to 40 characters of each title, fill in every relevant feed attribute, and make sure store and product ratings are showing.
+Then follow the money
+. Split branded traffic from prospecting and add negatives for high-spend, low-converting search terms. The post’s rule of thumb is to fold in campaigns that don’t get at least one or two sales a day.
+Last, match the search
+. Someone searching for a refill should land on the refill, not a generic product page.
+The post also suggests keeping one promotion live at all times, a call to weigh against your margins.
+Speaking of turning clicks into sales, here’s a promo mechanic to test.
+🎯
+---
+💸 What could a $100K giveaway do for your conversion rate?
+Discounts get shoppers over the line, but they also eat your margin and train customers to wait for the next sale.
+Bundle will run a
+free sales funnel audit
+on your store to find where shoppers drop off, then recommend promo mechanics that lift conversion and full-price sales.
+You also get
+100 free entries
+to launch a
+$100K+ giveaway
+. Bundle funds the prizes, so there's no big prize bill, and
+once the free entries run out, it's just $2 per order
+.
+Claim your 100 free entries
+---
+🧠 Five ways to win Q5 while everyone else naps
+Santa clocks out on Dec. 25. Shoppers don’t.
+They’re hunting deals, redeeming gift cards, and spending holiday cash on themselves.
+Meta says
+74% of holiday shoppers keep shopping after the season ends, and that late December to mid-January stretch is called Q5. Brands that stay active as holiday campaigns wind down may face less competition for ad space.
+1. ⏱️ Schedule your spend, then stop tinkering
+New ad sets need time to learn who responds, and Meta says
+big edits can send one back into the learning phase
+. Step away from the dashboard. 🙈
+✨ Schedule your budget bumps
+.
+Budget scheduling
+plans a temporary increase around a real selling window, and it needs a daily budget. Say an eveningwear brand raises spend ahead of New Year’s Eve, then lets it drop after the shipping cutoff. Set the cutoff first, so you’re not promoting an outfit that can’t arrive in time.
+You can also
+schedule individual ads
+in Advantage+ sales campaigns so time-sensitive offers start and stop on their own. If your January sale ends Sunday, set the end time now.
+2. 🧪 Test Advantage+ audience against your lookalikes
+Advantage+ audience lets Meta look beyond the shoppers you name, but is it better than your lookalikes?
+Jon Loomer
+put it head-to-head with detailed targeting and lookalikes.
+He ran a 30-day A/B test in Meta’s Experiments tool at $25 a day per ad set. For his lead magnet signups,
+Advantage+ audience drove the most registrations and lookalikes the fewest
+, though he says the results aren’t universal.
+✨ Run your own split
+. Put Advantage+ audience up against your best lookalike, keep the creative, offer, and budget the same, and compare cost per new customer, not clicks.
+3. 🎀 Rework your holiday creative for new motives
+After Christmas, the reason to buy changes. In Meta’s November 2025 Ipsos survey,
+83% of social shoppers
+(Meta’s term for people who find gifts on social) said they buy gifts for themselves, versus 67% of holiday shoppers overall.
+Match the creative to the motive. Deal hunters want the savings and deadline up front, self-gifters want to see what a gift card could buy, and new-routine shoppers want the product tied to a specific New Year’s goal.
+Solo Stove is a good model for self-gifters. Solo Brands CEO John Merris
+told Modern Retail in 2022
+that the brand shifts from gifting to “Get what you really wanted” between Christmas and New Year’s, and keeps promotions steady instead of discounting deeper late in the month.
+✨ Remix what already worked
+. Swap the hook or offer on a holiday winner to fit the new motive, like a fashion creator restyling a popular holiday purchase with accessories shoppers can add for themselves.
+4. 🧲 Build audiences from holiday buyers and recipients
+Holiday gifting puts your product in front of potential new customers, so follow up.
+✨ Build the next-purchase audience
+. Create a Custom Audience from holiday buyers and show them a refill or a complementary product. Reach recipients once they raise a hand through an opt-in or another measurable interaction. Visits to your returns, exchange, or gift card balance pages count too, and
+SEJ’s Tony Adam suggests
+building audiences from those URLs.
+Returns season is a sales chance too, so
+offer an exchange before a refund
+. Untuckit shows how. For the 2022 holidays, it swapped its return questionnaire for a fit finder that recommends a different shirt, and CEO Aaron Sanandres
+told Modern Retail
+the share of customers choosing exchanges over straight returns was rising.
+5. 📏 Use Q5 to pick January’s creative winner
+Q5 is a short window to find a creative winner before your January evergreen campaigns. Can a short product demo beat a static image with the same offer?
+✨ Set the rules before you launch
+. Keep the audience and offer the same, pick one success metric first, like cost per purchase, and judge the test against it. Bring the winning creative into your January campaigns and see whether it holds up as shopping behavior returns to normal.
+💡 Your move
+. Before the break, lock in your budget and ad dates, prep creative for self-gifters, and pick the one number you’ll judge your tests by.
+---
+📧 Would your subscribers open this without a coupon?
+British menswear brand Percival sells a jacket by telling a story first. Its Aug. 6 email for the Irish Exit collection opens with the idea (“Slip out before anyone notices, and look effortlessly good doing it.”), then takes readers to a hotel shoot on the Northern Irish coast. The jackets and shirts come after that.
+It even admits the knits are on hold until the temperatures drop a little lower.
+Images: Percival.
+The story keeps going on Percival’s site. The
+Irish Exit lookbook
+adds a “quick geography lesson” on the Victorian hotel where it shot, then walks through the drop. Its blog,
+The Perci Rag,
+is stocked with fit and fabric guides, from the Broad-Shouldered Guide to the Raw Denim Fabric Guide.
+Our take? It’s still a launch email, and a good one. The story gets top billing, holding back the knits until shoppers need them feels considered, and the useful stuff sits a click away.
+Robert Cialdini calls this reciprocity in Influence. Give first, and people feel inclined to give back.
+His site describes
+a Cornell experiment where people handed a free Coke bought roughly twice as many raffle tickets as people who weren’t.
+To try it, flag the sends that were only a promo, then ask what your audience would actually want to learn. A cookware brand could share seasonal recipes, a skincare brand could explain ingredients, and a coffee brand could teach brewing.
+Judge editorial sends by clicks, unsubscribes, and the purchases that follow in the next few days, not only revenue from the send itself.
+Jordan from
+Pilothouse
+suggests putting one of those on a schedule, like every other Thursday, so subscribers have something to look forward to.
+Look at your next four sends. Which one would subscribers still open without a discount?
+---
+🏙️ NYC’s surveillance pricing ban is now law, but it doesn’t start until Dec. 12, 2027
+. The law bars companies from using personal data to set individual prices, with civil penalties of up to $1,000 per violation, per the
+Mayor’s Office
+. The start date is one year after enactment, per the
+Council’s bill text
+. Real discounts, coupons, and loyalty programs are still allowed. If you personalize prices by shopper data, use the year to check how that plays for New York City customers.
+✂️ Google takes the scissors to product titles
+. Automated Short Titles are coming to Merchant Center and shorten titles on YouTube and Discover only. Google says short titles lift clicks 5.5% on average, per
+Search Engine Land
+, which adds that extra clicks may not turn into orders. Search and Product Listing Ads titles stay as they are, and you can turn the feature off. Check that your bestsellers still say “two-pack” or the size.

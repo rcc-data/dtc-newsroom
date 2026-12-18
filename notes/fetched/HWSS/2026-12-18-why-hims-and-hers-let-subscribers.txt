@@ -1,0 +1,38 @@
+Why Hims & Hers Let Subscribers Drop by 100,000
+https://newsletter.curtishowland.com/p/why-hims-and-hers-let-subscribers
+2026-12-18
+The Hims & Hers CEO pulled back on weight loss marketing right after a record stretch of sign-ups. He’s fixing the offer first and spending again by the new year.
+
+Hims & Hers ended last quarter with about 100,000 fewer subscribers than it started with. The stock fell 17% the next day.
+Their CEO, Andrew Dudum, on the earnings call: “That’s a trade we will make every time.”
+Business fundamentals > KPIs.
+What He Gave Up
+Weight loss was where the growth was. In May their CFO said weight loss alone was on track to add more than 100,000 new subscribers a month, and the first half of the year brought record sign-ups.
+Then in Q3 they pulled back on US weight loss marketing anyway. Total marketing went from $262M to $247M while revenue grew to $890M:
+Subscribers went from 2.89M to 2.79M:
+The CFO gave two reasons for the drop. They held back US weight loss marketing, and they moved their overseas brands onto the Hims & Hers name. The first one is the trade Dudum was talking about.
+And they told investors Q4 could be another tough quarter for subscribers.
+The Offer Wasn’t Finished
+Demand wasn’t the problem. Dudum called the demand for Wegovy massive.
+The business wasn’t ready for the spend:
+Patients kept asking for Lilly’s drugs by name, like Zepbound vials. Hims didn’t have them yet
+Multi-month subscriptions weren’t launched
+No starter packs or pricing offers built to help people stick with the therapy
+Those are the things that keep a customer. The CFO said that in their older categories, routing people to more products and longer plans raised retention and lowered CAC.
+So a customer acquired in September, before any of that existed, costs more and leaves sooner.
+On the November call, Dudum said he didn’t want to burn cash on customers like that when they could do it the right way 45 days out.
+The timing helps too. January is when weight loss demand peaks, and Q1 is historically one of their heaviest quarters for new subscribers. That’s when they lean back in. Meanwhile they’re putting heavy marketing behind the Hims & Hers brands in the UK and Germany.
+Before You Spend
+You probably have your own version of the Hims list.
+For the spend itself, I use the model from
+The First Customer P&L
+. It gives you a max new customer CAC and one of two signals: room to scale, or CPA constrained.
+Most brands do this backwards. They spend because they want the number to go up, and plan to fix the business later.
+Fix the business first. Spend once you have the right structure, not before. Spend once the spend is profitable.
+He took an L to do that.
+Curtis
+Sources:
+Hims & Hers Q3 2026 earnings call transcript (Motley Fool, via Webull)
+Hims & Hers Q3 2026 results (8-K)
+Q1 2026: on track for 100,000+ weight loss subscribers a month (Fierce Healthcare)
+Stock down 16.6% the session after the report (Trefis)

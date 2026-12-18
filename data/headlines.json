@@ -10,6 +10,89 @@
     {
      "pub": "Direct to Consumer",
      "to": "#dtcnl",
+     "id": "dtcnl-muse2-1218",
+     "date": "2026-12-18",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "Creative",
+      "AI"
+     ],
+     "lib": "dtcnl-20261218",
+     "label": "Meta creative",
+     "headline": "Meta's Muse Video 2 will make 30-second ads with synced audio for Advantage+",
+     "take": "Meta launched Muse Image 2 and Muse Video 2 on 16 December to power image generation in Advantage+ creative and video in Ads Creative Studio. Muse Video 2 stitches scenes and uses image or video references to keep characters and style consistent. Meta has not given a rollout date for the ad tools.",
+     "figs": [
+      "30-second clips",
+      "Synced audio",
+      "No rollout date"
+     ],
+     "why": "When it reaches your account, test Muse variations against your own footage in a separate ad set rather than letting them mix in by default. Keep the offer and the product shot yours; generated scenes are what everyone else will have too.",
+     "url": "https://www.directtoconsumer.co/newsletter/kylie-cosmetics-brand-breakdown-meta-muse-amazon-discounts",
+     "src": "Direct to Consumer newsletter, 18 Dec 2026 (per Meta)",
+     "stat": {
+      "value": "30 sec",
+      "label": "length of a Muse Video 2 clip",
+      "sub": "With synced audio; no Ads Manager date yet"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-retail-sales-1218",
+     "date": "2026-12-18",
+     "impact": 1,
+     "topics": [
+      "Benchmarks"
+     ],
+     "lib": "dtcnl-20261218",
+     "label": "Consumer demand",
+     "headline": "US retail sales rose 6.2% in November but were flat on October",
+     "take": "The Census Bureau's advance estimate puts November retail and food services sales at $748.7 billion, up 6.2% from a year ago and flat from October. Excluding gas stations, sales rose 0.5% month over month, per AP. The figures are advance estimates and not adjusted for inflation.",
+     "figs": [
+      "$748.7B",
+      "+6.2% YoY",
+      "Flat MoM"
+     ],
+     "why": "Demand is up on last year in nominal terms, so judge December against the same weeks of 2025 rather than against November. Inflation eats part of the 6.2%.",
+     "url": "https://www.directtoconsumer.co/newsletter/kylie-cosmetics-brand-breakdown-meta-muse-amazon-discounts",
+     "src": "Direct to Consumer newsletter, 18 Dec 2026 (per US Census Bureau and AP)",
+     "stat": {
+      "value": "+6.2%",
+      "label": "US retail sales, November 2026 vs a year ago",
+      "sub": "$748.7B; flat from October; advance, nominal"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
+     "id": "dtcnl-amazon-qty-1218",
+     "date": "2026-12-18",
+     "impact": 1,
+     "topics": [
+      "Amazon"
+     ],
+     "lib": "dtcnl-20261218",
+     "label": "Amazon pricing",
+     "headline": "Amazon's business-only quantity discounts go public on 15 January",
+     "take": "From 15 January 2027 Amazon will show quantity discounts to every US customer, not only Amazon Business buyers. Eligible multi-unit orders priced at least 5% below the single-unit price get an average FBA fee discount of $0.61 per unit. Business-only tiers already set go public that day, per Engin8.",
+     "figs": [
+      "15 Jan 2027",
+      "5% below single-unit",
+      "$0.61 FBA fee off"
+     ],
+     "why": "Pull your current Business tiers before 15 January and decide which you are happy for every shopper to see. Deleting a tier removes it for Business buyers too.",
+     "url": "https://www.directtoconsumer.co/newsletter/kylie-cosmetics-brand-breakdown-meta-muse-amazon-discounts",
+     "src": "Direct to Consumer newsletter, 18 Dec 2026 (per Amazon and Engin8)",
+     "stat": {
+      "value": "$0.61",
+      "label": "average FBA fee discount per unit on qualifying multi-unit orders",
+      "sub": "From 15 Jan 2027, all US customers"
+     }
+    },
+    {
+     "pub": "Direct to Consumer",
+     "to": "#dtcnl",
      "id": "dtcnl-google-clicks-1217",
      "date": "2026-12-17",
      "impact": 2,

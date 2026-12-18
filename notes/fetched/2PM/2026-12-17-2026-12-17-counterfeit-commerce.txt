@@ -1,0 +1,288 @@
+Super Memo: Counterfeit Commerce
+https://2pml.com/2026/12/17/counterfeit-commerce/
+2026-12-17
+
+Super Memo
+The culture of fast money has Shopify in its crosshairs. HQ is responding firmly but, so far, it has not been enough.
+On December 5, Shopify President Harley Finkelstein
+published a short greeting
+on X: “Good morning to all the legit ecom bros putting in the work.”
+The post earned more than 1,200 likes, and it said something about the moment whether or not that was the intent. When the president of the most important company in online retail feels the need to specify which merchants he is greeting, it is fair to assume that the other kind has become difficult to ignore.
+Between 2019 and 2026, the term eCom bro has evolved, and there is a sociological element to it. What once alluded to a collective now alludes to a classification of entrepreneur. The collective was a group of operators (I was among them) who had shipped packages, negotiated distribution deals, and led performance marketing efforts long before any of them had an audience. The classification is a product of its time, and we live in the time of fast and easy money.
+If you spend any time on the eCommerce side of X, you have seen the new version. In many cases, today’s eCom bro has never held inventory. He learned the business from a course or from his timeline and he posts screenshots of his daily revenue. To him, a store is a position to be entered and exited. The thesis is a simple one: in a culture of crypto, gambling, porn, and everything else, the passion to get rich quick has Shopify in its crosshairs. HQ is doing what it can, and doing so firmly, but it has not yet been enough.
+A Culture of Fast Money
+To put the culture into perspective, Americans wagered
+$166.9 billion
+with regulated sportsbooks in 2025. Prediction markets grew from less than $5 billion in monthly volume in September 2025 to
+about $24 billion in April 2026
+, and sports accounted for 80% of the volume on Kalshi. Researchers at Bank of America found that
+two in five members of Gen Z consider sports betting an investment
+. OnlyFans processed a reported
+$7.8 billion
+in payments in the fiscal year that ended in November 2025. Crypto arrived before all of it and supplied much of the vocabulary.
+The time of fast and easy money
+United States unless noted
+$166.9B
+wagered with regulated sportsbooks in 2025.
+American Gaming Association
+$24B
+a month on prediction markets by April 2026, from under $5 billion seven months earlier.
+Pew Research Center
+2 in 5
+members of Gen Z who consider sports betting an investment.
+Bank of America, via Fortune
+$7.8B
+in reported OnlyFans payments worldwide, fiscal year ended November 2025.
+IBTimes UK
+These are different industries with the same young customer, and that customer has learned from each of them that there is a faster route to money than a career and that it is available on a phone. Each one is built around a number that its user checks again and again. I would argue that eCommerce now belongs on that list, and that those of us who have spent our careers in the industry have been slow to say so. A store can be built in an afternoon, traffic can be bought by the hour, and the order notification on a founder’s phone is a small reward that arrives at unpredictable intervals, like everything else on that list.
+In
+No. 347: An Analysis of Wayfair
+, I wrote that Wayfair pioneered dropshipping arbitrage and that its rise reflected “a few technical marketing advantages that worked until they did not.” The eCom bro runs a smaller version of the same model: no inventory, purchased traffic, and thin margins. The difference is in what happens when the arbitrage closes. Wayfair was a public company and it responded by restructuring. An anonymous operator with no brand to protect has other options, and they are the same behaviors that Rohit Mishra, the Shopify vice president who leads payments product,
+listed in May
+as the signals that trigger enforcement: fabricated reviews, subscription terms hidden in the fine print, and orders that never arrive. This month’s examples add two more: digital files sold beneath photographs of physical products and, at the far end, complete copies of another company’s store.
+Why Shopify Is the Target
+Shopify is in the crosshairs because it is the best tool available. The platform pairs a checkout that consumers trust with the lowest barrier to entry in retail, and the company’s own reporting shows how low that barrier has become. According to its
+Entrepreneur Effect
+report, 1.2 million stores made a first sale in 2025, a store on the platform makes its first sale every 26 seconds, and 43% more stores now reach that sale within a day of signing up than did in 2022. Over Black Friday and Cyber Monday,
+more than 25,500 entrepreneurs
+made their first sale, an increase from
+15,800
+the year before.
+First sales over Black Friday and Cyber Monday
+Entrepreneurs making a first sale on Shopify. Source:
+Shopify
+2025
+15,800
+15,800
+2026
+25,500+
+25,500+
+1.2M
+stores that made a first sale in 2025
+26 sec
+between first sales on the platform
++43%
+more stores reaching a first sale within a day of signing up than in 2022.
+The Entrepreneur Effect
+Shopify deserves a tremendous amount of credit for these numbers, and most of the founders I admire started exactly this way. The difficulty is that the same tools that help an honest founder reach a first customer within a day are available to the operator who is only there for the payout. And when Shopify removes that operator, he tends to treat the removal as content. In early December, one post that described a Shopify Payments ban as the best thing that had happened to a store, while promoting the third-party checkout that replaced it,
+drew more than 200 replies
+.
+Maude’s December
+Maude is the type of brand that Shopify was built to serve. Founder Éva Goicochea has operated the intimate wellness company on the platform since 2018, and Shopify’s own enterprise blog has published
+a feature on how Maude is changing its category
+. On December 10, she sent customers
+a holiday email
+with an unusual purpose. Over the prior week, her team had discovered fraudulent websites posing as Maude, complete with its products and its photography. She asked customers to buy only from getmaude.com and to check the address on any sponsored search result before clicking.
+That same day, she
+took the issue to LinkedIn
+to get the attention of Shopify and Google, tagging Finkelstein and Mishra by name. What began as a search for impersonators had, in her account, become something larger: what appears to be a single operator targeting several brands, running multiple storefronts on Shopify, and buying sponsored placements on Google to reach its victims. She spent most of two weeks tracing the connections between domains, merchant accounts, and payments. She reported the stores to registrars, hosting providers, Google, Microsoft, Shopify, Shop, and Stripe. She also filed a complaint with the FBI’s Internet Crime Complaint Center and issued cease-and-desist notices, and yet the stores remained online. In her view, the problem was neither evidence nor process but what she called “a lack of meaningful enforcement.” The post earned 433 reactions and 118 comments.
+Six days later, she
+published a follow-up
+. The original post had passed 100,000 views, and she had heard from the press and from other founders, some of whom are managing hundreds of fraudulent sites of their own. She had not heard from Google or from most of the other platforms. She had connected with Mishra at Shopify and said that she looked forward to continuing the conversation. Then she put a question to the industry:
+Why is the burden of policing all of this falling on individual business owners?
+Goicochea asked Shopify to establish a merchant advisory group on fraud and IP protection, and she is gathering founders privately to determine what they can do together.
+The operator in her account is the eCom bro taken to his conclusion. He skipped the product, the photography, and the years of reputation by borrowing someone else’s, and he did it with the same store builder and the same ad auction that Maude pays to use. Other brands have their own versions of the story. Calvin Klaski of the toothpaste brand NOBS said on the Operators podcast, as one listener
+recounted it
+, that the company lost at least $5 million to counterfeits while its trademark was pending. And this month, a Shopify merchant named Chris Esplin
+bought counterfeit Arc’teryx shoes
+through the Shop app and told the company that it was supposed to be better than Amazon.
+Too Good to Be True
+One of the greatest compliments that a brand can receive is a knockoff, a dupe, a fake, or a counterfeit. One of the chief issues of our time, however, is that the average consumer is not doing well today. So when you Google the shoes that you want and they appear in the Shop app at 50% of the anticipated cost, you trust that Shopify would do no wrong. And, as of now, Shopify may not know that it is.
+If it’s too good to be true,
+it is.
+What HQ Is Doing
+Shopify’s leadership deserves credit for its response, and I want to give that credit before going any further. For a company of its size, the directness has been unusual. Throughout December, Mishra has replied to suspended merchants on X with the specific reasons for their suspensions. In three replies between December 11 and December 15, he explained that one merchant had been
+selling digital products presented as physical ones
+, that another was
+misrepresenting what he sold and opening new stores to evade action
+, and that a third had
+charged customers for subscriptions that they had cancelled
+and would remain suspended so that those customers could be refunded. The first of those replies was viewed more than half a million times, and Shopify CEO Tobi Lütke quote-posted it with approval: “
+Rohit woke up and chose violence
+.”
+When one operator asked whether Shopify was finally cracking down, Mishra
+answered
+that the company has protected buyers and small businesses from fraud for a long time, and that the new part is its willingness to call out the bad actors who portray Shopify as the unfair party. Finkelstein has taken the same approach by
+asking merchants who complain to name their stores
+and by
+noting
+that he has not met many legitimate businesses that want their names kept quiet.
+A
+December 2 post
+under Mishra’s byline put numbers to the effort: 99.9% of active merchants have never experienced a wrongful termination, payout holds on legitimate merchants are down 60% from a year ago, and wrongful terminations are down 80%. These are Shopify’s own figures, but they describe a risk operation that is improving at the difficult work of separating fast-growing brands from fraud.
+The risk operation, by Shopify’s count
+Source:
+Shopify Payments Runs on Trust
+, December 2, 2026
+99.9%
+of active merchants have never experienced a wrongful termination
+−60%
+payout holds on legitimate merchants, from a year ago
+−80%
+wrongful terminations, from a year ago
+Mishra
+replied to Esplin
+within two hours of the counterfeit shoe post, and a refund followed. A vendor that files impersonation reports on behalf of brands says that Shopify’s takedowns have gone
+from as long as two weeks to about two hours
+. Goicochea had a line to Mishra within six days of her first post. By all accounts, this is a company that cares about the problem.
+December, in order
+←
+→
+Dec 2
+Shopify publishes “Shopify Payments Runs on Trust”
+It reports wrongful terminations down 80% from a year earlier.
+Dec 4
+Finkelstein asks complaining merchants to name their stores
+Legitimate businesses, he says, rarely want their names kept quiet.
+Dec 5
+The good-morning greeting
+Finkelstein addresses the platform’s legitimate operators.
+Dec 10
+Goicochea takes Maude’s case to LinkedIn
+The same day, Maude warns its customers about fraudulent sites.
+Dec 11
+Mishra answers a suspended merchant in public
+The merchant had sold digital goods as physical ones.
+Dec 13
+Counterfeit shoes, bought through Shop
+Mishra replies to Esplin within two hours, and Lütke endorses the public call-outs.
+Dec 15
+The European Parliament approves platform liability
+Mishra keeps a store suspended for billing cancelled subscriptions.
+Dec 16
+Goicochea asks for a merchant advisory group
+Mishra says the new part is calling out bad actors.
+Why It Has Not Been Enough
+So yes, HQ is acting firmly. But it is acting most firmly on the harms that appear in Shopify’s own numbers. A hidden subscription or an unshipped order returns to the payments business as a chargeback, which means that the incentive to act and the data to act on are in the same place. A counterfeit or a cloned store appears somewhere else: in the lost revenue and the one-star reviews of the brand that was copied. The December 2 post lists fabricated reviews, deceptive subscriptions, and unshipped products among its triggers. It makes no mention of counterfeits, impersonation, or intellectual property.
+Where the harm lands
+What the
+December 2 post
+names, and what it does not
+On Shopify’s ledger
+Fabricated reviews
+Deceptive subscriptions
+Unshipped products
+A hidden subscription or an unshipped order returns as a chargeback, so the incentive to act and the data to act on are in the same place.
+On the brand’s
+Counterfeits
+Impersonation
+Intellectual property
+These appear as lost revenue and one-star reviews for the brand that was copied. The post does not mention them.
+One commenter
+put the incentive bluntly
+, arguing that the brand loses the revenue while the counterfeiter and the platform keep it. I think that goes too far. Companies build enforcement around the harms that they can measure, and a cloned store is difficult for Shopify to measure.
+So the burden shifts to the brand, which has to find the clones on its own and then prove them through trademark and copyright forms that the copycat is free to contest. One merchant
+says
+that the operator copying his brand simply files counter-notices and uses AI to edit the trademarks out of the stolen images. Another
+says
+that Shopify asked for more proof after he reported a full clone of his site. A third
+told Mishra
+that it took a lawyer and two months to complete a single takedown notice, and that both of the stores he began reporting in late October were still live in the middle of December. Mishra
+replied
+that he would investigate, which is to his credit. It is also difficult to scale, as there are far more brands with this problem than there are executives to answer them.
+A private industry has formed to fill the gap. Goicochea installed
+Shopmark
+, an app that finds clone stores and stolen product photography and then files the takedown notices on a brand’s behalf, and she has since joined its advisory board. The plan with automated takedowns is listed at $799 per month. A competitor, Bustem, was
+profiled this month
+as a business generating $600,000 per month by finding copycats and counterfeiters for eCommerce brands. I am glad that these companies exist, though it says something that Shopify’s merchants are paying other companies to police Shopify storefronts.
+In a federal complaint filed in November, Wizards of the Coast says that Shopify
+removed counterfeit Magic: The Gathering listings on the same day
+that it reported them in October 2020, that new listings replaced them within two weeks, and that after Shopify closed the site, the operation moved offshore and grew into a network of storefronts whose connections stayed hidden until this year. Meanwhile, some merchants say that they have been blocked without an explanation. Nicola De Massis
+wrote
+on December 16 that six of his stores have been blocked since July without a stated reason while obvious scam stores remain online. A Shopify Plus merchant
+asked Finkelstein
+for an escalation path that does not depend on how much traction a post receives. Finkelstein
+called it
+constructive feedback, and I agree with him.
+The Shop app and the catalog that AI agents shop from place Shopify between the buyer and the store in a way that infrastructure alone never did. In a
+2022 Member Brief on Nike
+, we wrote that authentication would be guaranteed under a Nike-owned resale app and that buyers could assume they were getting the real thing, and Shop carries a similar implication for the buyers who use it. After his refund, Esplin said that he had
+expected Shop to police its sellers
+, which is an obligation that every marketplace inherits. And under payment rules that the European Parliament
+approved this month
+, a platform that is told about fraudulent content and leaves it online can be held liable to the payment providers that reimbursed the victims.
+A Blueprint for Brand Defense
+In her
+follow-up
+, Goicochea argued that brand protection has to be built into the commerce platforms themselves, that detection has to be paired with enforcement, and that the merchants who live with the problem should have a standing seat in the conversation. One brand owner
+asked
+the obvious question of a company whose chief executive builds with AI in public: why hasn’t it shipped a tool that scans its own network for the thousands of bad actors operating at this moment? Taken together, these requests describe a system with four stages, and the diagram below is my attempt at the best version of it.
+Brand defense blueprint
+Four stages, one loop. Highlighted: the stage no single brand can build alone.
+1
+Detect
+store by store
++
+Fingerprint
+Sense
+Verify
+Today
+Third-party apps such as
+Shopmark
+,
+Katcher
+, and
+Bustem
+, one brand at a time
+Missing
+Sensors on ads, Shop, and agent catalogs, plus a path for buyer reports
+2
+Attribute
+shared across every brand
++
+Operator graph
+Shared registry
+Case file
+Today
+Founders, by hand
+Missing
+A shared registry and a standard case file
+3
+Enforce
+inside the platforms
++
+Shopify trusted intake
+Ad networks and search
+Infrastructure and payments
+Today
+Each platform separately, case by case
+Missing
+A priority intake for verified cases, with a response time
+4
+Prove
+that it worked
++
+Takedown ledger
+Relaunch watch
+Seller record
+Today
+No one
+Missing
+The ledger, and a seller record that agents can read
+Relaunch reopens the case
+Read it from the top: each brand detects on its own store, the highlighted stage pools what every brand finds into one view of each operator, the platforms act on a single case file, and the loop on the right sends every relaunch back to detection.
+The first stage, detection, exists today, and the market built it. Apps like
+Shopmark
+fingerprint a brand’s catalog and photography, monitor for look-alike domains and stolen images, and confirm each match before anyone is alerted. The best version would extend those sensors to sponsored search, which is where Goicochea’s operator found its victims, and then to paid social, the Shop app, and the catalogs that AI agents buy from. It would also give customers a way to report a fake directly to the brand, as the first person to discover a clone is often the customer who was cheated by it.
+The second stage, attribution, does not exist, and it is the reason the diagram is drawn the way it is. A clone is only one storefront, and the unit that matters is the operator behind it. Goicochea spent most of two weeks tracing by hand what appears to be a single operator behind the stores copying Maude and other brands. Software can draw those links much faster from the evidence that clones leave behind: shared hosts and registrars, tracking pixels, store identifiers, and payment descriptors. But it can only do so when the findings of many brands sit in one place. The financial sector reached this conclusion in 1999, when it founded the
+Financial Services Information Sharing and Analysis Center
+to pool threat intelligence instead of meeting the same attackers one institution at a time. Commerce needs an equivalent: a shared registry where a hit for one brand becomes a warning for every brand, and where the output is a case file on the operator, signed by the rights holders, with the legal basis organized for each recipient.
+The third stage, enforcement, belongs to the platforms because only the platforms can act. Shopify alone can tie a set of storefronts to one identity and one payout account, suspend them together, hold the funds, pull the listings from Shop, and refuse the relaunch. Only Google and Meta can stop selling the ads. Mishra has said that his team already
+looks at behavior beyond a single store
+to find the people who are harming buyers, so the capability exists, but brands have no way to feed it. European law offers a model in the Digital Services Act’s
+trusted flaggers
+, expert organizations whose notices platforms are required to handle with priority. Shopify could adopt the idea without waiting for a regulator by opening a priority intake for verified operator cases and committing to a response time. It would make a fine first agenda item for the advisory group that Goicochea proposed.
+The last stage is proof, and it begins with a public ledger that records how long each platform took to act on each case, because published numbers tend to improve. An operator’s next domain should reopen the existing case instead of starting a new one. The registry should also publish the inverse of a blocklist: a record of who is authorized to sell each brand, so that Shop, a search engine, or an AI agent can check a store against it before recommending that store to a buyer.
+The Legit Ones
+What this memo found: the eCom bro is not going away. The culture that produces him is larger than any one platform, and the consumer that he sells to is not doing any better. Shopify earned the crosshairs by building the best tool in commerce and making it available to everyone, and I would not want it made available to fewer people.
+The legit ones that Finkelstein was greeting include the founders who made their first sale over Black Friday weekend and the brands like Maude that have spent years building on the platform. HQ has shown this month that it is willing to fight for them in public. Its next move should be to turn that fight into a system with a priority channel for verified cases, a shared record of the operators behind them, and a published response time. Founders should not have to take it to LinkedIn, and consumers who trust the Shop app should be able to.
+In 2019, the term alluded to a collective of operators, and I would like to see it mean that again. Shopify will know that it has done enough when its president can say good morning to the eCom bros and no longer needs to add the word “legit.”
+Research and Writing by Web Smith
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like this:
+Like
+Loading…

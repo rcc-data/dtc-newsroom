@@ -1,0 +1,117 @@
+Kylie Cosmetics Website Brand Breakdown
+https://www.directtoconsumer.co/newsletter/kylie-cosmetics-brand-breakdown-meta-muse-amazon-discounts
+2026-12-18
+
+Good morning.
+Marketing teams, one week before Christmas, asking shoppers to take it from here. 😅
+Here’s what you’ll read in today’s newsletter:
+🎨 Meta’s new AI models are coming for your ad creative
+🏷️ Amazon’s business-only discounts go public on Jan. 15
+🎬 Why your next hook should sound like your buyer
+💄 Six ways Kylie Cosmetics could make holiday shopping easier
+Before we dive in, a free beta you can poke at before the holiday break. 🎄
+---
+🤝 Test AI teammates for free, and enter to win up to $200,000
+Your January to-do list is already long.
+Nomadian
+is a workspace where
+specialized AI teammates
+work toward your business goals. You guide the work, make the decisions, and shape what comes next.
+The
+free US beta
+is open now and capped at 30,000 accounts. Nomadian wants operators to test it on real work, and they're upfront that it's early. Expect rough edges, and tell them what breaks.
+Testing comes with a bonus. Beta testers can enter the
+Nomadian 500
+, a skill contest with
+500 prizes worth up to $500,000
+, including a
+$200,000 top prize
+.
+Try the free US beta
+No purchase necessary. Skill contest. 50 US/DC, 18+. Ends 2/14/27. Beta limited to 30,000 accounts; may close early. Waitlist is not an entry. Prizes illustrative; limits apply. Sponsor: Hancom Inc. Rules:
+nomadian500.com
+.
+---
+🎨 Meta’s new Muse models are coming to Advantage+ creative
+Meta
+launched Muse Image 2 and Muse Video 2
+on Dec. 16 to power image generation in Advantage+ creative and video generation in Ads Creative Studio. Muse Video 2 makes 30-second clips with synced audio, stitches scenes together, and uses image or video references to keep characters and style consistent. No rollout date for the ad tools yet.
+🏷️ Amazon’s business-only discounts are going public
+Starting Jan. 15, 2027,
+Amazon will show quantity discounts to every US customer
+, not only Amazon Business buyers. Eligible multi-unit orders priced at least 5% below the single-unit price get an average FBA fulfillment fee discount of $0.61 per unit.
+The catch? Business-only tiers set in Manage Products, Add Products, bulk templates, or the Selling Partner API go public that day, per
+Engin8
+. Automate Pricing tiers follow in Q1 2027, and deleting a tier removes it for Business buyers too. Pull your current tiers before Jan. 15 and decide which ones you’re happy for every shopper to see.
+🎬 Write hooks that sound like your buyer
+@sourfraser
+is ditching stunt hooks for 2027. Instead: everyday visuals, like someone tying up their hair or flipping down a car visor, with an opening line that sounds like the buyer talking. Why? People clock a “crazy” hook as an ad in half a second.
+Try it
+: for a dry shampoo, pull a review line like “I have ten minutes between the gym and my first meeting.” Film that as your opener, keep the rest the same, and compare cost per purchase alongside thumbstop rate.
+💬 ChatGPT ads just learned to talk back
+John Lewis is
+testing a sponsored agent inside ChatGPT,
+which OpenAI calls the UK’s first retail Sponsored Agent. Shoppers tap “start chat” on a John Lewis ad, tell a gifting assistant the recipient’s interests, age, and budget, and get picks before clicking through to buy.
+No performance data yet. Still, it’s a clear look at where ChatGPT ads are heading.
+---
+💄 Six ways Kylie Cosmetics could make holiday shopping easier
+It’s the week before Christmas, and somewhere a shopper is standing in line with one thumb free, trying to pick a gift for a cousin she sees twice a year. 🎁
+Kylie Cosmetics gives her plenty to work with. The campaign creative is so recognizable you could cover the logo and still know whose homepage you’re on. Sets like the Lip Liner & Lip Butter Duo come with quick-add, so grabbing one doesn’t mean a detour. Virtual Try-On, a Shade Finder Quiz, and the Kylie Rewards loyalty program are already in the mix.
+The
+Pilothouse
+CRO team walked the homepage, Gift Guide, collections, and product pages and found six spots where a little extra help could go a long way. Kylie’s team has the real data, so treat these as ideas to test, not verdicts.
+1. 🛍️ Give shoppers a reason to buy direct
+Kylie Cosmetics is also on the shelves at Ulta, Shoppers Drug Mart, and Boots. A shopper with four tabs open needs one quick answer to “why here?”
+A slim benefits strip right under the hero button could do it. Think exclusive products or personalization (the homepage already offers custom engraving on bottles), a gift with a qualifying purchase, and Kylie Rewards points. Only list perks that are live that day. You’ll know it’s working if more homepage visitors go on to buy.
+Current homepage (left) and a Pilothouse concept (right). Illustrative concept only; the perks shown are placeholders.
+2. 📝 Hand gift shoppers a shorter starting list
+The homepage hero opens the
+Gift Guide,
+about 70 products deep. That’s a lot of lip gloss for someone who just wants to be done. The filters help (category, skin type, key ingredient, benefit, and price), and on mobile a row of image tiles up top already covers price tiers. Good bones.
+Try a “Shop Top Picks” section above the full grid, with eight to ten products chosen from current sales, inventory, ratings, and gifting data.
+Pilothouse
+would also look at those price tiles (under $30, $30 to $60, and over $60). They’re already there, so the question is placement, and heatmap and purchase data can show which shortcut deserves the prime spot.
+Also worth a test is “Best Selling” as the default sort. Watch gift guide conversion rate and how fast shoppers add something to their cart.
+3. 🪞 Bring shade help to where the shade anxiety lives
+Quick-shop modules already let shoppers browse shades without opening every product page. The Shade Finder Quiz and Virtual Try-On sit in the navigation drawer, though, and the collection grids are where shoppers are squinting at swatches. Skin Tint alone has more than 24 shades, and the Lip Kit lineup runs deep too.
+Here’s the fix to try: a slim banner above the Skin Tint and Lip collection grids that reads
+“Not sure which shade to choose? Find your match.”
+If it works, quiz starts and add-to-cart rate from those collections go up.
+Current collection page (left) and a Pilothouse concept (right). Illustrative concept only; the banner wording is a placeholder.
+4. 🚚 Put the reassurance next to the button
+The fragrance collection shows ratings and review counts right on its product cards, and the Cashmere Muse page gives its imagery plenty of room to sell a fresh, floral musk. In the buy-box view the team reviewed, shipping timing, return terms, and estimated Kylie Rewards earnings don’t appear next to “Add to Cart.” That’s exactly where a last-minute shopper starts wondering if it will show up in time.
+One short line under the button could answer all three, with every detail pulled from current policy for the shopper’s location. The win looks like more completed orders, fewer “where’s my order?” emails per order, and more shoppers joining Kylie Rewards. A “Free shipping unlocked” message by the button is worth a test too, when it’s true for the shopper’s cart.
+Current product page (left) and a Pilothouse concept (right). Illustrative concept only; the shipping, rewards, and returns details are placeholders.
+5. 🐢 Chase down the slow mobile load
+In one mobile test, the largest visible element on the
+Cashmere Muse & Pen Spray Duo page
+took 24.8 seconds to load, and the page scored 20 out of 100 on mobile performance. That’s a long time to stare at a spinner while standing in line. ⏱️ Lab tests swing from run to run, so treat it as a nudge to look closer.
+Start by finding out what’s slowing that element. If big photos or videos are the culprit, try smaller files or load media further down the page as shoppers scroll. Then add the duo to your cart on a real phone and see how it feels. Rerun the test a few times after each fix and keep an eye on mobile conversion, because holiday traffic muddies a simple before and after.
+6. 🔍 Make product facts easier to find
+Beauty shoppers do their homework across search engines, retailer pages, reviews, and AI assistants. Kylie’s copy already has a voice, and lines like “sculpted color + hydrated shine” and “ambery floral” sound like the brand. Now give those lines a few plain facts to stand next to, so shoppers, and the assistants they ask, get the full picture.
+Picture a “Quick Facts” box and a short Q&A on the priority product pages: finish, coverage, skin types, key ingredients or fragrance notes, and how to apply. Answer the questions before shoppers go looking elsewhere. If your developer adds structured data, make sure it matches what shoppers can see on the page. To tell if it’s working, watch organic visits and conversion on those pages.
+The Shade Finder and Virtual Try-On are interactive, so their picks may not exist as page copy. A simple Skin Tint guide that sorts shades by depth and undertone, using Kylie’s own definitions, gives shoppers (and search engines) something to read without opening the tool.
+Our first two tests would be the shade banner and the line beside “Add to Cart.” Both sit right next to a decision.
+💡 Your move:
+open your top collection page on your phone and find the spot where shoppers choose, whether that’s a shade, a size, or a gift. Then check where help lives, like a quiz, a size guide, or your shipping and returns info. If it’s buried in a menu, test moving it next to the choice.
+---
+💸 Swap your next discount for a $100K giveaway
+. Bundle funds the prizes and handles the legal and payouts, so you can lift conversion without discounting, and you only pay $2 per order.
+See how it works
+. *
+💰 Google is handing out ad credits for first Demand Gen campaigns
+.
+Credits apply automatically
+and expire within 60 days. To qualify, advertisers must manage their own accounts, have been active for at least 90 days, and meet a minimum spend. Google hasn’t said how big the credit is, so check your account before you build from scratch.
+📱 TikTok’s new Promi assistant lives in Promote
+. It gives account-specific advice on goals, budgets, and ad rejections, per
+Social Media Today
+. If you boost posts, ask it which goal fits before you spend.
+📺 YouTube’s couch crowd keeps growing
+. Viewers watched
+more than 900 million hours of podcasts on TVs
+in October. If your ads run on TV, make sure the product name reads from across the room.
+🛒 US retail sales rose 6.2% in November
+. The
+Census Bureau’s advance estimate
+puts November retail and food services sales at $748.7 billion, up 6.2% from a year ago and flat from October. Excluding gas stations, sales rose 0.5% month over month, per AP. These are advance figures and aren’t adjusted for inflation.

@@ -8,6 +8,60 @@
    "dek": "USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December for the lower 48. Triple Whale's median Meta CPM has levelled off at $20.18 in the 30 days to 16 Dec, but the median click now costs $0.82 and Meta ROAS is holding at 2.20x. Google's paid click growth slowed to 8% in Q3 while cost per click rose 4%. Meta's 14 December outage still muddies the week's numbers, and Google's 500 x 500 pixel image minimum starts on 31 January.",
    "items": [
     {
+     "id": "hw-hims-1218",
+     "date": "2026-12-18",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Measurement"
+     ],
+     "lib": "howland-ss-why-hims-and-hers-let-subscribers",
+     "label": "Spend discipline",
+     "headline": "Hims & Hers let subscribers fall 100,000 rather than buy customers who churn",
+     "take": "Howland reads Hims & Hers' Q3: it cut US weight-loss marketing after record sign-ups because the retention pieces (Zepbound vials, multi-month plans, starter packs) weren't ready. Total marketing went from $262M to $247M while revenue grew to $890M; subscribers fell from 2.89M to 2.79M. It plans to lean back in for January's demand peak.",
+     "figs": [
+      "2.89M to 2.79M subs",
+      "$262M to $247M marketing",
+      "Stock -17% next day"
+     ],
+     "why": "Before January spend, list what keeps a new customer (bundles, longer plans, a starter offer) and set a max new-customer CAC from first-order margin. If the list isn't built, hold the extra budget rather than buy customers who leave.",
+     "url": "https://newsletter.curtishowland.com/p/why-hims-and-hers-let-subscribers",
+     "to": "#hw-news",
+     "src": "Curtis Howland newsletter, 18 Dec 2026 (per Hims & Hers Q3 2026 results and call)",
+     "stat": {
+      "value": "-100K",
+      "label": "Hims & Hers subscribers in Q3 after it held back weight-loss ads",
+      "sub": "2.89M to 2.79M; marketing $262M to $247M"
+     }
+    },
+    {
+     "id": "ctc-tts-cases-1219",
+     "date": "2026-12-19",
+     "pub": "CTC",
+     "impact": 1,
+     "topics": [
+      "Benchmarks"
+     ],
+     "lib": "ctc-tts-cases-1219",
+     "label": "TikTok Shop",
+     "headline": "CTC's TikTok Shop case studies: an athletic gear brand turned $1,692 into $5,934",
+     "take": "Common Thread published TikTok Shop impact case studies this week. It says an athletic gear brand returned 251% on TikTok Shop spend, turning $1,692 into $5,934, and that a men's grooming brand drew $73.7K in revenue across three channels from TikTok Shop. Figures are as stated in CTC's headlines; the pages' full text wasn't captured.",
+     "figs": [
+      "$1,692 to $5,934",
+      "251% return",
+      "$73.7K across 3 channels"
+     ],
+     "why": "Small-budget wins, so treat them as proof of concept. If you test TikTok Shop in Q1, measure the lift on your site and Amazon too, not just in-app sales.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-elite-athletic-gear",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 18 to 19 Dec 2026",
+     "stat": {
+      "value": "$73.7K",
+      "label": "revenue across three channels for a men's grooming brand",
+      "sub": "CTC TikTok Shop case study"
+     }
+    },
+    {
      "pub": "Direct to Consumer",
      "to": "#dtcnl",
      "id": "dtcnl-muse2-1218",

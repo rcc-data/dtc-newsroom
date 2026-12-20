@@ -8,6 +8,59 @@
    "dek": "USPS recommends mailing Ground Advantage by 17 December and Priority Mail by 18 December for the lower 48. Triple Whale's median Meta CPM has levelled off at $20.18 in the 30 days to 16 Dec, but the median click now costs $0.82 and Meta ROAS is holding at 2.20x. Google's paid click growth slowed to 8% in Q3 while cost per click rose 4%. Meta's 14 December outage still muddies the week's numbers, and Google's 500 x 500 pixel image minimum starts on 31 January.",
    "items": [
     {
+     "id": "ctc-tts-cases-1220",
+     "date": "2026-12-20",
+     "pub": "CTC",
+     "impact": 1,
+     "topics": [
+      "Benchmarks"
+     ],
+     "lib": "ctc-tts-cases-1220",
+     "label": "TikTok Shop",
+     "headline": "Two more CTC TikTok Shop cases: a 3x lifestyle brand and a $2.07 ROSI supplement",
+     "take": "Common Thread added two TikTok Shop impact case studies. It says a lifestyle brand got a 3x return, with three revenue buckets driving $12.3K, and that a supplements brand ran a $2.07 ROSI, which CTC calls just above breakeven. Figures are as stated in CTC's headlines; the pages' full text wasn't captured.",
+     "figs": [
+      "3x return",
+      "$12.3K revenue",
+      "$2.07 ROSI"
+     ],
+     "why": "The supplement case is the useful one: it shows what a marginal TikTok Shop result looks like. Set your own breakeven ROSI from margin before a Q1 test, and count lift on your site and Amazon, not just in-app sales.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-heart-soil",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 20 Dec 2026",
+     "stat": {
+      "value": "$2.07",
+      "label": "ROSI on TikTok Shop for a supplements brand",
+      "sub": "CTC calls it just above breakeven"
+     }
+    },
+    {
+     "id": "ctc-rsa-callouts-1219",
+     "date": "2026-12-19",
+     "pub": "CTC",
+     "impact": 2,
+     "topics": [
+      "Google"
+     ],
+     "lib": "ctc-rsa-callouts-1219",
+     "label": "Google Search",
+     "headline": "Google can now turn your callouts and site name into RSA headlines",
+     "take": "Common Thread reports that Google now lets callout assets and site names serve as responsive search ad headlines. That means copy written as a short add-on can now appear as the main line of the ad. CTC's full text wasn't captured, so there are no figures.",
+     "figs": [
+      "Callouts as headlines",
+      "Site name as headline"
+     ],
+     "why": "Reread every callout and your site name as if it were headline 1: drop vague lines like 'Shop now' and keep the offer, shipping cutoff or proof point. Check the asset report in January to see which ones Google promotes.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-allowed-callouts-and-site-names-to-become-rsa-headlines-here-is-what-every-ecommerce-brand-running-search-must-do-now",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 19 Dec 2026",
+     "stat": {
+      "value": "RSA",
+      "label": "callouts and site names can now serve as headlines",
+      "sub": "Google Search change, per CTC"
+     }
+    },
+    {
      "id": "hw-hims-1218",
      "date": "2026-12-18",
      "pub": "Curtis Howland",

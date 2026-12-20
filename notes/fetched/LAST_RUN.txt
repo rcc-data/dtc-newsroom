@@ -1,7 +1,7 @@
-2026-12-19 18:39 UTC
+2026-12-20 15:20 UTC
 NBNL: 1 items, 0 texts saved
 NBBLOG: nothing new
-CTC: 15 items, 1 texts saved
+CTC: 15 items, 4 texts saved
 HAUS: 1 items, 0 texts saved
 TW: nothing new
 MR: 4 items, 0 texts saved
@@ -10,4 +10,5 @@ GRAPHITE: nothing new
 DTCNL: 3 items, 0 texts saved
 HWSS: 1 items, 0 texts saved
 RUNNETH: retail reshuffled (14 ranks moved, 1 new brands), not a weekly update
-RUNNETH: unchanged apparel (same since 2026-11-26), sports-fitness (same since 2026-11-26), retail (same since 2026-11-26), accessories (same since 2026-11-26)
+RUNNETH: UPDATED sports-fitness (1 of 30 brands new, new top 3: Use Cadence, Use Cadence, Nuun Hydration)
+RUNNETH: unchanged apparel (same since 2026-11-26), retail (same since 2026-11-26), accessories (same since 2026-11-26)

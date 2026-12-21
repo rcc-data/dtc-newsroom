@@ -1,6 +1,159 @@
 {
  "weeks": [
   {
+   "id": "2026-12-21",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "title": "Christmas week: shoppers convert, auctions hold",
+   "dek": "Triple Whale's median store conversion rate rose to 2.87% in the 30 days to 20 Dec, up in 11 of 12 industries, while median Meta CPM held at $20.24 and Meta ROAS at 2.20x. Common Thread says Google admitted AI search is cutting clicks, then deleted the post. Its TikTok Shop series has moved on to cases below 2x, including a $0.57 ROSI. Google's 500 x 500 pixel image minimum starts on 31 January.",
+   "items": [
+    {
+     "id": "2pm-nike-1221",
+     "date": "2026-12-21",
+     "pub": "2PM",
+     "impact": 1,
+     "topics": [
+      "Benchmarks"
+     ],
+     "lib": "2pm-20261221-nike",
+     "label": "Brands",
+     "headline": "2PM: Nike has posted 13 straight quarters of flat or falling revenue",
+     "take": "2PM's member brief on Nike opens with the count: Nike has reported its 13th consecutive quarter of flat or declining revenue, measured in constant currency. The rest of the 4,255-word brief is behind 2PM's paywall and wasn't read.",
+     "figs": [
+      "13 quarters flat or down",
+      "Constant currency"
+     ],
+     "why": "A reminder that brand heat and wholesale reach don't protect growth on their own. If you sell Nike or compete with it, expect continued promotion and inventory clearing into Q1, and watch your Google Shopping price competitiveness on overlapping lines.",
+     "url": "https://2pml.com/2026/12/21/nike-failure/",
+     "src": "2PM, 21 Dec 2026",
+     "stat": {
+      "value": "13",
+      "label": "straight quarters of flat or declining Nike revenue",
+      "sub": "constant currency, per 2PM"
+     }
+    },
+    {
+     "id": "ctc-tts-cases-1221",
+     "date": "2026-12-21",
+     "pub": "CTC",
+     "impact": 1,
+     "topics": [
+      "Benchmarks"
+     ],
+     "lib": "ctc-tts-cases-1221",
+     "label": "TikTok Shop",
+     "headline": "CTC's TikTok Shop series turns to the cases that aren't working yet",
+     "take": "Common Thread added two more TikTok Shop case studies, both below a 2x return. It says one brand is at a $0.57 ROSI and asks what that tells you about the path forward, and that an accessories brand is below 2x but still scaling. Figures are as stated in CTC's headlines; the pages' full text wasn't captured.",
+     "figs": [
+      "$0.57 ROSI",
+      "Below 2x, still scaling"
+     ],
+     "why": "Read these next to last week's 3x and 251% cases: the series now covers the losing end too. Before a Q1 TikTok Shop test, write down the ROSI you will accept in month one and what has to improve by month three.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-manukora",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 21 Dec 2026",
+     "stat": {
+      "value": "$0.57",
+      "label": "ROSI on TikTok Shop in CTC's newest case",
+      "sub": "CTC frames it as a path forward"
+     }
+    },
+    {
+     "id": "tw-1221-cvr",
+     "date": "2026-12-21",
+     "pub": "Triple Whale",
+     "impact": 2,
+     "topics": [
+      "Benchmarks",
+      "Meta"
+     ],
+     "lib": "tw-weekly",
+     "label": "Benchmarks",
+     "to": "#triplewhale",
+     "headline": "Store conversion rates climb as Meta CPMs hold just above $20",
+     "take": "Triple Whale's 21 Dec snapshot ($1M to $10M brands, 30 days to 20 Dec) has the middle of 12 industry medians for store conversion rate at 2.87%, up from 2.72% on 17 Dec and higher in 11 of 12 industries. Median Meta CPM was $20.24 against $20.18, Meta CPC held at $0.82 and Meta ROAS at 2.20x.",
+     "figs": [
+      "Store CVR 2.87%",
+      "Meta CPM $20.24",
+      "Meta ROAS 2.20x"
+     ],
+     "why": "Late-December shoppers are converting better while auction prices sit still, so this is a week to keep budgets on, not cut them. Watch your own CVR daily: once it falls back after Christmas, that is the signal to trim, not the calendar.",
+     "url": "https://benchmark.triplewhalelabs.com/",
+     "src": "Triple Whale benchmarks, snapshot of 21 Dec 2026",
+     "stat": {
+      "value": "2.87%",
+      "label": "median store conversion rate, 30 days to 20 Dec",
+      "sub": "$1M to $10M brands; 2.55% on 3 Dec"
+     },
+     "chart": {
+      "title": "Median store conversion rate across 12 industries, Triple Whale $1M to $10M brands (trailing 30 days)",
+      "views": [
+       {
+        "label": "Store CVR",
+        "type": "line",
+        "unit": "%",
+        "labels": [
+         "3 Dec",
+         "7 Dec",
+         "10 Dec",
+         "14 Dec",
+         "17 Dec",
+         "21 Dec"
+        ],
+        "series": [
+         {
+          "name": "Median store CVR",
+          "data": [
+           2.55,
+           2.61,
+           2.62,
+           2.68,
+           2.72,
+           2.87
+          ],
+          "color": "meta"
+         }
+        ]
+       }
+      ]
+     },
+     "points": [
+      "Snapshot of 21 Dec 2026: trailing 30 days, 21 Nov to 20 Dec, $1M to $10M revenue brands, any AOV",
+      "Baby was the one industry where conversion rate did not rise",
+      "Meta CPM rose in 7 of 12 industries; health and beauty went from $24.96 to $25.50",
+      "Median of the 12 industry medians; Google ROAS 5.34x, from 5.39x on 17 Dec"
+     ]
+    },
+    {
+     "id": "ctc-ai-clicks-1220",
+     "date": "2026-12-20",
+     "pub": "CTC",
+     "impact": 2,
+     "topics": [
+      "Google",
+      "AI"
+     ],
+     "lib": "ctc-ai-clicks-1220",
+     "label": "Google Search",
+     "headline": "CTC: Google admitted AI search is cutting clicks, then deleted the post",
+     "take": "Common Thread published two pieces saying Google admitted clicks are declining in AI search, and that the post was then deleted. A third CTC piece says Google Cloud told ecommerce brands to publish Markdown and llms.txt so AI crawlers can read their stores. CTC's full text wasn't captured, so there are no figures.",
+     "figs": [
+      "Clicks declining in AI search",
+      "Markdown and llms.txt"
+     ],
+     "why": "Fewer organic clicks means paid search and Shopping carry more of the load in 2027. Check your organic click-through by query type this month, and make sure product data is readable to AI crawlers, not only to Google Shopping.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-admitted-clicks-are-declining-in-ai-search-then-deleted-the-post-what-every-ecommerce-brand-must-do-now",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 20 Dec 2026",
+     "stat": {
+      "value": "AI",
+      "label": "search is cutting organic clicks, per CTC",
+      "sub": "Google post deleted after publishing"
+     }
+    }
+   ]
+  },
+  {
    "id": "2026-12-14",
    "start": "2026-12-14",
    "end": "2026-12-20",

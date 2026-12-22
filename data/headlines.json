@@ -5,8 +5,62 @@
    "start": "2026-12-21",
    "end": "2026-12-27",
    "title": "Christmas week: shoppers convert, auctions hold",
-   "dek": "Triple Whale's median store conversion rate rose to 2.87% in the 30 days to 20 Dec, up in 11 of 12 industries, while median Meta CPM held at $20.24 and Meta ROAS at 2.20x. Common Thread says Google admitted AI search is cutting clicks, then deleted the post. Its TikTok Shop series has moved on to cases below 2x, including a $0.57 ROSI. Google's 500 x 500 pixel image minimum starts on 31 January.",
+   "dek": "Google will let Shopping portfolios bid as low as 180% ROAS on a 200% target from 18 January, so shared portfolios need an audit now. Triple Whale's median store conversion rate rose to 2.87% in the 30 days to 20 Dec while Meta CPM held at $20.24. Common Thread's TikTok Shop cases now run from a $0.57 ROSI to $173K profit on $277K revenue.",
    "items": [
+    {
+     "id": "dtcnl-sbe-1221",
+     "date": "2026-12-21",
+     "pub": "Direct to Consumer",
+     "impact": 3,
+     "topics": [
+      "Google"
+     ],
+     "lib": "dtcnl-20261221",
+     "label": "Google Shopping",
+     "headline": "Google's Smart Bidding Exploration reaches Shopping portfolios on 18 January",
+     "take": "From 18 Jan 2027, Shopping campaigns on portfolio bid strategies inherit the portfolio's ROAS tolerance. With a 200% target and 10% tolerance, Google can bid as low as 180% ROAS. Switching exploration off at portfolio level also switches it off for Search campaigns in that portfolio.",
+     "figs": [
+      "From 18 Jan 2027",
+      "180% floor on a 200% target",
+      "Standard strategies unaffected"
+     ],
+     "why": "Audit shared portfolios before 18 January. Either move Shopping to its own bid strategy or decide on purpose that you will trade some ROAS for volume in Q1.",
+     "url": "https://www.directtoconsumer.co/newsletter/tiktok-shop-canada-google-smart-bidding-meta-creative-diversity",
+     "to": "#dtcnl",
+     "src": "Direct to Consumer, 21 Dec 2026",
+     "stat": {
+      "value": "180%",
+      "label": "lowest ROAS Google can bid at on a 200% target with 10% tolerance",
+      "sub": "Shopping portfolios from 18 Jan"
+     }
+    },
+    {
+     "id": "ctc-tts-cases-1222",
+     "date": "2026-12-22",
+     "pub": "CTC",
+     "impact": 1,
+     "topics": [
+      "Benchmarks"
+     ],
+     "lib": "ctc-tts-cases-1222",
+     "label": "TikTok Shop",
+     "headline": "CTC: a personal care brand made $173K profit on $277K of TikTok Shop revenue",
+     "take": "Common Thread's TikTok Shop series swings back to a winner: a personal care brand at scale with $277K in revenue and $173K in profit. A second case shows an apparel brand with $42.7K in driven revenue, measured across the full picture. Figures are as stated in CTC's headlines; the pages' full text wasn't captured.",
+     "figs": [
+      "$277K revenue",
+      "$173K profit",
+      "$42.7K driven revenue"
+     ],
+     "why": "Next to yesterday's $0.57 ROSI case, the spread is wide. Judge a Q1 test on profit and driven revenue across site and Amazon, not in-app sales alone.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-salt-stone",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 22 Dec 2026",
+     "stat": {
+      "value": "$173K",
+      "label": "profit on $277K TikTok Shop revenue, per CTC",
+      "sub": "personal care brand at scale"
+     }
+    },
     {
      "id": "2pm-nike-1221",
      "date": "2026-12-21",

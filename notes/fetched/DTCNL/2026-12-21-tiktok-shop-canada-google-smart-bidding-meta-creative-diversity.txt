@@ -1,0 +1,146 @@
+TikTok Shop Canada Launch Preparation, Google Smart Bidding & Meta Video Hooks
+https://www.directtoconsumer.co/newsletter/tiktok-shop-canada-google-smart-bidding-meta-creative-diversity
+2026-12-21
+
+Good morning.
+Here’s what you’ll read in today’s newsletter:
+🎯 Google Ads is bringing Smart Bidding Exploration to Shopping
+♻️ Resale surged 54.6% over Cyber 5 while fast fashion slipped
+🛍️ How Canadian brands can prepare for TikTok Shop
+🎬 Stop briefing three hooks that look exactly the same
+Before we dive in, our free 2027 DTC Brands Report just dropped. 📚
+---
+🚨 It's live. Read the 2027 DTC Brands Report today
+The
+2027 DTC Brands Report
+is officially out, and you don't even have to enter your email to read it. It's completely free.
+We spent a year interviewing founders behind
+44 standout DTC brands
+on the podcast, then went back for what never aired. You get seven chapters of real 2026 numbers plus
+where those founders are putting their money in 2027
+.
+📈
+O Positiv
+scaled a TikTok Shop side project to
+$70K a day
+on one SKU.
+🧪
+Coyuchi
+turned Meta
+completely off for six weeks
+to test true incrementality.
+🍪
+Lexington Bakes
+slashed CAC from
+$180 to $25
+with a better first-order offer.
+🛒
+Flex
+turned Target down twice, then landed in
+30,000 stores
+.
+Open it up while you map out Q1.
+Read the 2027 DTC Brands Report now
+*This report was created in partnership with Bundle.
+---
+🎯 Google Ads is bringing Smart Bidding Exploration to Shopping
+Starting Jan. 18, 2027,
+Google Ads will extend Smart Bidding Exploration to Shopping campaigns
+that use portfolio bid strategies. Shopping campaigns will automatically inherit their portfolio’s ROAS tolerance, allowing Google to explore bidding at a ROAS target as low as 180% when the portfolio target is 200% with a 10% tolerance. Standard bid strategies are unaffected.
+The catch? Turning exploration off at the portfolio level disables it for Search campaigns in that same portfolio too. Before Jan. 18, audit any shared portfolios and either move Shopping campaigns to a separate bid strategy or confirm you actually want Google trading ROAS for extra volume.
+♻️ Resale surged 54.6% over Cyber 5 while fast fashion slipped
+Online and in-store resale spending jumped 54.6% year over year from Thanksgiving through Cyber Monday
+, making it the fastest-growing retail category tracked by Consumer Edge. Fast fashion went the other way, dropping 10.3% as former Shein shoppers shifted toward resale platforms.
+Even electronics reseller PayMore posted 58.1% same-store sales growth over BFCM. For brands selling durable goods, resale and refurbished inventory could be another way to reach price-sensitive shoppers.
+🔎 Google finished its 16-day December core update
+Google confirmed its December 2026 core update wrapped up on Dec. 18
+after a 16-day global rollout that began Dec. 2. Google says the update focuses on better ranking content for longer, more complex questions and improving personalized results, so SEO teams can start assessing ranking changes while accounting for holiday seasonality.
+🛍️ How Canadian brands can prepare for TikTok Shop
+Remember the TikTok Shop Canada news from earlier this month?
+TikTok Shop is coming in the first half of 2027
+, bringing in-app checkout to shoppable videos, LIVE shopping, and the Shop tab, plus an affiliate program that lets Canadian creators earn commission on the sales they drive.
+TikTok estimates
+613,000 small and medium-sized businesses in Canada
+already use the app to build their customer base.
+Seller fees and eligibility details aren’t out yet, so nobody can finish the budget today. The good news is that most of the prep doesn’t need them. Here’s how
+Pilothouse
+suggests using the lead time. 👇
+📹 Get comfortable going LIVE.
+Run a product demo or a Q&A now, while the stakes are low. Jot down the questions that keep coming up and which products are easiest to show on camera. Those notes become your first LIVE script.
+🤝 Meet your future affiliates early.
+Look for creators whose audiences overlap with your customers, then start with a small content test. You’ll learn who can explain the product well before anyone signs an affiliate deal.
+📋 Sort out compliance before launch week.
+Review your labeling and product safety documentation, and figure out who will be responsible for collecting and remitting GST/HST on your marketplace orders.
+🗣️ Plan for French from day one.
+If Québec is in scope, check which French-language requirements apply to your listings, packaging, and customer communications. For a national launch, it’s worth preparing French and English content from the start.
+🔐 Decide what customer data you’ll touch.
+Identify what your team needs to fulfill orders or provide support, and check which privacy rules apply before using that data for marketing.
+🏷️ Spell out the offer.
+State the price, what’s included, and how returns work, right where a shopper can see them. Then read your creator briefs for product claims you can back up, because a claim that sounds great on camera still needs proof behind it.
+🧮 Model your margin per order.
+Once Canadian seller fees and eligibility details are available, run the numbers on a few products. Include creator commissions, shipping, and returns before you commit inventory.
+---
+🛍️ How Canadian brands can prepare for TikTok Shop
+Remember the TikTok Shop Canada news from earlier this month?
+TikTok Shop is coming in the first half of 2027
+, bringing in-app checkout to shoppable videos, LIVE shopping, and the Shop tab, plus an affiliate program that lets Canadian creators earn commission on the sales they drive.
+TikTok estimates
+613,000 small and medium-sized businesses in Canada
+already use the app to build their customer base.
+Seller fees and eligibility details aren’t out yet, so nobody can finish the budget today. The good news is that most of the prep doesn’t need them. Here’s how
+Pilothouse
+suggests using the lead time. 👇
+📹 Get comfortable going LIVE.
+Run a product demo or a Q&A now, while the stakes are low. Jot down the questions that keep coming up and which products are easiest to show on camera. Those notes become your first LIVE script.
+🤝 Meet your future affiliates early.
+Look for creators whose audiences overlap with your customers, then start with a small content test. You’ll learn who can explain the product well before anyone signs an affiliate deal.
+📋 Sort out compliance before launch week.
+Review your labeling and product safety documentation, and figure out who will be responsible for collecting and remitting GST/HST on your marketplace orders.
+🗣️ Plan for French from day one.
+If Québec is in scope, check which French-language requirements apply to your listings, packaging, and customer communications. For a national launch, it’s worth preparing French and English content from the start.
+🔐 Decide what customer data you’ll touch.
+Identify what your team needs to fulfill orders or provide support, and check which privacy rules apply before using that data for marketing.
+🏷️ Spell out the offer.
+State the price, what’s included, and how returns work, right where a shopper can see them. Then read your creator briefs for product claims you can back up, because a claim that sounds great on camera still needs proof behind it.
+🧮 Model your margin per order.
+Once Canadian seller fees and eligibility details are available, run the numbers on a few products. Include creator commissions, shipping, and returns before you commit inventory.
+---
+🎬 Stop briefing three hooks that look exactly the same
+Pull up your last creator brief. Did you ask for three different hooks for the same video?
+Now picture what came back. If all three open on the creator holding the product up to the camera, saying a slightly different first line each time, you’ve got three hooks on paper and one hook on screen. The words changed, but the shot, the pacing, and the energy stayed put.
+That matters more than it used to. Meta says its ads system
+groups together ads that share key visual and thematic attributes
+, which is why three near-identical opening shots may offer less creative diversity than you think. With Andromeda, the retrieval step that picks which ads move forward, visually distinct creative has become increasingly important.
+The fix can start in the brief, and it doesn’t mean commissioning brand-new videos.
+👀 Keep the line, change the scene
+Let’s say you sell a premium travel mug, and you’ve already found an opening line that works. Keep that line exactly the same, and ask your creator to shoot three distinctly different opening scenes:
+Drinking from the mug
+shows the everyday product experience.
+Pouring coffee into the mug
+shows how it works and sets up a morning ritual.
+Packing the mug into a work bag
+brings in a specific use case for commuters.
+Same words, yet three very different first frames. ☕
+Keep the remaining footage consistent. Compare purchase CPA or ROAS, using hook rate as an early indicator of which opening holds attention.
+These openings test different visual cues inside one concept. Whatever you learn can shape broader concepts built around different customer needs and use cases.
+📝 Spell out the first few seconds
+Creators fill in whatever the brief leaves open, so give them explicit instructions for the first three to five seconds. If a particular visual hook has worked well before, name the exact element you want replicated, whether that’s the pour, the close-up, or the bag.
+One easy way to get there is to describe each opening as a single shot, like “Close-up of coffee hitting the mug, steam visible.” A line that specific leaves less room for three near-identical takes.
+For the rest of the video, hand over key talking points, product benefits, and examples of customer language, then let creators deliver them in their own voice. Lock down the opening, and let the rest breathe.
+💡 Your move
+: Before your next brief goes out, add one line for each hook that describes the opening shot, not just the opening line.
+---
+🔗 Shopify now lets you share store rollout previews with a link
+. Switch between active, scheduled, draft, or paused rollouts in Online Store preview, click “Copy preview link,” and anyone outside admin can QA storefront changes and the cart without logging in. Links expire in two days and skip checkout,
+per Shopify’s changelog
+.
+👟 Nike’s Q2 revenue dropped 11% to $11 billion, even with a viral win
+.
+Nike Brand Digital fell 13%
+, while demand-creation spend dropped 10%. One bright spot:
+Nike’s Grand Theft Auto VI “Vice City” collab
+sold out before the Nov. 18 Miami Heat game ended, moving nearly 100,000 pairs of Air Force 1s in a week.
+💄 Walmart is testing prestige beauty with FabFitFun
+. The
+$29.97 Holiday Mystery Beauty Box
+packs four full-size and deluxe products worth $139 (including Iconic London and Clean Skin Club) across ~3,000 stores and online, with no subscription required. It’s a low-risk way for prestige brands to test mass retail without discounting single SKUs.

@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-22",
+  "url": "https://www.directtoconsumer.co/newsletter/ai-shopping-agent-fees-meta-ai-assistant-claude-media-buying",
+  "title": "Stripe AI Shopping Fees, Meta AI Business Assistant & Claude Media Buying Automation",
+  "headline": "Stripe lets AI shopping agents take up to 50% of an order",
+  "take": "A private-preview Stripe feature lets agents collect negotiated referral fees up to a 50% cap, billed monthly. In the preview, refunds and disputes don't reverse the fee, so run margin and return-rate math before opting in.",
+  "quote": "refunds and disputes don’t reverse the referral fee",
+  "source": "Stripe",
+  "heat": 3,
+  "topic": "AI",
+  "meta": false
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.directtoconsumer.co/newsletter/ai-shopping-agent-fees-meta-ai-assistant-claude-media-buying",
+  "title": "Stripe AI Shopping Fees, Meta AI Business Assistant & Claude Media Buying Automation",
+  "headline": "Meta's Muse chat interests head for Instagram and Facebook ads",
+  "take": "Meta's Interests connector shares summaries of Muse chats with linked Facebook and Instagram accounts. Meta says it won't use them to personalize ads before 31 March 2027.",
+  "quote": "won’t use those summaries to personalize ads before",
+  "source": "Meta",
+  "heat": 2,
+  "topic": "Meta",
+  "meta": true
+ },
+ {
   "date": "2026-12-21",
   "url": "https://www.directtoconsumer.co/newsletter/tiktok-shop-canada-google-smart-bidding-meta-creative-diversity",
   "title": "TikTok Shop Canada Launch Preparation, Google Smart Bidding & Meta Video Hooks",

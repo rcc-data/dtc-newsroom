@@ -1,11 +1,19 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-23,Modern Retail,The PR package problem: How brands are rethinking influencer product sampling,https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/,News,
+2026-12-23,CTC,ROSI Up 14.2% Period Over Period: How a Consumer Goods Brand Is Compounding on TikTok Shop,https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-consumer-goods-brand,Blog,TikTok
+2026-12-23,CTC,$916K in TikTok Shop Revenue at a 3.66x Return: The Highest-Volume Program in Our Portfolio,https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-premium-accessories-brand,Blog,TikTok
 2026-12-22,Modern Retail,Whatnot launches gift cards as it makes a bigger play for live commerce sales,https://www.modernretail.co/technology/whatnot-launches-gift-cards-as-it-makes-a-bigger-play-for-live-commerce-sales/,News,
 2026-12-22,Modern Retail,How Costco prepared for peak holiday shopping,https://www.modernretail.co/operations/how-costco-prepared-for-peak-holiday-shopping/,News,BFCM / Q4
 2026-12-22,Modern Retail,How 2026 became the year of the squishy toy,https://www.modernretail.co/operations/how-2026-became-the-year-of-the-squishy-toy/,News,
 2026-12-22,Modern Retail,Brands Briefing: How DTC C-suite turnover in 2026 reflects ‘an increased pressure to deliver’,https://www.modernretail.co/operations/brands-briefing-how-dtc-c-suite-turnover-in-2026-reflects-an-increased-pressure-to-deliver/,News,
+2026-12-22,Direct to Consumer,"Stripe AI Shopping Fees, Meta AI Business Assistant & Claude Media Buying Automation",https://www.directtoconsumer.co/newsletter/ai-shopping-agent-fees-meta-ai-assistant-claude-media-buying,Newsletter,Meta;AI
+2026-12-22,CTC,Shopify Shell Is Live: AI Agents Now Build Custom Software for Every Ecommerce Business,https://commonthreadco.com/blogs/coachs-corner/shopify-shell-is-live-ai-agents-now-build-custom-software-for-every-ecommerce-business,Blog,AI
+2026-12-22,CTC,Shopify Just Added Per-Product Funnel Analytics: What Ecommerce Brands Must Do Now,https://commonthreadco.com/blogs/coachs-corner/shopify-just-added-per-product-funnel-analytics-what-ecommerce-brands-must-do-now,Blog,
+2026-12-22,CTC,Google Is Testing New Ad Formats Inside AI Mode and AI Overviews: What Ecommerce Brands Must Do Right Now,https://commonthreadco.com/blogs/coachs-corner/google-is-testing-new-ad-formats-inside-ai-mode-and-ai-overviews-what-ecommerce-brands-must-do-right-now,Blog,Google;AI
 2026-12-22,CTC,$42.7K in Driven Revenue from TikTok Shop: How an Apparel Brand Measured the Full Picture,https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-mott-bow,Blog,TikTok;Measurement
 2026-12-22,CTC,"$277K in Revenue, $173K in Profit: TikTok Shop at Scale for a Personal Care Brand",https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-salt-stone,Blog,TikTok
+2026-12-22,2PM,Member Brief: The Green Check,https://2pml.com/2026/12/22/green-check/,Memo,
 2026-12-21,Modern Retail,Why Cheerios is returning to the Super Bowl after 13 years away,https://www.modernretail.co/marketing/why-cheerios-is-returning-to-the-super-bowl-after-13-years-away/,News,
 2026-12-21,Modern Retail,How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years,https://www.modernretail.co/operations/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/,News,
 2026-12-21,Direct to Consumer,"TikTok Shop Canada Launch Preparation, Google Smart Bidding & Meta Video Hooks",https://www.directtoconsumer.co/newsletter/tiktok-shop-canada-google-smart-bidding-meta-creative-diversity,Product,Meta;TikTok;Google;Creative

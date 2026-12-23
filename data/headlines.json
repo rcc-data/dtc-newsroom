@@ -5,8 +5,117 @@
    "start": "2026-12-21",
    "end": "2026-12-27",
    "title": "Christmas week: shoppers convert, auctions hold",
-   "dek": "Google will let Shopping portfolios bid as low as 180% ROAS on a 200% target from 18 January, so shared portfolios need an audit now. Triple Whale's median store conversion rate rose to 2.87% in the 30 days to 20 Dec while Meta CPM held at $20.24. Common Thread's TikTok Shop cases now run from a $0.57 ROSI to $173K profit on $277K revenue.",
+   "dek": "Stripe is testing AI-agent referral fees of up to 50% per order that refunds don't reverse, and Meta says Muse chat interests won't shape ads before 31 March. Google will let Shopping portfolios bid as low as 180% ROAS on a 200% target from 18 January. Common Thread's TikTok Shop cases now run from a $0.57 ROSI to $916K at 3.66x.",
    "items": [
+    {
+     "id": "dtcnl-stripe-1222",
+     "date": "2026-12-22",
+     "pub": "Direct to Consumer",
+     "impact": 2,
+     "topics": [
+      "AI"
+     ],
+     "lib": "dtcnl-20261222",
+     "label": "Agentic commerce",
+     "headline": "Stripe tests AI-agent referral fees of up to 50% per order",
+     "take": "Stripe is testing a private-preview feature, built on Shared Payment Tokens, that lets AI shopping agents collect negotiated referral fees of up to 50% on completed orders, billed monthly. Merchants must opt in and 50% is a cap, not a standard rate. In the preview, refunds and disputes don't reverse the fee.",
+     "figs": [
+      "Up to 50% referral fee",
+      "Opt-in, private preview",
+      "Fee survives refunds"
+     ],
+     "why": "Treat agent channels like an affiliate deal with no clawback. Work out contribution margin after returns before agreeing to any rate.",
+     "url": "https://www.directtoconsumer.co/newsletter/ai-shopping-agent-fees-meta-ai-assistant-claude-media-buying",
+     "to": "#dtcnl",
+     "src": "Direct to Consumer, 22 Dec 2026",
+     "stat": {
+      "value": "50%",
+      "label": "cap on the referral fee an AI agent can take per order in Stripe's preview",
+      "sub": "refunds don't reverse it"
+     }
+    },
+    {
+     "id": "dtcnl-muse-1222",
+     "date": "2026-12-22",
+     "pub": "Direct to Consumer",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "AI"
+     ],
+     "lib": "dtcnl-20261222",
+     "label": "Meta targeting",
+     "headline": "Meta's Muse chat interests will reach ad targeting from 31 March",
+     "take": "Meta's new Interests connector summarizes tastes and shopping preferences from Muse conversations and shares the summaries, not full chats, with linked Facebook and Instagram accounts. Meta says it won't use them to personalize ads before 31 March 2027. It is on by default for new Muse users with connected profiles.",
+     "figs": [
+      "Not in ads before 31 Mar 2027",
+      "Default on for new users",
+      "Summaries, not chat logs"
+     ],
+     "why": "Another signal Meta's system will use on its own. Keep broad targeting and let product-level creative do the matching; watch for shifts in Advantage+ delivery from April.",
+     "url": "https://www.directtoconsumer.co/newsletter/ai-shopping-agent-fees-meta-ai-assistant-claude-media-buying",
+     "to": "#dtcnl",
+     "src": "Direct to Consumer, 22 Dec 2026",
+     "stat": {
+      "value": "31 Mar",
+      "label": "earliest date Meta says Muse chat summaries can personalize ads",
+      "sub": "2027; on by default for new users"
+     }
+    },
+    {
+     "id": "ctc-tts-cases-1223",
+     "date": "2026-12-23",
+     "pub": "CTC",
+     "impact": 1,
+     "topics": [
+      "Benchmarks"
+     ],
+     "lib": "ctc-tts-cases-1223",
+     "label": "TikTok Shop",
+     "headline": "CTC's biggest TikTok Shop program: $916K revenue at a 3.66x return",
+     "take": "Common Thread says a premium accessories brand is its highest-volume TikTok Shop program, with $916K in revenue at a 3.66x return. A second case shows a consumer goods brand's ROSI up 14.2% period over period. Figures are as stated in CTC's headlines; the pages' full text wasn't captured.",
+     "figs": [
+      "$916K revenue",
+      "3.66x return",
+      "ROSI +14.2% PoP"
+     ],
+     "why": "The series now spans a $0.57 ROSI to 3.66x at scale. Set a month-one ROSI floor and a month-three target before a Q1 test, and judge on profit.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-premium-accessories-brand",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 23 Dec 2026",
+     "stat": {
+      "value": "3.66x",
+      "label": "return on $916K of TikTok Shop revenue, CTC's highest-volume program",
+      "sub": "per CTC's headline"
+     }
+    },
+    {
+     "id": "ctc-ai-mode-ads-1222",
+     "date": "2026-12-22",
+     "pub": "CTC",
+     "impact": 1,
+     "topics": [
+      "Google",
+      "AI"
+     ],
+     "lib": "ctc-ai-mode-ads-1222",
+     "label": "Google AI Mode",
+     "headline": "Google is testing new ad formats inside AI Mode and AI Overviews",
+     "take": "Common Thread reports Google is testing new ad formats inside AI Mode and AI Overviews. It also flags Shopify's new per-product funnel analytics. No figures yet; the pages' full text wasn't captured.",
+     "figs": [
+      "AI Mode ads in test",
+      "AI Overviews ads in test"
+     ],
+     "why": "Make sure Shopping feeds and Performance Max are eligible for new surfaces, and check search term reports for AI placements in January.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/google-is-testing-new-ad-formats-inside-ai-mode-and-ai-overviews-what-ecommerce-brands-must-do-right-now",
+     "to": "#ctc",
+     "src": "Common Thread Collective, 22 Dec 2026",
+     "stat": {
+      "value": "AI Mode",
+      "label": "Google is testing ad formats inside AI Mode and AI Overviews",
+      "sub": "per CTC, no figures yet"
+     }
+    },
     {
      "id": "dtcnl-sbe-1221",
      "date": "2026-12-21",

@@ -1,0 +1,97 @@
+Stripe AI Shopping Fees, Meta AI Business Assistant & Claude Media Buying Automation
+https://www.directtoconsumer.co/newsletter/ai-shopping-agent-fees-meta-ai-assistant-claude-media-buying
+2026-12-22
+
+Good morning.
+Cookies are a perfectly acceptable breakfast this time of year.
+Here’s what you’ll read in today’s newsletter:
+🧠 Meta’s Muse chats are heading toward your Instagram ads.
+💳 Stripe is testing AI shopping agent fees up to 50%.
+⚙️ Four prompts to put Meta’s AI business assistant to work.
+🎧 How one Pilothouse media buyer saves 10 hours a week with Claude.
+Before we dive in, a quick break from AI and ad accounts for an actual seat at the table. 🍷
+---
+🍽️ DTC Dines is going on tour in 2027 (is your city on the list?)
+Every dinner we hosted in 2026 hit a waitlist. No stage, agenda, or recordings. Just founders and senior operators running DTC brands at scale, sharing one table for an evening of honest shop talk (and yes,
+dinner and drinks are on us
+).
+📍
+The 2027 cities are officially live
+. 📍
+A few are open for applications right now, and you can jump on the early list for the rest. We review every application and keep tables small so you get real conversation time.
+“I came away with a solution to an Amazon issue, a new customer, a business contact in my neighbourhood, and a playdate for my son.”
+– Rowan Minnion, Founder and CEO, Blonyx
+See where we’re landing in 2027
+---
+🧠 Meta’s Muse chats could soon shape your Instagram ads
+Ask Muse for trail-running shoes, and that exact craving could soon follow you straight into your Instagram feed. Meta’s new
+Interests connector
+summarizes tastes and shopping preferences from Muse conversations and shares those summaries (not full chat logs, and excluding sensitive info) with linked Facebook and Instagram accounts.
+It’s rolling out now, though Meta says it won’t use those summaries to personalize ads before
+March 31, 2027
+. New Muse users with connected profiles get it turned on by default, while existing users have to opt in. Users can also edit or disable the connector.
+💳 Stripe is testing AI shopping agent fees up to 50%
+AI shopping agents want a cut of the register, and the ceiling is steep. Stripe is
+testing a private-preview feature
+built on Shared Payment Tokens that lets AI agents collect negotiated referral fees of up to 50% on completed orders, billed monthly to merchants.
+Merchants have to opt in first, and 50% is a cap rather than a standard rate. The real catch is in the preview fine print, where refunds and disputes don’t reverse the referral fee. That one stings. Run your contribution margin and return rate math before saying yes to any agent channel.
+🔍 Google Cloud deleted a post about AI search reducing clicks
+Before taking it down, Google Cloud published a blog post saying
+“far fewer people click through to see the source”
+in AI answer engines. The post warned brands that if crawlers can’t parse a page, “there’s no ranking penalty to notice. You’re just absent.” It also recommended publishing pre-rendered Markdown pages, which adds to the confusion around how brands should optimize their sites for AI search.
+💬 Google Ads is getting a Gemini chat app that can edit budgets
+Google published help docs for a
+Google Ads Connected App in Gemini
+that lets advertisers pull performance using "@Google Ads" and, in eligible accounts, pause campaigns or tweak daily budgets right inside chat. For now, it only works on personal Google Accounts, not Google Workspace, so most agency and brand teams are watching from the sidelines.
+---
+⚙️ Three ways to use Meta’s AI business assistant
+Ever typed “What broke overnight?” and then spent the next stretch clicking through columns? If your account has Meta’s AI business assistant, you can pull performance breakdowns and troubleshoot campaign errors right inside Ads Manager. Treat it like a sharp junior buyer, though. It can pull the numbers fast, but you still check the math. Here are four prompts worth keeping handy.
+1. Pull a sanity-checked performance read
+Never ask for “top campaigns” without making the assistant show its work, or one lucky sale on a $25 test will sit at the top of the list. Paste this instead:
+Rank my top three campaigns by purchase ROAS over the past 48 hours. Show spend, purchases, and ROAS for each, compare them with the previous 48 hours, and flag where purchase volume is too low to draw a conclusion.
+Image credit: Pilothouse
+The screenshot shows why that last check matters. The assistant spotted a critical credit line issue on the account, which is exactly the kind of context a plain “top campaigns” list would skip. Cross-check the numbers against Ads Manager before shifting budgets, especially if delayed conversions are still trickling in.
+2. Untangle rejected creatives and tracking glitches faster
+When a creative gets rejected or tracking looks off, paste the exact error message into the chat and ask what to check first. For a rejection, try this:
+Based on this error message, which policy may apply, and what should I verify before editing the ad or requesting another review?
+For a tracking drop, swap in this one before you sound the alarm on a broken pixel:
+Purchases suddenly dropped in my reporting. What should I inspect in Events Manager before I assume the pixel is broken?
+3. Build an audit shortlist (without clicking “Apply now” blindly)
+The assistant’s recommendations can flag bottlenecks like “Learning Limited” ad sets or overly narrow audiences. Use them to build your next campaign audit shortlist. Paste this before you touch anything:
+Which campaign would you audit first, what metric triggered that recommendation, and what should I verify before touching it?
+Image credit: Pilothouse
+Notice that “Preview” sits right beside “Apply now.” Take the preview, then decide.
+💡 Your move:
+Run the 48-hour ROAS prompt in one live ad account this week, compare its readout against your own columns, and see where it saves you clicks (and where it still misses context).
+---
+🎧 How this media buyer saves 10 hours a week with Claude
+Ten hours a week is a lot of time to win back. That’s what Pilothouse media buyer Chris estimates he saves now that he no longer builds ads manually.
+It took eight months of dialing in the workflow to get there. Today, Chris uses Claude with connected tools and account-specific rules to handle the heavy lifting, from pairing creative assets with placement sizes to matching headlines and copy and wiring up destination URLs. On this week’s
+All Killer, No Filler
+, he breaks down how he built an AI-powered media buying system he can depend on.
+Chris built a rulebook that grows with every build. Here’s what goes in it:
+Lock down hard guardrails.
+Prohibit deleting or archiving ads, and set strict limits on budget increases.
+Write down every slip-up.
+Whenever Claude makes a mistake, correct it and tell it to save the rule for future builds.
+Require a confidence check.
+Have Claude flag anything uncertain, then inspect finished builds inside Ads Manager before hitting publish.
+Put the morning check on autopilot.
+Schedule routine performance and budget-pacing checks across Meta, Shopify, and Triple Whale.
+▶️
+Watch here
+| 🎧
+Listen on Spotify
+---
+🛍️ Amazon opens the door to Instinct:
+Amazon
+struck a deal with Instinct
+so the personal AI assistant can recommend Amazon products, while shoppers still check out on Amazon’s site or app (after Amazon blocked other agents like Meta’s Muse).
+🎬 Prompt your next YouTube Shorts effect:
+YouTube’s conversational
+Make with AI tool
+lets you describe, refine, and phone-preview Shorts filters, stickers, and simple interactive effects before exporting to Effect Maker (AI Video effects aren’t supported yet).
+🧾 No more mystery Shopify Tax bills:
+Shopify is rolling out a “View report” link so finance teams can inspect
+Shopify Tax transaction fees by order
+right from the billing page instead of reconciling one lump sum.

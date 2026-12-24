@@ -4,9 +4,160 @@
    "id": "2026-12-21",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "title": "Christmas week: shoppers convert, auctions hold",
-   "dek": "Stripe is testing AI-agent referral fees of up to 50% per order that refunds don't reverse, and Meta says Muse chat interests won't shape ads before 31 March. Google will let Shopping portfolios bid as low as 180% ROAS on a 200% target from 18 January. Common Thread's TikTok Shop cases now run from a $0.57 ROSI to $916K at 3.66x.",
+   "title": "Christmas week: online wins, auctions ease",
+   "dek": "Mastercard has US holiday ecommerce up 13.7% against 2.9% in stores, and Triple Whale's Meta CPM median slipped to $19.63. Google is testing ads inside AI Overviews and, per Common Thread, banning unauthorized AI agents from Ad Manager, SA360 and DV360 in January. Stripe is testing AI-agent referral fees of up to 50% that refunds don't reverse.",
    "items": [
+    {
+     "id": "tw-1224-cpm",
+     "date": "2026-12-24",
+     "pub": "Triple Whale",
+     "impact": 2,
+     "topics": [
+      "Benchmarks",
+      "Meta"
+     ],
+     "lib": "tw-weekly",
+     "label": "Benchmarks",
+     "to": "#triplewhale",
+     "headline": "Meta CPMs slip below $20 as conversion rates stop climbing",
+     "take": "Triple Whale's 24 Dec snapshot ($1M to $10M brands, 30 days to 23 Dec) has the middle of 12 industry medians for Meta CPM at $19.63, down from $20.24 on 21 Dec and lower in 10 of 12 industries. Store conversion rate held at 2.88% against 2.87%, but fell in 11 of 12 industries. Meta ROAS was 2.17x against 2.20x.",
+     "figs": [
+      "Meta CPM $19.63",
+      "Store CVR 2.88%",
+      "Meta ROAS 2.17x"
+     ],
+     "why": "The window now drops late-November peak days, so auction prices are easing while conversion flattens. Keep spend on for the post-Christmas sale traffic, but cut by your own daily CVR, not the cheaper CPM.",
+     "url": "https://benchmark.triplewhalelabs.com/",
+     "src": "Triple Whale benchmarks, snapshot of 24 Dec 2026",
+     "stat": {
+      "value": "$19.63",
+      "label": "median Meta CPM, 30 days to 23 Dec",
+      "sub": "$1M to $10M brands; $20.24 on 21 Dec"
+     },
+     "chart": {
+      "title": "Median Meta CPM across 12 industries, Triple Whale $1M to $10M brands (trailing 30 days)",
+      "views": [
+       {
+        "label": "Meta CPM",
+        "type": "line",
+        "unit": "$",
+        "labels": [
+         "3 Dec",
+         "7 Dec",
+         "10 Dec",
+         "14 Dec",
+         "17 Dec",
+         "21 Dec",
+         "24 Dec"
+        ],
+        "series": [
+         {
+          "name": "Median Meta CPM",
+          "data": [
+           19.27,
+           19.75,
+           19.87,
+           20.23,
+           20.18,
+           20.24,
+           19.63
+          ],
+          "color": "meta"
+         }
+        ]
+       }
+      ]
+     },
+     "points": [
+      "Snapshot of 24 Dec 2026: trailing 30 days, 24 Nov to 23 Dec, $1M to $10M revenue brands, any AOV",
+      "Meta CPM rose only in consumer electronics and lifestyle and boutique; health and beauty fell from $25.50 to $24.35",
+      "Store CVR rose only in health and wellness",
+      "Median of the 12 industry medians; Meta CPC $0.80 from $0.82, Google ROAS 5.23x from 5.34x"
+     ]
+    },
+    {
+     "id": "dtcnl-holiday-1223",
+     "date": "2026-12-23",
+     "pub": "Direct to Consumer",
+     "impact": 2,
+     "topics": [
+      "Benchmarks"
+     ],
+     "lib": "dtcnl-20261223",
+     "label": "Holiday sales",
+     "to": "#dtcnl",
+     "headline": "Mastercard: US holiday ecommerce up 13.7%, in-store up 2.9%",
+     "take": "Preliminary Mastercard SpendingPulse data cited by Direct to Consumer has US ecommerce sales up 13.7% year over year from 1 November to 20 December, against 2.9% in stores. Overall retail excluding gas and autos rose 5.7%. Electronics and software led at 18.4%; apparel rose 3% and jewelry 1%.",
+     "figs": [
+      "Ecommerce +13.7%",
+      "In-store +2.9%",
+      "Apparel +3%"
+     ],
+     "why": "The season's growth came online, but category mattered more than channel: apparel grew 3% overall. Judge your own Q4 against your category's number, not the 13.7% headline.",
+     "url": "https://www.directtoconsumer.co/newsletter/shopify-shell-holiday-gift-card-creative-battlbox-whatnot-strategy",
+     "src": "Direct to Consumer, 23 Dec 2026",
+     "stat": {
+      "value": "13.7%",
+      "label": "US ecommerce sales growth, 1 Nov to 20 Dec (Mastercard SpendingPulse, preliminary)",
+      "sub": "in-store +2.9%"
+     }
+    },
+    {
+     "id": "dtcnl-ai-ads-1223",
+     "date": "2026-12-23",
+     "pub": "Direct to Consumer",
+     "impact": 2,
+     "topics": [
+      "Google",
+      "AI",
+      "Measurement"
+     ],
+     "lib": "dtcnl-20261223",
+     "label": "Google AI ads",
+     "to": "#dtcnl",
+     "headline": "Google tests ads in AI Overviews and a credit for unclicked AI ads",
+     "take": "Direct to Consumer, citing the Wall Street Journal, says Google is testing ad positions, text formats and product carousels inside AI Overviews, and a pilot called Intentional Discovery with a conversational Sponsored section. Google also plans to test a metric that credits an AI ad seen without a click when the viewer buys later. Separately, Google Ads added a New branded searches column for YouTube and Demand Gen, counting first brand searches in 53 days, for allowlisted accounts.",
+     "figs": [
+      "Ads inside AI Overviews",
+      "View-without-click credit",
+      "53-day branded search window"
+     ],
+     "why": "Expect Google to report more conversions it didn't drive by click. Keep judging AI placements and YouTube by incrementality tests and blended MER, not by these new columns.",
+     "url": "https://www.directtoconsumer.co/newsletter/shopify-shell-holiday-gift-card-creative-battlbox-whatnot-strategy",
+     "src": "Direct to Consumer, 23 Dec 2026",
+     "stat": {
+      "value": "53 days",
+      "label": "lookback for Google Ads' new branded searches column (YouTube and Demand Gen)",
+      "sub": "allowlisted accounts only"
+     }
+    },
+    {
+     "id": "ctc-google-agents-1223",
+     "date": "2026-12-23",
+     "pub": "CTC",
+     "impact": 2,
+     "topics": [
+      "Google",
+      "AI"
+     ],
+     "lib": "ctc-google-agents-1223",
+     "label": "Google Ads",
+     "headline": "CTC: Google bans unauthorized AI agents from Ad Manager, SA360 and DV360 in January",
+     "take": "Common Thread published six pieces on 23 Dec: Google is banning unauthorized AI agents from Ad Manager, SA360 and DV360 in January 2027, is about to penalize paid AI visibility placements, and has a free Search Console MCP server. On Shopify, it reports product-level session tracking in Analytics and a chargeback reporting change with action due before October 2027. CTC's full text wasn't captured, so there are no figures beyond those dates.",
+     "figs": [
+      "January 2027 ban",
+      "Ad Manager, SA360, DV360",
+      "Search Console MCP"
+     ],
+     "why": "If any script, agent or tool touches your Google ad accounts, check before January that it runs through an approved API connection. Read CTC's full piece for exactly which tools count as unauthorized.",
+     "url": "https://commonthreadco.com/blogs/coachs-corner/google-is-banning-unauthorized-ai-agents-from-ad-manager-in-january-2027-here-is-what-every-ecommerce-brand-must-do-now",
+     "src": "Common Thread, 23 Dec 2026",
+     "stat": {
+      "value": "Jan 2027",
+      "label": "when Google bans unauthorized AI agents from Ad Manager, SA360 and DV360, per CTC",
+      "sub": "CTC's full text not captured"
+     }
+    },
     {
      "id": "dtcnl-stripe-1222",
      "date": "2026-12-22",

@@ -1,5 +1,7 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-25,CTC,Meta's New 90-Day Attribution Window Is Live: What Ecommerce Brands Must Turn On Now,https://commonthreadco.com/blogs/coachs-corner/metas-new-90-day-attribution-window-is-live-what-ecommerce-brands-must-turn-on-now,Blog,Meta;Measurement
+2026-12-25,2PM,Deep Dive: Feeding The Horses,https://2pml.com/2026/12/25/feeding-horses/,Memo,
 2026-12-24,Northbeam,"Broke influencers, agentic shopping, and Terminator robots with ""Wolverine blades""",https://themediabuyer.northbeam.io/p/broke-influencers-agentic-shopping-and-terminator-robots-with-wolverine-blades,Newsletter,AI
 2026-12-24,Modern Retail,Lowe’s breaks into venture capital investing (again),https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/,News,Retail
 2026-12-24,Modern Retail,Brands leverage SMS for targeted holiday flash sales,https://www.modernretail.co/marketing/brands-holiday-revenue-sms-flash-sales/,News,BFCM / Q4;Retail

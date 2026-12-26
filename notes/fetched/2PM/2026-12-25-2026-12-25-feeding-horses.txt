@@ -1,0 +1,447 @@
+Deep Dive: Feeding The Horses
+https://2pml.com/2026/12/25/feeding-horses/
+2026-12-25
+
+Deep Dive
+<1
+hp
+Shopify put an engine in front of every merchant this month. What the rest of the ecosystem does next is a 140-year-old question.
+A Man Named Karl Benz
+“Have you heard of a man named Karl Benz?”
+It is 1886, and the honest answer for nearly everyone alive is no. The world moves by horse. Every merchant in every city depends on an animal to carry what he sells, and an entire economy has grown up around that animal: blacksmiths, liverymen, harness makers, feed dealers, and carriage builders. Each of them has every reason to believe that the next 50 years will look like the last 500.
+On January 29 of that year, an engineer in Mannheim
+applies for German patent number 37435
+for a “vehicle powered by a gas engine.” It has three wheels and one cylinder. It makes less than one horsepower, which means that the first automobile could not outpull the animal that it was built to replace. He
+drives it in public that July
+. The newspapers notice. The market does not.
+I have spent more time thinking about what happened next than about the invention itself. Benz had the patent, and he had the product. For two years, he had almost no one to sell it to, and by most accounts he was more comfortable perfecting the machine than selling it. It was his wife who broke the stalemate. In August of 1888, Bertha Benz, who had put her dowry into the company,
+took the car at dawn without telling him
+. She loaded their two teenage sons and drove roughly 60 miles from Mannheim to her mother’s home in Pforzheim. She bought fuel from a pharmacy in Wiesloch. She cleared a clogged fuel line with a hatpin and had a cobbler nail leather onto the brakes. By the time she arrived, a curiosity had become a proof, and the Benz
+went on sale that same year
+.
+I spent a good part of my career as a marketer, and I recognize the move. A demonstration in public, at your own risk, will always outsell an explanation. Karl built a machine. Bertha built the reason to believe in it.
+Now imagine hearing his name in 1886 and building on the idea of the horseless carriage immediately and persistently. Imagine being the blacksmith who learned the engine, the carriage builder who learned the chassis, or the feed dealer who began to stock fuel. Very few of them did.
+Are you a
+systems builder
+or just a thinker?
+Can you build a
+brand
+or just a product?
+Those two questions sorted an industry in the 1890s. I contend that they are sorting ours this month.
+The Ones Who Lost
+Being first did not save anyone.
+The idea crossed the Atlantic quickly, and America answered it the way America answers every good idea, by founding companies. Frank and Charles Duryea built the first successful American gasoline car in Springfield, Massachusetts in 1893. They
+won the country’s first automobile race
+two years later, and their company
+sold 13 cars
+before the brothers turned on each other. Alexander Winton of Cleveland came next. By the end of the decade, he was
+the largest maker of gasoline automobiles in the United States
+, and he carried himself like it. He interviewed a young engineer named Henry Ford and
+sent him home without a job
+. When a customer named James Packard complained about his car, Winton is said to have told him to go build a better one. Packard did.
+Ford’s own early record was no better. His Detroit Automobile Company was founded in 1899 and
+dissolved in 1901
+. His second venture
+pushed him out in 1902
+with $900 and the rights to his own name, and then it reorganized as Cadillac. But between those two failures, Ford did what Bertha Benz had done 13 years earlier. On October 10, 1901, at a horse track in Grosse Pointe, the unknown Ford
+raced the famous Winton and won
+. His engineering had not attracted investors. The publicity did.
+The arithmetic of that era should humble anyone who believes that being early is the same as being right. In 1899, 30 American manufacturers built 2,500 vehicles.
+Some 485 companies entered the business
+in the decade that followed, and
+more than 250
+were building cars when the Model T arrived in 1908. By 1927, there were
+44
+.
+The arithmetic of that era
+American automakers in business
+1899
+30 companies
+30
+1908
+250+ companies
+250+
+1927
+44 companies
+44
+Some 485 companies entered the business in the decade after 1899.
+Ford Motor Company was the third attempt. It opened in 1903 with
+$28,000 from 12 investors
+. The Model T followed in 1908 with
+20 horsepower
+and
+a price of $850
+. It is important to note that the engine was never the advantage, because plenty of companies had engines. Ford had a system: a production line, a dealer network, a price that fell to $260 as the volume grew, and suppliers who grew up alongside him.
+Two of those suppliers were machinists named John and Horace Dodge. In 1903, they
+made nearly every part
+of the first Fords. When Ford fell behind on his bills, they
+took 10 percent of the company
+in place of what they were owed. For a decade, they were the most important partner in the most important ecosystem in American industry. By one estimate, they supplied
+60 percent of the value
+of every car that Ford assembled. They
+shipped their last Ford part
+on July 15, 1914. That November, they drove the first Dodge. Five years later, Ford paid them
+$25 million
+for their shares.
+A few of the horse people made it across, too. Studebaker was the largest wagon builder in the world, and it was
+the only top-ranked carriage maker
+to become a top-ranked automaker. Billy Durant ran
+the largest carriage company in the country
+before he founded General Motors in 1908. Both had every sunk cost and every incentive to defend the animal. They chose the engine while their carriages were still selling.
+I take three things from that history. The men who were first were mostly inventors, and most of them lost. The men who won were systems builders who understood publicity. And the partners who rose beside them, the Dodges above all, treated another man’s platform as an education and never as a pension.
+Exhibit 1
+·
+From the Benz patent to the Model T
+1886 to 1914
+1886
+1890
+1894
+1898
+1902
+1906
+1910
+1914
+1886
+Benz patents the Motorwagen
+1886
+1888
+Bertha Benz drives to Pforzheim
+1888
+1893
+Duryeas build first U.S. gas car
+1893
+1901
+Ford beats Winton at Grosse Pointe
+1901
+1903
+Ford Motor Company opens
+1903
+1906
+Firestone ships 2,000 tire sets
+1906
+1908
+Model T: 20 horsepower, $850
+22 years
+1908
+1911
+First Indianapolis 500
+1911
+1914
+Dodge brothers build their own car
+1914
+The partners who outlasted the era, Firestone and the Dodges, arrive in its second half.
+Hooves and Firestones
+In commerce, there were horses in front of the merchants. Now, there are engines in front of them.
+Where there were hooves, there are Firestones.
+I chose that name on purpose. Harvey Firestone began his career selling buggies for his cousin’s
+Columbus Buggy Company
+, a firm that the automobile would eventually put out of business. He left to make rubber tires for carriages, and he saw where the wheels were going before most of his customers did. In 1906, he
+delivered 2,000 sets of tires to Ford
+, which was the largest order that the young industry had placed. Five years later, the car that won
+the first Indianapolis 500
+rode on his rubber. Firestone never built an engine. He built the part that met the road.
+December has been clear about where our own road is going.
+Gadget
+, the platform on which a generation of developers built custom Shopify apps, announced in November that it is shutting down. Its support desk closes on December 31, and its servers go dark on March 31. The founders wrote that the tools developers use are changing faster than a company of their size can afford to follow. On December 23,
+Commerce
+, the parent of BigCommerce, agreed to be taken private by Haveli Investments at $4.15 a share. That is an enterprise value of roughly $380 million. Shopify
+books that much revenue
+about every nine days.
+And on December 21, Shopify
+released Shell
+. It is the first product of Shopify Labs, and it is included with every Shopify plan. A team of AI agents led by Sidekick builds custom software on a merchant’s live data. The merchant describes the loyalty program, the wholesale portal, or the returns dashboard that the business needs, and the agents build it as a draft for review. Tobi Lütke
+introduced it
+as “an agentic harness for your business.” Shopify’s own announcement promised “fast updates and sharp edges.” Shell launched with
+28 blueprints
+, among them reviews, loyalty, bundles, pre-orders, and wholesale. Somebody already sells an app in every one of those categories.
+One month
+December 2026, and the deadline after it
+Dec 21
+Shopify releases Shell, the first product of Shopify Labs.
+Dec 23
+Commerce, the parent of BigCommerce, agrees to go private at $4.15 a share.
+Dec 31
+Gadget closes its support desk.
+Mar 31
+Gadget’s servers go dark.
+Things will happen faster now. Accidents will happen. A few already have: one early tester
+built a subscription app that could not charge a renewal
+and a raffle that filled itself with fake entries. Sports will be built. Legends will be made.
+In the same month that Gadget closes its support desk, Commerce agrees to go private, and Shell arrives, technologists, salespeople, agency leaders, and everyone in between have a choice to make.
+A Sales Organization
+Shopify is an intensely driven sales organization, and I mean that as a compliment.
+In the third quarter, it
+reported $3.74 billion in revenue
+, up 32 percent, on $119 billion of merchandise volume. Its finance chief noted that the fourth quarter
+would be the seventh in a row
+of growth in the low 30s. When Harley Finkelstein closed the second quarter by telling investors that
+“no one else comes close,”
+he was speaking the native language of a company that keeps score.
+A company that keeps score
+Shopify, third quarter of 2026
+$3.74B
+in revenue for the quarter, up 32 percent.
+$119B
+of merchandise volume behind it.
+7 in a row
+quarters of growth in the low 30s, counting the fourth.
+4 of 5
+revenue dollars, or nearly that, come from merchant solutions.
+The score is kept in volume. Nearly four of every five dollars of Shopify’s revenue come from
+merchant solutions
+, which is to say from payments and services that rise as its merchants sell more. Subscription software is the smaller business. A merchant who sells more is worth more to Shopify than any app that the merchant rents. A merchant who leaves is worth nothing.
+Agencies are scored the same way. I work inside one, so I read the scorecard as a participant. Beginning January 1, the partner tiers will be
+judged on two numbers
+: the merchandise volume attributed to a partner, and the number of shops that the partner has brought in. Diamond, the new top tier, requires $500 million of attributed volume across four years. The program does not ask how elegant an agency’s code is. It asks how much commerce the agency moved onto Shopify.
+But a sales organization alone would not unsettle anyone. The engineering culture is what makes this one formidable. Shopify’s engineers
+reported in November
+that during a rewrite of their own app, weekly code changes ran at 11 times the prior year’s volume. Shell went out four days before Christmas as an experiment, with its flaws disclosed in the announcement. The launch posts from Tobi and Shopify
+passed half a million views
+in under 10 hours, and Harley was
+running it on his own tea store
+the same day. This is a company that rewards fast, capable, thoughtful engineering, inside its own walls and across its ecosystem. It wants to win the future as the ground shifts beneath us, nearly weekly.
+Shell is what happens when the two halves work on the same problem. Merchants have complained for years that the monthly bill for apps keeps creeping upward. Shopify answered them with software that keeps the merchant, the data, and the payments on Shopify. Whether that answer was fair to partners is a separate question. The partners have been asking it loudly.
+The Case Against
+The reaction was immediate, and much of it was angry.
+One tally of roughly 300 posts about Shell,
+relayed by a developer who runs three apps
+, counted 72 as positive and 54 as worried for app makers and agencies. The worried ones deserve to be read in their own words. Several come from people who have built on Shopify for a decade.
+Exhibit 2
+·
+The case against, in the critics’ own words
+December 21 to 23
+ALL
+10
+X
+6
+LINKEDIN
+3
+FORUM
+1
+Davis
+founder of Libautech
+X
+Dec 22
+Asked Shell to copy every bundle and upsell built with his own app, then to disable the app. He reports that it did both.
+“It copies your app, then removes it.”
+Jonathan Osborn
+of a Platinum agency that is also a theme and app partner
+X
+Dec 23
+“The new Shopify is being built without partners.”
+Partners learned of Canvas and Shell on launch day, and neither shipped with support for partner themes or apps.
+Bogdan Dogaru
+agency CTO and co-founder
+LinkedIn
+Dec 23
+“Shopify is slowly killing the ecosystem that built it.”
+He argues that pages and small apps are no longer something an agency can sell.
+TwistedAndy
+X
+Dec 22
+Calls Shell a mistake. Merchants cannot review what agents build on live data, capable merchants will ask why they pay Shopify at all, and partners lose their reason to invest.
+Mat De Sousa
+app founder
+X
+Dec 23
+In a poll he ran of Shopify partners last year, 82.5 percent did not trust Shopify to stay out of competition with them. His complaint is that Shell was built without telling app founders.
+Axel Hardy
+app developer since 2019
+X
+Dec 22
+Ends the year well below his peak revenue and, for the first time in seven years, does not know what the next chapter holds for independents.
+sandesh
+app developer
+X
+Dec 21
+Has never felt more that
+“the writing’s on the wall.”
+He sees no reason for apps to be recommended inside Shell at all.
+Ash Ome
+agency founder
+LinkedIn
+Dec 21
+“As a merchant, I love it. As an agency founder, I hate it.”
+Joe Khoury
+JMK Ventures
+LinkedIn
+Dec 22
+Calls Shell a canary in the coal mine for software companies. Platforms will eat parts of their own app ecosystems to survive AI.
+J_J
+app developer
+Shopify developer forum
+Dec 21
+Shopify answered the merchant’s loudest complaint, the monthly app bill, at the developer’s expense.
+Beneath the anger sits a specific grievance, and it predates Shell.
+An open letter
+to Shopify’s leadership, last updated five days before the launch, carries the signatures of 111 developers and 13 agencies. Its first request is 30 days of notice before changes that affect how merchants find apps. Osborn makes the same point from the agency side. Online Store 2.0 came with months of preparation. Canvas and Shell arrived on launch day. Developers have been told that a plan for apps will follow in January.
+Yet not everyone who has stood on the receiving end is mourning. Oisin O’Connor founded Recharge. He
+wrote
+that his stomach dropped in 2020, when Shopify called to say that it was bringing subscriptions into the platform. Recharge reinvented itself, and it is five times larger today. His verdict on any app that a single prompt can replace is that it “doesn’t deserve to survive.” PJ Celis of Judge.me
+was colder about it
+: merchant value comes first, and nothing in Shopify’s strategy says that more app developers is better. Arvind Krishnan
+wrote
+that Shopify does not owe developers anything, and that the sooner they accept it, the faster they can build what comes next.
+Where I Sit
+I should say where I sit before I say what I think.
+In 2011, Kevin Lavelle and I
+chose Shopify over Magento
+for Mizzen+Main. We did not have the money to hire technical talent, and we did not have the patience to manage it while we were learning manufacturing and customer acquisition. We were exactly the kind of rebels that Shopify said it was arming. Today, I work inside a Shopify Platinum agency, which is the tier that Jonathan Osborn’s firm holds as well. I have been the merchant, I am now the partner, and I have written about this company at 2PM through both.
+Exhibit 3
+·
+The 2PM file on Shopify
+2019 to 2026
+June 2019
+Shopify Unite and Network Effects
+Tobi, Harley, and team had stumbled upon an advantage that no rival could ship: a partner ecosystem that produced referred sales, public relations, and believers.
+February 2020
+No. 345: The Arming of the Rebels
+Arming rebels takes tools, money, and psychological support. Shopify had supplied the first two.
+July 2020
+Shopify’s ‘Cool Kid’ Paradox
+Tobi’s product focus is intense. Suggest an idea outside of the pipeline and he will explain why Shopify is not the company to build it.
+December 2021
+Frenemies, Part 2
+Amazon shut down its Shopify competitor in 2015. A former executive later said that Shopify “made us look like fools.”
+October 2022
+Shopify POS Go’s Challenge
+The mission has long been to arm the rebels. The business model changes as the rebels do.
+December 2026
+Super Memo: Counterfeit Commerce
+The culture of fast money has Shopify in its crosshairs.
+Three Hunches
+It was 1999, and it was perhaps the first time that I heard the phrase “arm the rebels.” I was 16 years old, standing in a home in River Oaks, listening to Joanne Herring. I
+wrote about that room
+in 2020, and I closed the essay by telling Shopify to do whatever it could “to make sure that they win.” I contend that Shell is Shopify doing exactly that. I also contend that many of us have forgotten who “they” are.
+The first hunch is that we have misread our own slogan.
+The rebels were always the merchants. Somewhere along the way, many of us in the ecosystem promoted ourselves into that role. Shell is a reminder of who the arms were for. Shopify’s responsibility is to the merchant. The ecosystem, the infrastructure, and the tailwinds exist for the merchant, too. The task that falls to the rest of us is to make those three things stronger and more meaningful. For the agencies that sell, the task is to make them larger.
+The second is that Tobi is an entrepreneur at heart.
+So is Harley. So are many of the people around them. Tobi was a snowboard merchant in 2004 who
+built his own store
+and then discovered that the software was the better business. In those years, he lived in his in-laws’ house while his father-in-law
+wrote checks to help make payroll
+. Harley was a law student
+selling T-shirts
+who became one of the platform’s first merchants in 2006. When they built Shopify, there was no ecosystem. There was no infrastructure to build upon. There were no tailwinds to push them. The App Store
+did not open until 2009
+. I do not think that people who built from nothing hear a complaint about conditions the way the rest of us do.
+The third is a concession.
+In 2020, I argued that psychological support was the part of the bargain that Shopify had been slowest to provide. The critics above are making that argument on their own behalf. On the narrow matter of notice, I think they are right. A company that asks agencies and developers to stake their payrolls on its roadmap gains very little by letting them learn of its most consequential launches from a post on X.
+What Can You Build Now?
+Stand where Tobi stood in 2004 and look at what sits on the table today.
+There is a checkout. There is a payments rail, a catalog that agents can read, and distribution to millions of merchants. Now, there is an agent that writes software against live commerce data. He would have given a great deal for any one of them. So the question that I would put to every agency and every app developer is the one that I suspect he would ask in return. What can you build now?
+If you make apps, build what a prompt cannot. Gil built apps before he joined Shopify, and he
+published the list a year ago
+: distribution across merchants and buyers, connections to outside services, regulatory and legal compliance, and work that is still cheaper to buy than to perfect in-house. Shell launched with
+built-in connections
+to Klaviyo, Gorgias, and Notion. That tells you where a durable app sits in the new arrangement. It sits where Firestone sat. The founders who asked Shell to clone their own apps learned something useful either way.
+One observer
+drew the sharper lesson: a feature can be recreated in a handful of prompts, but no number of prompts will put it in front of a million merchants.
+If you run an agency, there are two honest ways to matter. The first is engineering. Somebody has to know what to build. Somebody has to move the large store without losing an order, connect Shopify to a 20-year-old ERP, and answer the phone on Black Friday when the thing that an agent built stops working. The second is sales. Shopify has told us in plain numbers that it values the partner who makes the ecosystem larger, and this month has supplied the openings. Merchants on Commerce are about to have a new owner. Every custom app hosted on Gadget needs a new home by March 31.
+If you are a merchant, the engine is for you. So is the responsibility, because under Shopify’s terms the merchant
+answers for whatever the agents build
+. One of the critics wrote that there is a reason cars do not put ignition timing on the dashboard. The Model T did. Its driver
+set the spark by hand
+with a lever beneath the steering wheel, and
+15 million buyers
+learned to do it. Early engines expose their controls. The controls disappear as the machine matures, and the advantage goes to the people who learned to drive while the lever was still there.
+Exhibit 4
+·
+The 1908 map of 2026
+Eight roles, twice
+Then
+Now
+What it teaches
+Ford, on his third attempt
+to
+Shopify
+The winner builds the system around the engine and sells it relentlessly.
+The Model T’s 20 horsepower
+to
+Shell
+The engine goes to every buyer, at a price the old trades cannot match.
+The driver
+to
+The merchant
+The machine exists for the person behind the wheel.
+The Dodge brothers
+to
+Engineering agencies and serious app builders
+Learn another man’s platform from the inside, then build a name of your own.
+Harvey Firestone
+to
+Apps that Shell connects to and cannot copy
+Own the part that meets the road.
+Ford’s dealers
+to
+Agencies that sell
+Make the market larger and you will be paid for it.
+Studebaker and Durant
+to
+Incumbents willing to convert
+Choose the engine while the carriages are still selling.
+Alexander Winton
+to
+First movers who will not adapt
+Being first is not the same as being right.
+The two questions from Mannheim still sort the field. A thinker reads about Shell and writes a eulogy for the App Store. A systems builder opens it, learns what it cannot do, and builds that. The second question works the same way. A product is a feature that a prompt can copy. A brand is the reason that a merchant never bothers to try.
+Feeding Horses
+Karl Benz’s first engine made less than one horsepower, and the men who fed horses for a living were right to find it unimpressive. It took 22 years to get from that engine to the 20 horsepower of the Model T. It will not take 22 years this time.
+Shopify will keep selling. It will keep rewarding the people who build quickly and well on behalf of the merchant, and it was never going to wait until the rest of us felt ready. That leaves each of us with the choice that faced every blacksmith, liveryman, and carriage builder who heard an unfamiliar name in 1886.
+Are you feeding a horse?
+Or are you fueling
+20 of them?
+Research and Writing by Web Smith
+Sources
+Shopify and Shell:
+Shopify’s announcement
+,
+Tobi Lütke’s launch post
+,
+Shopify’s third-quarter 2026 results
+,
+the 2027 Partner Program tiers
+,
+Paul Rogers on Shell
+,
+TechTimes on Shell’s terms
+The month:
+Gadget’s wind-down notice
+,
+Commerce’s announcement of the Haveli acquisition
+The reaction:
+the posts linked in the table above,
+the partner open letter
+,
+Taylor Sicard’s launch-day read
+,
+Shopifreaks
+The 2PM archive:
+Shopify Unite and Network Effects
+(2019),
+No. 345: The Arming of the Rebels
+(2020),
+Shopify’s ‘Cool Kid’ Paradox
+(2020)
+The history:
+Mercedes-Benz Group
+,
+German Patent and Trade Mark Office
+,
+The Henry Ford
+,
+History.com
+,
+Smithsonian Libraries
+,
+IEEE Spectrum
+,
+the 1919 Ford Manual
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like this:
+Like
+Loading…

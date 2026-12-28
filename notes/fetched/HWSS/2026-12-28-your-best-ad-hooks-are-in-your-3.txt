@@ -1,0 +1,51 @@
+Your Best Ad Hooks Are in Your 3- and 4-Star Reviews
+https://newsletter.curtishowland.com/p/your-best-ad-hooks-are-in-your-3
+2026-12-28
+A pet odor spray’s reviews said it saved marriages. I’d score your own reviews for lines like that and test the best ones at $20/day.
+
+John Hefter (Thrasio’s co-founder) told the Angry Orange story on Operators. When the pet odor spray’s listing came across his desk, he called it the “worst listing I’ve ever seen,” with a label that looked like it belonged in a vape store.
+But the reviews were 100% organic, he said, and customers were writing that it saved their marriage. Thrasio bought it, and their case study says trailing 12-month revenue went from $2.5M to $23.1M.
+How I’d turn reviews like that into Meta ads:
+Step 1: Export Your 3- and 4-Star Reviews
+Not 5-stars (too positive). Not 1-stars (complainers).
+3s and 4s tell you what’s good AND what’s missing.
+On Amazon, a quarter of the spray’s 129,419 ratings are 3s and 4s (15% four-star, 10% three-star).
+Pull your last 500. Helium 10 or any scraper, doesn’t matter how you get them.
+I pulled 20 of the spray’s 3- and 4-star reviews from Chewy for this and sorted what they said:
+The sprayer is the “what’s missing” part, and it goes to whoever runs product. The hooks come out of what’s good.
+Ignoring 5 starts isn’t a strict rule but too many people go to ONLY 5 stars which tend to be more generic.
+If someone hates the sprayer but still loves the product? Thats valuable info that you’ve tapped a key desire and you should lean into that.
+Step 2: Score Each Review
+Review Score
+= (Emotional Language × 2) + (Repeat Purchase × 5) + (Competitive Comparison × 3) + (Use Case Expansion × 2)
+(Again thank you to John for sharing his paradigm here)
+What to look for:
+Emotional: “I can’t believe this worked” (score it 1-10)
+Repeat purchase: “Buying my 3rd bottle” (yes = 5 points)
+Competitive: “Tried 6 products before this” (yes = 3 points)
+Use case: “Bought for X, now use for Y and Z” (yes = 2 points)
+Max score is 30, and emotion alone can be 20 of it (10 × 2).
+Read them before you trust the math. One of the Chewy 3-stars says “This is my second one.” That’s 5 points for a repeat purchase, but they only bought it again because the first sprayer arrived broken.
+Sort by score. I’d keep the top 20%. Out of 500 reviews, that’s 100.
+Step 3: Turn the Top 20% Into Hooks
+Four hooks to start from:
+“I was about to spend $3,000 replacing carpet. Then I found this orange bottle.”
+“I bought this for one room. Now I use it in 6 places.”
+“This product saved my marriage. (And my dog.)”
+“I don’t believe in miracle products. But this proved me wrong.”
+The best line in the Chewy pull already fits the first one. It’s buried in a 4-star review that complains about the nozzle:
+Use exact customer language. THEIR voice.
+(On accounts we vectorize all the reviews and compare them against our ad transcripts, to find what customers keep saying that none of our ads do. Another good way to do this at scale if thats your style).
+Step 4: Scale!
+We chunk ads into ABO adsets and scale inside ABO + break out into ASC for our structure (most of the time, it changes account to account).
+That’s what I use after 40,000+ ads. If you’re already past the first two, go off your own averages.
+Hit reply with the best line you find in your 3s and 4s.
+Happy New Year!
+Curtis
+Sources:
+Operators E134: Thrasio: The Truth, with co-founder John Hefter
+Thrasio case study: Angry Orange, $2.5M to $23.1M
+CPSC recall notice, Jan 22, 2026
+Angry Orange Pet Odor Eliminator on Amazon
+(ratings as of Nov 26, 2026)
+Chewy reviews, Angry Orange Pet Odor Eliminator Spray

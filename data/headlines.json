@@ -1,6 +1,114 @@
 {
  "weeks": [
   {
+   "id": "2026-12-28",
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "title": "Q5 week: cheaper auctions, softer conversion",
+   "dek": "Triple Whale's median Meta CPM fell to $18.38 in the 30 days to 27 Dec, lower in all 12 industries, but store conversion fell to 2.77% and Google ROAS slipped to 4.93x. Curtis Howland's year-end issue turns 3- and 4-star reviews into Meta hooks tested at $20 a day.",
+   "items": [
+    {
+     "id": "tw-1228-cpm",
+     "date": "2026-12-28",
+     "pub": "Triple Whale",
+     "impact": 2,
+     "topics": [
+      "Benchmarks",
+      "Meta",
+      "Google"
+     ],
+     "lib": "tw-weekly",
+     "label": "Benchmarks",
+     "to": "#triplewhale",
+     "headline": "Meta CPMs fall to $18.38 as conversion rates drop in every industry",
+     "take": "Triple Whale's 28 Dec snapshot ($1M to $10M brands, 30 days to 27 Dec) has the middle of 12 industry medians for Meta CPM at $18.38, down from $19.63 on 24 Dec and lower in all 12 industries. Store conversion rate fell to 2.77% from 2.88%, also lower in all 12. Meta ROAS was 2.14x against 2.17x and Google ROAS 4.93x against 5.23x.",
+     "figs": [
+      "Meta CPM $18.38",
+      "Store CVR 2.77%",
+      "Google ROAS 4.93x"
+     ],
+     "why": "The window has now dropped Black Friday, so cheaper auctions come with weaker conversion, and ROAS is slipping on both Meta and Google. Keep post-Christmas spend tied to your own daily CVR and CAC; a lower CPM alone is not a reason to raise budgets.",
+     "url": "https://benchmark.triplewhalelabs.com/",
+     "src": "Triple Whale benchmarks, snapshot of 28 Dec 2026",
+     "stat": {
+      "value": "$18.38",
+      "label": "median Meta CPM, 30 days to 27 Dec",
+      "sub": "$1M to $10M brands; $19.63 on 24 Dec"
+     },
+     "chart": {
+      "title": "Median Meta CPM across 12 industries, Triple Whale $1M to $10M brands (trailing 30 days)",
+      "views": [
+       {
+        "label": "Meta CPM",
+        "type": "line",
+        "unit": "$",
+        "labels": [
+         "3 Dec",
+         "7 Dec",
+         "10 Dec",
+         "14 Dec",
+         "17 Dec",
+         "21 Dec",
+         "24 Dec",
+         "28 Dec"
+        ],
+        "series": [
+         {
+          "name": "Median Meta CPM",
+          "data": [
+           19.27,
+           19.75,
+           19.87,
+           20.23,
+           20.18,
+           20.24,
+           19.63,
+           18.38
+          ],
+          "color": "meta"
+         }
+        ]
+       }
+      ]
+     },
+     "points": [
+      "Snapshot of 28 Dec 2026: trailing 30 days, 28 Nov to 27 Dec, $1M to $10M revenue brands, any AOV",
+      "Meta CPM fell in all 12 industries; health and wellness is still the highest at $25.28, from $26.79",
+      "Store CVR fell in all 12 industries",
+      "Median of the 12 industry medians; Meta CPC $0.77 from $0.80"
+     ]
+    },
+    {
+     "id": "hw-reviews-1228",
+     "date": "2026-12-28",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Creative",
+      "Meta"
+     ],
+     "lib": "howland-ss-your-best-ad-hooks-are-in-your-3",
+     "label": "Creative hooks",
+     "headline": "Mine 3- and 4-star reviews, not 5-stars, for your next Meta hooks",
+     "take": "Howland scores reviews for emotional language, repeat purchase, competitor comparison and new use cases (max 30 points), keeps the top 20% and turns them into hooks in the customer's own words, tested at $20 a day. His example is Angry Orange, where a quarter of 129,419 Amazon ratings are 3s and 4s; Thrasio's case study puts its trailing revenue at $2.5M to $23.1M.",
+     "figs": [
+      "Top 20% of reviews",
+      "$20/day tests",
+      "Max score 30"
+     ],
+     "why": "Pull your last 500 3- and 4-star reviews before January briefs and write five hooks from the highest scorers. Read each review before trusting the score: his own pull had a repeat buyer whose first sprayer arrived broken.",
+     "url": "https://newsletter.curtishowland.com/p/your-best-ad-hooks-are-in-your-3",
+     "to": "#hw-news",
+     "src": "Curtis Howland newsletter, 28 Dec 2026",
+     "stat": {
+      "value": "20%",
+      "label": "of scored reviews kept as hook material",
+      "sub": "100 out of 500"
+     }
+    }
+   ]
+  },
+  {
    "id": "2026-12-21",
    "start": "2026-12-21",
    "end": "2026-12-27",

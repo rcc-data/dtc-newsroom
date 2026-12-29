@@ -1,0 +1,175 @@
+2026 Ecommerce Year in Review: AI Commerce, Platform Updates & DTC Acquisitions
+https://www.directtoconsumer.co/newsletter/biggest-ecommerce-stories-dtc-acquisitions-2026
+2026-12-28
+
+Good morning. Hope the leftovers are holding up.
+Charcuterie for breakfast is socially acceptable this week, and so is rereading a year of ecommerce news in your pajamas. We won’t judge either one.
+Here’s what you’ll find in today’s newsletter:
+📰 The biggest ecommerce stories from every month of 2026
+🤝 The major DTC mergers and acquisitions of the year
+🏛️ Three more 2026 headlines
+Before we dive in, here’s how Hiya and 43 other DTC brands are planning 2027. 👀
+---
+💰 Hiya lost money on every first order. Then it sold for $260M.
+Every playbook says to make first orders profitable. Hiya’s founders broke that rule on purpose, and how they made it work is inside the
+2027 DTC Brands Report
+.
+We spent a year on the DTC Podcast pressing top founders on what drove growth, then asked
+where their money is going in 2027
+, the question they usually dodge in public.
+📈 O Positiv’s
+TikTok Shop side project that hit
+$70K a day
+💬 How
+Bobbie
+owned
+91% of its category conversation
+with 4% market share
+🛒 Why
+Flex
+said no to Target twice and still landed in
+30,000 stores
+Plus their 2027 plans in their own words. It’s free to read, with
+no email required
+.
+See how Hiya and 43 other DTC brands are planning 2027
+*This report was created in partnership with Bundle.
+---
+📰 The stories that reshaped ecommerce in 2026
+In January, ChatGPT announced ads. By November, it had a wallet.
+In between, the Supreme Court took on tariffs, Allbirds agreed to sell its assets, and Amazon shut out Meta’s shopping agent.
+🗣️ January: ChatGPT put ads on the menu
+OpenAI announced
+plans to test advertising in the U.S. on ChatGPT’s Free and Go tiers
+, with ads shown separately from organic answers.
+The big unknown was whether research chats could drive purchases at a competitive CAC.
+⚖️ February: The Supreme Court takes on tariffs
+On Feb. 20, the Supreme Court ruled
+6 to 3
+that the International Emergency Economic Powers Act did not authorize the president to impose tariffs.
+Tariffs imposed under other authorities stayed in place, leaving pricing, purchasing, and potential refunds uncertain for importers.
+👟 March: Allbirds’ $39 million reality check
+Allbirds
+agreed to sell its intellectual property and certain other assets and liabilities to American Exchange Group for an estimated $39 million
+.
+A sobering $39 million deal for anyone who spent the early DTC years studying Allbirds.
+🔎 March: ChatGPT learns to shop the Shopify catalog
+OpenAI expanded product discovery using Shopify Catalog data
+, so shoppers could compare products in chat, then buy on the merchant’s site.
+That month,
+OpenAI confirmed it was ending ChatGPT Instant Checkout
+to focus on product discovery and let merchants keep their own checkout. ChatGPT would find the product, and the brand would keep the sale.
+🏭 April: Wholesale without the Shopify Plus bill
+Shopify
+extended foundational B2B features to Basic, Grow, and Advanced plans
+, including company profiles, wholesale catalogs, and payment terms, so wholesale and DTC could run together without upgrading to Plus.
+🧪 Also in April: ChatGPT ads got a little less exclusive
+A small group of advertisers
+gained access to an early ads manager
+. Digiday reported that the pilot’s minimum spending commitment had dropped to
+$50,000
+, though access was still limited.
+🧺 May: Google wants a cart across the whole web
+Google unveiled Universal Cart
+, one cart designed to work across different merchants and across Search and Gemini.
+Shoppers could track prices, compare products, and check out there while the retailer stayed the merchant of record, so they could skip your homepage.
+🛠️ June: Shopify hands developers the keys to agentic commerce
+Shopify’s Spring Edition made
+its agentic commerce infrastructure self-serve for developers
+, including Universal Commerce Protocol and the Catalog API.
+Product titles, variants, availability, and checkout now belong on your AI commerce checklist.
+📮 July: Your €3 EU parcel duty could cost more than €3
+An interim
+€3 customs duty took effect on covered parcels valued below €150
+. It applied to each distinct tariff category inside a parcel, so mixed boxes could owe more than €3.
+📱 August: TikTok Shop put up serious numbers
+Consumer Edge’s July data put
+TikTok Shop at approximately 2% of U.S. online retail spending
+, ahead of Target’s online business in that dataset.
+Before scaling TikTok Shop in 2027, run the math on affiliate commissions, discounts, fulfillment, and repeat rates.
+🚫 September: Amazon says no to Meta’s shopping agent
+Amazon blocked Meta’s Muse shopping agent
+. The fight raised an uncomfortable question: which shopping agents will be allowed to reach your products?
+🤖 October: Meta’s AI starts freelancing on live ads
+Some advertisers
+reported unwanted AI changes to live Meta advertising
+, including images and other additions they hadn’t approved.
+Checking creative before upload was no longer enough. Live ads, enhancement settings, and landing pages needed another look after launch.
+💳 November: ChatGPT got itself a wallet
+OpenAI introduced Businesses in ChatGPT in beta
+, giving eligible businesses tools to manage their information and see engagement insights.
+ChatGPT Wallet followed
+, initially letting eligible U.S. Pro users approve purchases through their personal AI agent. Payment tokens protected card details, with a security check on each purchase.
+Back in March, OpenAI had handed checkout back to merchants. By November, eligible shoppers could find products, interact with businesses, and approve purchases without leaving the chat.
+💪 December: Big Food went shopping
+Hershey bet big on protein with its
+agreement to buy BUILT Brands
+for
+$2.8 billion in cash
+, plus up to
+$400 million
+in contingent payments. Closing is expected in early 2027, subject to approvals and other conditions.
+Lemme went from selling online to Ulta, Target, and Walmart before
+Germany’s The Quality Group agreed to buy it
+, opening more markets for the supplement brand co-founded by Kourtney Kardashian Barker. Lemme projected more than
+$250 million in 2026 revenue
+, and WWD reported a
+$1 billion deal
+, citing industry sources.
+---
+Before we get into M&A, here’s a quick note on DTC Dines. 🥂
+🍽️ Dinner with vetted founders, on us (2027 cities are live)
+The best ecommerce conversations happen off the record.
+At
+DTC Dines, 25 to 40 founders and senior operators
+spend an evening around one table trading what’s working and what isn’t. No stage, slide decks, or recordings, and
+dinner and drinks are on us
+. 🍷
+We review every application to keep the table full of
+real peers
+. The first 2027 cities are open now, or you can join the list for yours. ✨
+See the 2027 cities and apply
+---
+BUILT and Lemme weren’t the only big checks written this year.
+💊
+P&G agreed to buy supplements brand Thorne
+for
+$3.8 billion in cash
+, L Catterton announced on Aug. 4, in one of the year’s biggest bets on wellness brands.
+🥬
+Unilever agreed to buy greens supplement gummy brand Grüns
+on April 9. Unilever didn’t disclose terms at announcement, though industry sources estimated the deal at about
+$1.2 billion
+, and it closed on June 1.
+🥤
+Danone agreed to buy Huel
+in a
+€1 billion
+deal on March 23. The agreement would bring the British meal supplement maker, whose products are mostly sold direct to consumer, into the French food group.
+👢
+Permira and Freeman Spogli agreed to buy a majority stake in Brunt Workwear
+. Reuters reported on Nov. 18 that the deal valued the work boot and apparel brand at more than
+$800 million
+, though Brunt didn’t share financial details.
+🍱
+The Marzetti Company agreed to buy Bachan’s
+for
+$400 million
+. Marzetti announced the Japanese barbecue sauce deal on Feb. 3 and completed it on May 1, with Bachan’s posting about
+$87 million
+in net sales for 2025.
+---
+‍
+🏛️
+The FTC and 22 states sued Amazon
+on Aug. 31 over alleged hidden surcharges in its ad auctions. The suit alleges Amazon may have collected more than
+$20 billion
+from advertisers since 2019, while Amazon called it misguided and said its auctions saved advertisers $8 billion from 2021 to 2025.
+🎵
+TikTok’s U.S. joint venture deal closed
+on Jan. 22. The new venture took over most of TikTok’s U.S. operations, while ByteDance’s global TikTok entity kept managing ecommerce, advertising, and marketing.
+🌿
+Federal hemp THC restrictions took effect
+on Dec. 11, capping finished hemp products at
+0.4 milligrams
+of THC and similar compounds per container, leaving many THC drinks and gummies prohibited outside licensed dispensaries.

@@ -1,9 +1,13 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-29,Modern Retail,Consumers hate AI ads. What if they can’t tell?,https://www.modernretail.co/operations/consumers-hate-ai-ads-what-if-they-cant-tell/,News,AI
+2026-12-29,Modern Retail,2026 was the year junk food got less junky,https://www.modernretail.co/operations/2026-was-the-year-junk-food-got-less-junky/,News,
 2026-12-28,Modern Retail,"The Modern Retail Dictionary, 2026 edition: The real meaning behind the industry’s most overused buzzwords",https://www.modernretail.co/marketing/the-modern-retail-dictionary-2026-edition-the-real-meaning-behind-the-industrys-most-overused-buzzwords/,News,Retail
 2026-12-28,Modern Retail,Modern Retail+ Research: How content formats shape creator campaign performance,https://www.modernretail.co/marketing/modern-retail-research-how-content-formats-shape-creator-campaign-performance/,News,Retail
 2026-12-28,Modern Retail,Inside Grüns founder Chad Janis’ transformative year,https://www.modernretail.co/operations/inside-gruns-founder-chad-janis-transformative-year/,News,
+2026-12-28,Direct to Consumer,"2026 Ecommerce Year in Review: AI Commerce, Platform Updates & DTC Acquisitions",https://www.directtoconsumer.co/newsletter/biggest-ecommerce-stories-dtc-acquisitions-2026,Report,AI;Benchmarks
 2026-12-28,Curtis Howland,Your Best Ad Hooks Are in Your 3- and 4-Star Reviews,https://newsletter.curtishowland.com/p/your-best-ad-hooks-are-in-your-3,Newsletter,Creative
+2026-12-28,2PM,"Super Memo: After Henry, Jack",https://2pml.com/2026/12/28/after-henry-jack/,Memo,
 2026-12-27,2PM,NATSEC Roundtable No. 22: The Cuba Quota,https://2pml.com/2026/12/27/cuba-quota/,Memo,
 2026-12-27,2PM,Member Brief: The Mall Without a Moat,https://2pml.com/2026/12/27/mall-without-a-moat/,Memo,
 2026-12-25,CTC,Meta's New 90-Day Attribution Window Is Live: What Ecommerce Brands Must Turn On Now,https://commonthreadco.com/blogs/coachs-corner/metas-new-90-day-attribution-window-is-live-what-ecommerce-brands-must-turn-on-now,Blog,Meta;Measurement

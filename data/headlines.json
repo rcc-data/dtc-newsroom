@@ -272,6 +272,35 @@
       "label": "healthy creative hit rate",
       "sub": "a hit crosses $3,500 in spend"
      }
+    },
+    {
+     "id": "haus-1229-testing",
+     "date": "2026-12-29",
+     "pub": "Haus",
+     "impact": 2,
+     "topics": [
+      "Measurement",
+      "Meta",
+      "Benchmarks"
+     ],
+     "lib": "haus-x-testing-2026",
+     "label": "Measurement",
+     "to": "#haus",
+     "headline": "Meta was the most-tested channel in 9 of 12 industries in 2026",
+     "take": "An early look at Haus's State of Testing 2027 shows the share of brands in each industry that ran an incrementality test on each channel in 2026. Meta led, or tied, in 9 of 12 industries. 83% of beauty brands tested YouTube, 60% of food and beverage brands tested AppLovin (no other industry passed 42%), and 55% of healthcare brands tested CTV.",
+     "figs": [
+      "Meta top in 9 of 12",
+      "Beauty on YouTube 83%",
+      "F&B on AppLovin 60%"
+     ],
+     "why": "Use it to see what your category is learning: if most of your peers have tested a channel and you haven't, plan that test for Q1. It shows what brands tested, not what worked, so don't read it as a budget guide.",
+     "url": "https://x.com/oliviaakory/status/2138026627804127503",
+     "src": "Olivia Kory on X, 29 Dec 2026",
+     "stat": {
+      "value": "9 of 12",
+      "label": "industries where Meta was the most-tested channel",
+      "sub": "Haus brands, tests run 1 Jan to 20 Dec 2026; led or tied"
+     }
     }
    ]
   },

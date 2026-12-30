@@ -1,0 +1,14 @@
+# Haus, State of Testing 2027 (early look, Tyler Horner): % of brands on Haus in each industry that ran an incrementality test on each channel. Tests started and finished 1 Jan to 20 Dec 2026. Google = Search, Shopping and PMax; Retail includes marketplaces; some industries are smaller groups of brands. Values as printed in the table. Shows what brands tested, not what worked. Olivia Kory on X, 29 Dec 2026; full report due January 2027.
+industry,Meta,Google,YouTube,TikTok,CTV,AppLovin,Pinterest,Programmatic,Reddit,Snapchat
+Food & beverage,80,53,67,67,53,60,13,7,7,27
+Apparel,83,71,69,56,31,27,37,10,10,8
+Retail,82,82,59,41,53,6,35,6,12,6
+Media & gaming,57,64,29,57,43,14,0,50,14,29
+Beauty,65,61,83,43,30,30,22,9,0,13
+Pet,83,42,75,50,25,42,0,8,0,0
+Software,75,71,50,39,32,7,7,25,21,7
+Healthcare,80,50,65,40,55,10,5,10,20,15
+Health & wellness,84,65,76,30,35,24,3,3,8,5
+Electronics,67,67,60,27,40,7,13,33,13,0
+Finance,73,82,45,27,36,18,0,9,18,9
+Home,55,55,52,29,26,16,35,6,13,3

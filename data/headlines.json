@@ -5,7 +5,7 @@
    "start": "2026-12-28",
    "end": "2027-01-03",
    "title": "Q5 week: cheaper auctions, softer conversion",
-   "dek": "Triple Whale's median Meta CPM fell to $18.38 in the 30 days to 27 Dec, lower in all 12 industries, but store conversion fell to 2.77% and Google ROAS slipped to 4.93x. Curtis Howland's year-end issue turns 3- and 4-star reviews into Meta hooks tested at $20 a day.",
+   "dek": "Triple Whale's median Meta CPM fell to $18.38 in the 30 days to 27 Dec, lower in all 12 industries, but store conversion fell to 2.77% and Google ROAS slipped to 4.93x. Curtis Howland's year-end issue turns 3- and 4-star reviews into Meta hooks tested at $20 a day. Howland's Q5 chart (Biddyco data) has last year's 29 Dec to 4 Jan as the cheapest week to buy on Meta: CPM and cost per purchase both down 24% against October.",
    "items": [
     {
      "id": "tw-1228-cpm",
@@ -104,6 +104,173 @@
       "value": "20%",
       "label": "of scored reviews kept as hook material",
       "sub": "100 out of 500"
+     }
+    },
+    {
+     "id": "nb-raycon-apex",
+     "date": "2026-12-29",
+     "pub": "Northbeam",
+     "impact": 1,
+     "topics": [
+      "Meta",
+      "Measurement"
+     ],
+     "lib": "nb-x-raycon-apex",
+     "label": "Measurement",
+     "to": "#northbeam",
+     "headline": "Northbeam says Raycon's Meta ROAS is 50% higher with Apex",
+     "take": "Northbeam says Raycon's Meta ROAS is now 50% higher using Apex, which feeds Northbeam's data back to ad algorithms. Raycon's Roman Khan says more than 30% of its Meta spend runs through it. No period or baseline is given.",
+     "figs": [
+      "ROAS +50% (claim)",
+      ">30% of Meta spend"
+     ],
+     "why": "A vendor claim about its own product: treat it as a reason to ask for a holdout test, not a benchmark.",
+     "url": "https://x.com/northbeam/status/2138018218170261695",
+     "src": "Northbeam on X, 29 Dec 2026",
+     "stat": {
+      "value": "+50%",
+      "label": "Raycon Meta ROAS with Apex",
+      "sub": "Northbeam claim, no baseline given"
+     }
+    },
+    {
+     "id": "hw-q5-scale-1227",
+     "date": "2026-12-27",
+     "pub": "Curtis Howland",
+     "impact": 3,
+     "topics": [
+      "Meta",
+      "Benchmarks"
+     ],
+     "lib": "li-howland-20261227",
+     "label": "Q5 spend",
+     "to": "#hw-post/li-howland-20261227",
+     "headline": "Last year, 29 Dec to 4 Jan was the cheapest week to buy on Meta",
+     "take": "Biddyco's data on US accounts spending $30K+ a month, each against its own October: last Q5, CPM was down 8% and cost per purchase down 26% from 22 to 28 Dec, then both were down 24% from 29 Dec to 4 Jan. In January CPM was still down 17% but cost per purchase only 7%.",
+     "figs": [
+      "CPA -24% (29 Dec-4 Jan)",
+      "CPM -24%",
+      "Jan CPA -7%"
+     ],
+     "why": "If your own CPA this week is under October's, this is the week to spend more; plan for the gap to close in January.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542959978094022657/",
+     "src": "Curtis Howland on LinkedIn, 27 Dec 2026",
+     "stat": {
+      "value": "-24%",
+      "label": "CPM and cost per purchase vs October",
+      "sub": "29 Dec-4 Jan last year, Biddyco data"
+     }
+    },
+    {
+     "id": "hw-hooks-1228",
+     "date": "2026-12-28",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Creative",
+      "Meta"
+     ],
+     "lib": "li-howland-20261228",
+     "label": "Creative hooks",
+     "to": "#hw-post/li-howland-20261228",
+     "headline": "Problem hooks hit 1.4x as often as average; lifestyle openers 0.6x",
+     "take": "Across 2,197 ads (a hit is $3,500+ in spend), ads that open on a problem hit 1.4x as often as the brand's average and lifestyle openers 0.6x. How the ad was shot barely mattered: UGC, studio and static all landed within 10% of average. Best combo: problem hook shot in studio, 1.9x.",
+     "figs": [
+      "Problem 1.4x",
+      "Lifestyle 0.6x",
+      "2,197 ads"
+     ],
+     "why": "Brief January concepts on the opening line first and the format second.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543322391754633216/",
+     "src": "Curtis Howland on LinkedIn, 28 Dec 2026",
+     "stat": {
+      "value": "1.4x",
+      "label": "hit rate for problem hooks vs average",
+      "sub": "lifestyle openers 0.6x, 2,197 ads"
+     }
+    },
+    {
+     "id": "fox-abo-1228",
+     "date": "2026-12-28",
+     "pub": "Foxwell",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "Creative"
+     ],
+     "lib": "fox-abo-30k",
+     "label": "Testing structure",
+     "to": "#foxwell",
+     "headline": "ABO testing at $30K a day without any ad set over $1,000",
+     "take": "Phil Kiel now tests in ABO at up to $30,000 a day: each concept gets its own ad set at $30 to $50 a day, even at a $70 to $120 CPA, and moves up a fixed ladder ($50, $100, $200, $300, then 20% at a time) on sales under target. The most common audit problem is ad sets launched at $250 a day and left alone.",
+     "figs": [
+      "$30K/day",
+      "<$1,000 per ad set",
+      "$30-50 start"
+     ],
+     "why": "If you launch many concepts, set the budget ladder and kill point before launch rather than starting new ad sets big.",
+     "url": "https://www.foxwelldigital.com/blog/abo-creative-testing-on-meta-the-process-behind-a-30k-daily-budget",
+     "src": "Foxwell Digital, 28 Dec 2026",
+     "stat": {
+      "value": "$30K",
+      "label": "a day in ABO testing",
+      "sub": "no ad set over $1,000"
+     }
+    },
+    {
+     "id": "hw-existing-1230",
+     "date": "2026-12-30",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "Measurement"
+     ],
+     "lib": "li-howland-20261230",
+     "label": "Existing customers",
+     "to": "#hw-post/li-howland-20261230",
+     "headline": "Check how much of your Meta spend is buying back existing customers",
+     "take": "Howland caps existing customers at 0-10% of Meta spend. In his example (illustrative data) they climb from 9% to 30% of spend in 13 weeks, and a $42 blended CPA is $19 on existing customers and $57 without them; 4 of the top 10 ads only hit target because of them.",
+     "figs": [
+      "Cap 0-10%",
+      "$42 vs $57 CPA",
+      "9% to 30%"
+     ],
+     "why": "Set up Existing customers and Engaged audience under Audience segments, then judge campaigns and ads on CPA without existing customers.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544047146304475137/",
+     "src": "Curtis Howland on LinkedIn, 30 Dec 2026",
+     "stat": {
+      "value": "0-10%",
+      "label": "of Meta spend he allows on existing customers",
+      "sub": "his example climbs to 30% in 13 weeks"
+     }
+    },
+    {
+     "id": "hw-hitrate-1229",
+     "date": "2026-12-29",
+     "pub": "Curtis Howland",
+     "impact": 1,
+     "topics": [
+      "Creative",
+      "Meta"
+     ],
+     "lib": "li-howland-20261229",
+     "label": "Creative sources",
+     "to": "#hw-post/li-howland-20261229",
+     "headline": "A healthy hit rate for a creative agency is 10-15%, says Howland",
+     "take": "Howland counts a hit as a creative that crosses $3,500 in spend and calls 10-15% healthy; he targets about $3,000 in spend per creative. In his example (illustrative data) one agency hits on 4 of 15 and another on 2 of 52.",
+     "figs": [
+      "Hit = $3,500+",
+      "10-15% healthy",
+      "$3,000/creative"
+     ],
+     "why": "Put the agency or creator in every ad name so you can score sources on proven CPA, and give a new one three to four months.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543684823018778624/",
+     "src": "Curtis Howland on LinkedIn, 29 Dec 2026",
+     "stat": {
+      "value": "10-15%",
+      "label": "healthy creative hit rate",
+      "sub": "a hit crosses $3,500 in spend"
      }
     }
    ]
@@ -571,6 +738,63 @@
       "value": "AI",
       "label": "search is cutting organic clicks, per CTC",
       "sub": "Google post deleted after publishing"
+     }
+    },
+    {
+     "id": "nb-mbi-1220",
+     "date": "2026-12-24",
+     "pub": "Northbeam",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "Google",
+      "Benchmarks"
+     ],
+     "lib": "nb-mbi-20261220",
+     "label": "Weekly index",
+     "to": "#nb-channels",
+     "headline": "Costs fall almost everywhere; Meta CAC down 11% and its share back to 54.8%",
+     "take": "Northbeam's index for 13 to 20 Dec has Meta CPM down 6.06%, new-customer CAC down 11.39% and ROAS up 3.10%, with budget share back up 2.15 pts to 54.79%. Google CPM fell 17.28% and CAC 16.12% while its share slipped to 18.20%.",
+     "figs": [
+      "Meta CAC -11.39%",
+      "Meta share 54.79%",
+      "Google CPM -17.28%"
+     ],
+     "why": "Q5 is opening with cheaper auctions on both big platforms. Hold spend where CAC is at or under target rather than cutting for the calendar.",
+     "url": "https://themediabuyer.northbeam.io/p/broke-influencers-agentic-shopping-and-terminator-robots-with-wolverine-blades",
+     "src": "The Media Buyer, 24 Dec 2026",
+     "stat": {
+      "value": "54.79%",
+      "label": "Meta share of Northbeam-tracked spend",
+      "sub": "week of 13-20 Dec, +2.15 pts"
+     }
+    },
+    {
+     "id": "fox-freelance-1221",
+     "date": "2026-12-21",
+     "pub": "Foxwell",
+     "impact": 1,
+     "topics": [
+      "Benchmarks",
+      "Meta"
+     ],
+     "lib": "fox-freelancer-pricing-2027",
+     "label": "Agency fees",
+     "to": "#foxwell",
+     "headline": "Meta freelancers: $2,500 to $5,000 a month is the going rate for 2027",
+     "take": "From a Foxwell Founders survey of 200+ agencies and freelancers: $2,500 to $5,000 a month is the most common range for Meta media buying only, $1,500 the floor and $5,000 to $20,000 for $100k+/mo accounts. Foxwell recommends a hybrid such as $3,000 flat or 10% of spend, whichever is greater.",
+     "figs": [
+      "$2,500-5,000/mo",
+      "$1,500 floor",
+      "$3K or 10%"
+     ],
+     "why": "Useful as a check on what you pay outside help for Meta buying alone; creative strategy is priced on top.",
+     "url": "https://www.foxwelldigital.com/blog/what-meta-ads-freelancers-should-charge-in-2027-and-why-most-undercharge",
+     "src": "Foxwell Digital, 21 Dec 2026",
+     "stat": {
+      "value": "$2,500-5,000",
+      "label": "a month for Meta buying only",
+      "sub": "most common range, Foxwell survey"
      }
     }
    ]
@@ -1692,6 +1916,120 @@
       "value": "+3.4%",
       "label": "US retail sales in November, year over year",
       "sub": "$562.8bn, CNBC/NRF Retail Monitor"
+     }
+    },
+    {
+     "id": "nb-mbi-1213",
+     "date": "2026-12-17",
+     "pub": "Northbeam",
+     "impact": 2,
+     "topics": [
+      "Meta",
+      "Google",
+      "Benchmarks"
+     ],
+     "lib": "nb-mbi-20261213",
+     "label": "Weekly index",
+     "to": "#nb-channels",
+     "headline": "The week after Black Friday: Meta CAC fell 10%, but ROAS slipped 6%",
+     "take": "Northbeam's index for 6 to 13 Dec has Meta new-customer CAC down 10.11% and CPC down 3.76%, but ROAS down 6.43% and Meta's budget share down 2.31 pts to 52.66%. Google took the share: up 2.45 pts to 20.93%, though its CAC rose 9.17% and ROAS fell 12.45%.",
+     "figs": [
+      "Meta CAC -10.11%",
+      "Meta ROAS -6.43%",
+      "Google share 20.93%"
+     ],
+     "why": "Northbeam's read is that CAC improvements are uneven after BFCM and search suffers as intent turns passive. Judge Meta and Google separately this week rather than moving budget on a blended number.",
+     "url": "https://themediabuyer.northbeam.io/p/maryruth-s-is-running-multiple-24-hour-live-streams-on-tiktok",
+     "src": "The Media Buyer, 17 Dec 2026",
+     "stat": {
+      "value": "-10.11%",
+      "label": "Meta new-customer CAC, week of 6-13 Dec",
+      "sub": "ROAS -6.43% the same week"
+     }
+    },
+    {
+     "id": "hw-test-rules-1218",
+     "date": "2026-12-18",
+     "pub": "Curtis Howland",
+     "impact": 2,
+     "topics": [
+      "Creative",
+      "Meta"
+     ],
+     "lib": "li-howland-20261218",
+     "label": "Creative volume",
+     "to": "#hw-post/li-howland-20261218",
+     "headline": "No more than one new Meta ad per $1,000 of spend, and testing under 15%",
+     "take": "Howland caps new ads at one per $1,000 of monthly spend (100 at $100K) and calls one per $3,000 healthier. He keeps testing spend under 15% of the account and would expect performance to drop about 25% at 50% testing; one account went from about 35% to 13%.",
+     "figs": [
+      "1 ad per $1,000",
+      "Testing under 15%",
+      "~25% drop at 50%"
+     ],
+     "why": "Before January launches, check what share of last month's spend went to ads under a few weeks old. If it is well above 15%, ship fewer, better ads.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539698539384209409/",
+     "src": "Curtis Howland on LinkedIn, 18 Dec 2026",
+     "stat": {
+      "value": "15%",
+      "label": "most of the account he puts into testing",
+      "sub": "one new ad per $1,000 of spend at most"
+     }
+    },
+    {
+     "id": "hw-tw-bfcm-1217",
+     "date": "2026-12-17",
+     "pub": "Curtis Howland",
+     "impact": 1,
+     "topics": [
+      "BFCM",
+      "Benchmarks",
+      "Meta"
+     ],
+     "lib": "li-howland-20261217",
+     "label": "BFCM scorecard",
+     "to": "#hw-post/li-howland-20261217",
+     "headline": "Grade your BFCM: spend per brand up 45% but revenue only 15% (Triple Whale)",
+     "take": "In a Triple Whale partner post, Howland lays out its 2026 BFCM benchmarks for 34,000+ brands: ad spend per brand up 45%, revenue up 15%, Meta CPMs up 32.6% and ROAS 2.58 against 2.74. Black Friday had the weekend's highest CPMs ($24.90) and lowest CPA ($28).",
+     "figs": [
+      "Spend +45%",
+      "Revenue +15%",
+      "ROAS 2.58"
+     ],
+     "why": "Put your own weekend next to these medians; if your CPA rose more than 11%, check new-customer CPA before planning next year's offer.",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539336160708456448/",
+     "src": "Curtis Howland on LinkedIn, 17 Dec 2026",
+     "stat": {
+      "value": "+45%",
+      "label": "ad spend per brand over BFCM",
+      "sub": "revenue per brand +15% (Triple Whale)"
+     }
+    },
+    {
+     "id": "fox-leads-1216",
+     "date": "2026-12-16",
+     "pub": "Foxwell",
+     "impact": 1,
+     "topics": [
+      "Meta",
+      "Measurement"
+     ],
+     "lib": "fox-meta-leads",
+     "label": "Lead quality",
+     "to": "#foxwell",
+     "headline": "Meta leads qualify at 10-20% against 60-70% on Google, Foxwell finds",
+     "take": "Foxwell typically sees 60-70% of Google leads qualify against 10-20% on Meta when nobody works on it. One client's cost per lead fell about 60% after changing creative, message and audience; Meta's own figure is about 21% lower cost per quality lead with CAPI for CRM.",
+     "figs": [
+      "Google 60-70%",
+      "Meta 10-20%",
+      "CPL -60%"
+     ],
+     "why": "If you buy leads on Meta, optimise for a deeper CRM stage that 1% to 40% of leads reach within 28 days, not the raw lead.",
+     "url": "https://www.foxwelldigital.com/blog/why-your-meta-leads-dont-close-and-what-we-do-to-fix-that",
+     "src": "Foxwell Digital, 16 Dec 2026",
+     "stat": {
+      "value": "10-20%",
+      "label": "of Meta leads qualify without work",
+      "sub": "vs 60-70% of Google leads"
      }
     }
    ]

@@ -1,8 +1,15 @@
 # Wire inventory: every article, newsletter issue, report, podcast and post from the tracked sources since 1 Jan 2026. Built by tools/wire_inventory.py from tools/inbox listings, the library and wire headlines; topics are keyword tags. Undated pages (Runneth blog) and sponsored posts are excluded.
 date,pub,title,url,type,topics
+2026-12-31,Modern Retail,Retail executives’ industry wishlists for 2027: What needs to change?,https://www.modernretail.co/operations/retail-executives-industry-wishlists-for-2027-what-needs-to-change/,News,Retail
+2026-12-31,Modern Retail,How agentic commerce could shake out in 2027,https://www.modernretail.co/technology/how-agentic-commerce-could-shake-out-in-2027/,News,AI
+2026-12-31,2PM,NATSEC Roundtable No. 23: Brand Drone,https://2pml.com/2026/12/31/brand-drone/,Memo,
 2026-12-30,Modern Retail,Retail leaders on the smartest investment their company made in 2026,https://www.modernretail.co/operations/retail-leaders-on-the-smartest-investment-their-company-made-in-2026/,News,Retail
 2026-12-30,Modern Retail,How TikTok Shop earned its credibility in 2026,https://www.modernretail.co/operations/how-tiktok-shop-earned-its-credibility-in-2026/,News,TikTok
 2026-12-30,Curtis Howland,"Howland: Meta is selling you your own customers, four charts to check how many",https://www.linkedin.com/feed/update/urn:li:activity:7544047146304475137/,LinkedIn,Meta;Benchmarks
+2026-12-30,CTC,Google Ads Just Added Automated Bidding at the Ad Group Level: What Ecommerce Brands Need to Do Now,https://commonthreadco.com/blogs/coachs-corner/google-ads-just-added-automated-bidding-at-the-ad-group-level-what-ecommerce-brands-need-to-do-now,Blog,Google
+2026-12-30,CTC,Google Ads Just Added Automated Bidding at the Ad Group Level. Here Is What Every Ecommerce Brand Running Search Must Do Now.,https://commonthreadco.com/blogs/coachs-corner/google-ads-just-added-automated-bidding-at-the-ad-group-level-here-is-what-every-ecommerce-brand-running-search-must-do-now,Blog,Google
+2026-12-30,CTC,Google Ads Is Pausing Accounts Without Restricted Content Certifications in January 2027: What Ecommerce Brands Must Do Now,https://commonthreadco.com/blogs/coachs-corner/google-ads-restricted-cert-account-pause-january-2027-ecommerce,Blog,Google
+2026-12-30,2PM,Memo: The Whop Economy,https://2pml.com/2026/12/30/the-whop-economy/,Memo,
 2026-12-29,Northbeam,Northbeam: Raycon's Meta ROAS is 50% higher with Apex,https://x.com/northbeam/status/2138018218170261695,X,Meta;Benchmarks
 2026-12-29,Modern Retail,Consumers hate AI ads. What if they can’t tell?,https://www.modernretail.co/operations/consumers-hate-ai-ads-what-if-they-cant-tell/,News,AI
 2026-12-29,Modern Retail,2026 was the year junk food got less junky,https://www.modernretail.co/operations/2026-was-the-year-junk-food-got-less-junky/,News,

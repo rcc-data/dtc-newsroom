@@ -4,9 +4,82 @@
    "id": "2026-12-28",
    "start": "2026-12-28",
    "end": "2027-01-03",
-   "title": "Q5 week: cheaper auctions, softer conversion",
-   "dek": "Triple Whale's median Meta CPM fell to $18.38 in the 30 days to 27 Dec, lower in all 12 industries, but store conversion fell to 2.77% and Google ROAS slipped to 4.93x. Curtis Howland's year-end issue turns 3- and 4-star reviews into Meta hooks tested at $20 a day. Howland's Q5 chart (Biddyco data) has last year's 29 Dec to 4 Jan as the cheapest week to buy on Meta: CPM and cost per purchase both down 24% against October.",
+   "title": "Q5 week: cheapest Meta auctions of December, softest conversion",
+   "dek": "Triple Whale's median Meta CPM fell again to $17.29 in the 30 days to 30 Dec, lower in all 12 industries, while store conversion dropped to 2.64% and Google ROAS to 4.83x. Curtis Howland's year-end issue turns 3- and 4-star reviews into Meta hooks tested at $20 a day. Howland's Q5 chart (Biddyco data) has last year's 29 Dec to 4 Jan as the cheapest week to buy on Meta: CPM and cost per purchase both down 24% against October.",
    "items": [
+    {
+     "id": "tw-1231-cpm",
+     "date": "2026-12-31",
+     "pub": "Triple Whale",
+     "impact": 2,
+     "topics": [
+      "Benchmarks",
+      "Meta",
+      "Google"
+     ],
+     "lib": "tw-weekly",
+     "label": "Benchmarks",
+     "to": "#triplewhale",
+     "headline": "Meta CPMs drop to $17.29 as store conversion slides to 2.64%",
+     "take": "Triple Whale's 31 Dec snapshot ($1M to $10M brands, 1 to 30 Dec) has the middle of 12 industry medians for Meta CPM at $17.29, down from $18.38 on 28 Dec and lower in all 12 industries. Store conversion rate fell to 2.64% from 2.77%, again lower in all 12, and the discount rate eased to 7.29% from 8.09%. Meta ROAS was 2.12x against 2.14x and Google ROAS 4.83x against 4.93x.",
+     "figs": [
+      "Meta CPM $17.29",
+      "Store CVR 2.64%",
+      "Google ROAS 4.83x"
+     ],
+     "why": "Ads are cheaper than at any point in December but shoppers are converting less, so ROAS is still slipping on Meta and Google. Use the cheap first week of January to test new creative and audiences at small budgets, and judge them on your own CVR and CAC, not on CPM.",
+     "url": "https://benchmark.triplewhalelabs.com/",
+     "src": "Triple Whale benchmarks, snapshot of 31 Dec 2026",
+     "stat": {
+      "value": "$17.29",
+      "label": "median Meta CPM, 1 to 30 Dec",
+      "sub": "$1M to $10M brands; $18.38 on 28 Dec"
+     },
+     "chart": {
+      "title": "Median Meta CPM across 12 industries, Triple Whale $1M to $10M brands (trailing 30 days)",
+      "views": [
+       {
+        "label": "Meta CPM",
+        "type": "line",
+        "unit": "$",
+        "labels": [
+         "3 Dec",
+         "7 Dec",
+         "10 Dec",
+         "14 Dec",
+         "17 Dec",
+         "21 Dec",
+         "24 Dec",
+         "28 Dec",
+         "31 Dec"
+        ],
+        "series": [
+         {
+          "name": "Median Meta CPM",
+          "data": [
+           19.27,
+           19.75,
+           19.87,
+           20.23,
+           20.18,
+           20.24,
+           19.63,
+           18.38,
+           17.29
+          ],
+          "color": "meta"
+         }
+        ]
+       }
+      ]
+     },
+     "points": [
+      "Snapshot of 31 Dec 2026: trailing 30 days, 1 to 30 Dec, $1M to $10M revenue brands, any AOV",
+      "Meta CPM fell in all 12 industries; health and wellness is still the highest at $24.46, from $25.28; baby the lowest at $14.95",
+      "Store CVR fell in all 12 industries; discount rate fell in all 12",
+      "Median of the 12 industry medians; Meta CPC $0.73 from $0.77"
+     ]
+    },
     {
      "id": "tw-1228-cpm",
      "date": "2026-12-28",

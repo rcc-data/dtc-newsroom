@@ -1,0 +1,252 @@
+Memo: The Whop Economy
+https://2pml.com/2026/12/30/the-whop-economy/
+2026-12-30
+
+As the economy changes, so has the autonomy provided entrepreneurs. One platform seems to be taking the market, building a new economy with it.
+Ten Minutes
+There is a scene in
+The Social Network
+that I still think about. A row of Harvard undergraduates sits at laptops, racing to break into a test server while a crowd of classmates chants behind them. The rules impose a shot of liquor on a penalty clock, the contest lasts 10 minutes, and the first one through wins an internship at a company that is a few months old. David Fincher shot it like a prizefight. Aaron Sorkin wrote it as a job interview.
+The word hackathon was five years old when that scene is set. Ten OpenBSD developers used it for a gathering in Calgary in June of 1999, and within a decade, Facebook had made the all-night build its house ritual, the place where the Like button and Timeline were first conceived. The film opened on October 1, 2010, and it made the work form aspirational. A generation learned that you could build the thing before morning; that speed was a kind of talent, and that the prize for winning was a seat inside a company that might change your life.
+I took my first enterprise eCommerce job that same year and nothing in this trade moved at that speed. A product took a season to source, a site took months to build, and a brand took years to mean anything. Brand and retail development was the slow craft. The hackathon belonged to the engineers.
+Sixteen years to the day after the film opened, a company whose founders
+met at 13 in a Facebook group
+for sneaker resellers
+announced
+that it could run a store from storefront to checkout. Whop is in its sixth year. The laptops are open again but nobody at them is writing code.
+Three Hours
+On September 10, Louisiana Tech’s College of Business
+gathered its freshmen
+in the Student Center for something called
+Freshman Night
+and asked them to launch a business before most of them had settled into a class. Whop ran the workshop and counted 350 students. Each one picked an idea, built a website with AI, set a price, and worked out how to find a first customer. A marketing major named Jaxon Bufkin, who already washed exterior windows for money, left with a website and a way to take a card on his phone.
+Whop calls the format a Whopathon
+. It is the hackathon rebuilt for people who do not write code; what it produces is a business that takes payments. Syracuse hosts one in February with a cash prize from Whop, and the university’s
+own announcement
+calls it hackathon-style. The clock varies by campus. Stanford’s BASES club accepts 30 freshmen from more than 400 applicants, and its class was
+given three hours
+. They came out with an AI video editor, a dorm-cleaning marketplace, and a meal planner for students without kitchens. Michigan State runs it as
+a five-week sprint
+inside a course and counts more than 350 student businesses. The University at Buffalo ran one over 48 hours. Ohio State held its own the same weekend as Louisiana Tech. One Whop executive has
+said the goal out loud
+: every student on Whop as a freshman. And every student graduating with an income.
+Set the two rooms side by side and the form is intact. There is a clock, a crowd, a sponsor, and a prize. What changed is the material. The contestants in the film were developing software. The contestants of 2026 are developing brands and retail, the work I have done for my whole career, and they are doing it with a prompt, a template, and a payments account.
+The film’s contest, set in 2004
+The Whopathon, 2026
+The clock
+Ten minutes
+Three hours to five weeks
+The entry ticket
+The ability to write code
+An idea and a .edu address
+The tool
+A laptop and a terminal
+AI, a template, and a Whop account
+The thing built
+A break-in on a test server
+A storefront that takes payments
+The prize
+An internship
+A cash prize on some campuses, and the business itself
+The sponsor
+The company doing the hiring
+The platform that takes a cut of each sale
+The investor in the story
+Peter Thiel
+Peter Thiel
+I have a stake in which platform the next cohort of brands is born on; this room impresses me and unsettles me in equal measure.
+What They Build
+The Stanford freshmen built software, which is what a hackathon is supposed to produce. At scale the output looks different. Whop publishes
+its own market data
+, drawn from the payments it processes, and the ranking is not what the company’s reputation would suggest. Women’s clothing leads every industry on the platform at $47.8 million in gross revenue over the last 30 days, about 2.6 times the next largest, across 1,662 businesses and 628,237 customers. The hack of 2026 is a midi dress with a checkout page.
+Seven of the 15 largest markets on the platform ship a physical product. The trading and betting categories that built Whop’s reputation are still on the board. Equity research, futures, options, and sports predictions together gross about $43 million a month, and prop trading firms sit third on the chart. They are no longer at the top of it. Count the buyers and the shift is plainer still.
+Category
+Businesses
+Customers, 30 days
+Growth, 30 days
+eCommerce
+9,898
+2,469,950
+27.9%
+Education
+29,494
+1,418,365
+10.5%
+Software
+10,415
+702,434
+8.4%
+Platform
+879
+271,764
+22.3%
+Services
+7,717
+153,838
+13.9%
+Education still has three times the sellers. eCommerce has the most buyers by a wide margin and the fastest growth of the five, though the window includes the holidays and I would check it again in February.
+The shape of that revenue deserves a careful look. In
+women’s clothing
+, the average order is $72, fewer than 6% of customers are returning, and nine in 10 buyers joined Whop within the last 30 days. Those are the numbers of paid-social storefronts that buy every customer new. Whop supplies the checkout; the merchant buys the demand.
+The Clone Button
+In software, forking a repository hands a stranger the whole codebase to start from. Business Blueprints, launched in August, do the same for a store. A seller deploys a copy of a business that is already running on Whop, and the publisher of the template earns
+10% of Whop’s profit
+on what the copies sell. Whop turned the fork into a retail primitive, and by December the copy could print a shipping label. The rest of the year reads like a hackathon team racing to ship before the demo.
+Date
+Launch
+What it added
+Dec 13, 2026
+Shipping API
+Carrier quotes, label purchase, and tracking through USPS, UPS, and FedEx for US orders
+Oct 15, 2026
+eCommerce update
+Whop’s Hunter reports hundreds of migration requests and “multiple brands doing $300k+/day”
+Oct 1, 2026
+eCommerce stores, end to end
+Multi-product checkout, variants, inventory, itemized sales tax, free hosting, one-click import
+Aug 27, 2026
+Business Blueprints
+A working business cloned as a template, including a one-click store
+Jun 3, 2026
+Whop Migrations
+An entire business moved from another platform in one step
+May 12, 2026
+Whop Ads
+Meta campaigns created and funded from the Whop dashboard
+The limits are just as clear. Labels ship only from one US address to another, the
+shipping guide
+names three carriers and no returns flow, and Whop’s own
+guide for DTC sellers
+still says the company is working on making itself a better place to sell physical products.
+The count of brands leaving Shopify is small; it points one way. Store Leads tracks
+2,297 live Whop storefronts
+and found that 937 merchants moved to Whop over the last 90 days, 798 of them from custom carts and 109 from Shopify, while 29 left and 16 of those went to Shopify. Jennifer Bags left Shopify on December 11; Scandi Gum went the other way two days later. That 109 is a rounding error for Shopify. So, notice the direction but consider the magnitude.
+The larger flow is new stores that never touch Shopify.
+Streetwear sales on Whop
+are more than 50 times what they were a year ago. In a recent 30-day window, 81 streetwear businesses made a sale, the median made $108, and the average made $11,202. Hold on to the distance between that median and that average. It is what the morning after looks like.
+The Money in the Room
+Every hackathon has a sponsor; these sponsors of this one include the man who funded the last one. The numbers explain the appetite. Whop says roughly 25,000 operators run
+$550 million a month
+through the platform and that more than $7 billion has been transacted to date. Annualized revenue passed $400 million this fall, from about $60 million at the start of 2025, on
+a blended take of about 6%
+. Tether invested $200 million at a $1.6 billion valuation in February, and the October round priced the company at $5.1 billion. Those are the company’s numbers and nobody outside has audited them.
+Peter Thiel, who wrote Facebook’s first outside check in the film, was an early investor in Whop. Sequoia passed on the company once and then
+led its $200 million Series D
+in October, with Doug Leone taking the board seat as his first deal since returning to active investing. Whop’s release names Sequoia and Shopify Ventures as co-leads.
+Sequoia’s announcement
+and Bloomberg’s reporting describe Sequoia as the lead with Shopify’s venture arm participating. No check size, board seat, commercial agreement, product integration, exclusivity, or non-compete has been disclosed for Shopify, and Shopify has said nothing about the deal in public that I can find.
+That silence is the unusual part. Shopify’s earlier strategic investments each arrived with a job inside the product: Affirm for installments, Global-e for cross-border, Klaviyo for email, Faire for wholesale, and Flexport for logistics. Whop was given no job.
+One analyst on X
+called it “an investment, not a partnership.” The release mentions no integration at all.
+The sequence is the other tell. Whop announced end-to-end eCommerce on October 1, with multi-product checkout, variants, inventory, itemized sales tax, free hosting, and a one-click import for existing stores. Shopify’s money was announced three weeks after Whop walked into Shopify’s core product. Steven Schwartz, Whop’s CEO,
+marked the occasion
+by writing that he and his co-founder started building on Shopify at 13 and that they were thrilled to have Tobi Lütke “in our corner.”
+The stipulations that do exist are public, and they bind Shopify’s merchants and developers instead of Whop. Shopify’s
+Terms of Service
+require Shopify Checkout for a store’s sales and prohibit processing orders outside of it, and they apply transaction fees to every payment provider other than Shopify Payments. The
+API terms
+go further. Without written authorization a developer may not offer an alternative to Shopify Checkout or build an app whose primary purpose is moving merchants off of Shopify.
+A small industry now sells what those clauses restrict.
+CheckoutSwitch
+places a Whop-hosted payment page behind a Shopify store’s checkout button.
+CrispCheckout
+does the same while promising an end to Shopify Payments “holds, freezes, or bans.” A
+course listed on Whop
+teaches the migration itself. Whether Shopify enforces its terms against that traffic is now a decision made by a company that holds equity in the destination. That is the real competition clause, and Shopify wrote it.
+I contend that Shopify bought a hedge on the tier its own model serves least well.
+Whop charges nothing per month, takes its cut at the transaction, acts as merchant of record, and built its own payments partly because traditional processors avoid its top categories. The merchants most likely to leave Shopify for Whop are, in large part, the merchants Shopify’s risk team is already pushing out, the eCom bro I described in
+Counterfeit Commerce
+. Owning a share of where they land converts a loss into a position.
+The Morning After
+Most hackathon projects are dead by Monday. The film never shows the students who lost the contest. X does. The feed around Whop splits into four camps: believers who treat it as the new American Dream, skeptics of the valuation and the aesthetic, operators who were burned by payouts and bots, and Shopify merchants who see it as an exit.
+Camp
+Post
+What it says
+Believers
+Jake Paul, Oct 21, 2026
+An early investor through Anti Fund, he wrote that “Whop is revitalizing the American Dream.”
+Believers
+Justin Mateen, Nov 16, 2025
+The largest outside shareholder by his own account argues that Gen Z does not want traditional jobs, and that Shopify owns physical goods while Whop takes the digital economy.
+Skeptics
+Brett Dashevsky, Aug 25, 2025
+Courses get a bad name from their marketing, and Whop “leans into that quick-money aesthetic.”
+Skeptics
+Alex, Oct 22, 2026
+Sequoia bought a payments stack for the segment Stripe and Shopify serve reluctantly, and betting and trading signals were four of the five top sellers in 2024.
+Burned
+Soumil, May 26, 2026
+Switched to Whop for lower fees, then wrote “Whop is stealing my money” after a payout froze with no disputes on the account.
+Burned
+sina sinry, Mar 14, 2026
+Funded a $2,000 clipping campaign and judged about 90% of the submissions to be botted views.
+Shopify exits
+Ron, Nov 25, 2026
+Two years on Shopify Payments, then payouts frozen after a 4x sales week, with a reserve and 10% of new sales held until March.
+Shopify exits
+ecom payouts, Dec 14, 2026
+A payments account’s counter: “Most people complaining about Whop are running fraud.”
+The voices are almost all sellers, investors, and vendors. The retail customer of a Whop storefront barely appears, which fits the data. Nine in 10 of them are new to Whop each month and may not know which checkout they used.
+Both loud camps are right. The believers are selling a path. The burned are describing a payments company learning risk management in public, which is true of every processor that underwrites the long tail. Schwartz
+conceded as much
+in early 2025, when Whop was processing about $100 million a month and he called it ridiculous that creators had payouts on hold without an explanation. By this December, Whop said that it had
+banned 149,433
+of the 1,838,690 businesses it had audited, about one in 12.
+Why They Came
+The room is full because the old prize is harder to win. In
+After Henry, Jack
+I described the K as one line that splits into households whose assets rose and households living on what they earn. The size of that split is contested. Moody’s puts the top tenth of earners above 45% of consumer spending, the Consumer Expenditure Survey puts them at 23%, and
+the Minneapolis Fed
+concludes that the picture is not so simple. The first rung of the lower arm is less contested.
+The New York Fed
+reports unemployment of 5.2% and underemployment of 42.5% among recent college graduates. The internship that the film’s contestants were drinking for is the thing in short supply.
+The urge to start something is cresting in the same data. Americans filed
+5.76 million business applications
+between January and November, which already exceeds the full-year record set in 2025. Whop says 21,000 businesses were launched from its Blueprints in about six weeks, and Sequoia says 10,000 new businesses start on the platform each day. A record in applications is not a record in outcomes.
+People on that lower arm have gone looking for variance.
+Pew’s analysis
+shows combined monthly volume on Kalshi and Polymarket rising from $2 billion in July 2025 to $53 billion in July 2026, most of it sports and some of it the World Cup, against roughly $40 billion wagered at legal sportsbooks in the first quarter. Delphi Digital titled
+its 2027 outlook
+“Priced Out, All In” and compressed the logic into one line: “for a generation priced out of saving, betting is becoming the plan.”
+I would argue that the one-person venture belongs on the same chart.
+A hackathon was always a wager of one night against a long-shot payoff, and a parlay and a Blueprint store share its structure: a small and capped stake, a long tail of zeros, and a rare payoff large enough to change a life that salary no longer changes. AI lowered the ante on the venture side the way the phone lowered it on the betting side. Whop’s Blueprints clone a working business in a click, and its command-line tools let an agent run the store. Doug Leone titled Sequoia’s investment memo
+Partnering with Whop: Bet on Yourself
+, and Whop hung the last three words over Times Square. His description of the customer was blunter. He
+said
+Whop is “helping humanity create businesses for people who can’t find a job.”
+The payoff distribution confirms the kinship. Sports predictions is
+the most crowded industry
+I found on Whop, with 3,170 businesses, and the median one grossed $99.98 in the last 30 days. Streetwear’s median store made $108 while the average made $11,202. A few sellers carry each category, which is how a lottery pays.
+Whop closed the loop on December 14 with
+Whop Invest
+, which lets a seller move store earnings into stocks, crypto, and perpetual contracts without leaving the app. The platform’s reputation was built on trading and betting signals, which were
+four of its five top sellers
+as recently as 2024. Its catalog now includes mystery boxes at $1.45 million a month and physical mystery prize platforms at $1.33 million. A seller can buy the picks, sell a course about the picks, open a store, ship the box, and lever the proceeds, all inside one balance. The business and the bet have become the same product, bought by the same person for the same reason.
+I do not think the venture is a worse bet than the parlay. Effort moves the odds in a business, the house painters and tax preparers on Whop are running real companies, and the clothing orders are real parcels. My concern is narrower. A generation is being taught to size its working life like a wager by platforms whose revenue grows with the number of attempts, and Whop pays a referrer
+30% of its gross profit
+on every business they bring in.
+Who Hires the Winner
+A hackathon project that survives the weekend has to become a company, and that is the part no clock can compress. The three-hour store still needs a supplier who delivers, a customer who comes back, and an operator who can read a return rate. Whop is the entry tier and the high-risk tier of commerce today, and it is not yet a home for a brand with catalog depth. Here is how I would read it from each seat.
+If you are
+What it means
+An established brand
+The gaps are operational. Labels are US-only across three carriers, Whop documents no returns flow, nothing in its eCommerce launch addresses wholesale or point of sale, and a blended take near 6% sits well above a negotiated card rate.
+A new or high-risk seller
+No monthly fee, merchant-of-record coverage, and underwriting that other processors decline are a real offer. The next cohort of stores will be born there, and some of them will grow into brands that need more.
+Watching Shopify
+The signal is enforcement of its checkout terms against Whop-routed carts. Tolerance would make the investment a partnership in practice, and enforcement would make it a hedge.
+Watching Whop
+The signal is February’s Whop Trends data, when holiday demand is gone and the eCommerce growth rate shows its floor.
+Harley Finkelstein
+wrote in June
+that Shopify was always about giving more people the courage to start. Whop’s investors describe a customer who is starting because the job never came. Both companies now serve the same instinct from opposite arms of the K, and one of them owns a piece of the other.
+The contest in the film ends when the fastest student in the room is hired. The contests of 2026 are being held because the hiring slowed, and they end with a storefront, a payments account, and a first customer still to find. Nobody is coming to hire the winner.
+Research and Writing by Web Smith
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like this:
+Like
+Loading…

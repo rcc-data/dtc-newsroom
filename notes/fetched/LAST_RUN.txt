@@ -1,7 +1,7 @@
-2026-12-31 21:00 UTC
-NBNL: 1 items, 1 texts saved
+2027-01-01 15:20 UTC
+NBNL: 1 items, 0 texts saved
 NBBLOG: nothing new
-CTC: 10 items, 3 texts saved
+CTC: 13 items, 3 texts saved
 HAUS: nothing new
 TW: nothing new
 MR: 4 items, 0 texts saved
@@ -9,6 +9,5 @@ MR: 4 items, 0 texts saved
 GRAPHITE: nothing new
 DTCNL: 2 items, 0 texts saved
 HWSS: nothing new
-TWAPI: 60 cohorts saved for 2026-12-01 to 2026-12-30
 RUNNETH: retail reshuffled (14 ranks moved, 1 new brands), not a weekly update
 RUNNETH: unchanged apparel (same since 2026-11-26), sports-fitness (same since 2026-12-20), retail (same since 2026-11-26), accessories (same since 2026-11-26)
